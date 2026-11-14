@@ -73,6 +73,22 @@
   if (toc) addEventListener('scroll', spy, { passive: true });
   apply(lang);
 
+  // ---------- Copy feed address (RSS page) ----------
+  var copy = document.getElementById('copy-feed');
+  if (copy) copy.addEventListener('click', function () {
+    var url = document.getElementById('feed-url').textContent;
+    function done() {
+      var label = copy.innerHTML;
+      copy.textContent = copy.dataset['done' + (lang === 'tr' ? 'Tr' : 'En')];
+      setTimeout(function () { copy.innerHTML = label; }, 1800);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(done, function () { prompt('', url); });
+    } else {
+      prompt('', url);
+    }
+  });
+
   // ---------- Reveal ----------
   var els = [].slice.call(document.querySelectorAll('.reveal'));
   var groups = new Map();

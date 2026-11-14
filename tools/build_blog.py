@@ -11,7 +11,8 @@ Each source file starts with a JSON header in an HTML comment, followed by
     <section lang="en"> ... </section>
     <section lang="tr"> ... </section>
 
-Writes blog/<slug>/index.html, blog/index.html, blog/feed.xml and sitemap.xml.
+Writes blog/<slug>/index.html, blog/index.html, blog/rss/index.html, blog/feed.xml
+and sitemap.xml.
 Run: python3 tools/build_blog.py
 """
 import datetime as dt
@@ -21,6 +22,7 @@ import json
 import math
 import random
 import re
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -212,7 +214,7 @@ def footer(depth):
         <li><a href="{up}agamemnon.html">Agamemnon</a></li>
         <li><a href="{up}synapse/">Synapse</a></li>
         <li><a href="{up}blog/">Blog</a></li>
-        <li><a href="{up}blog/feed.xml">RSS</a></li>
+        <li><a href="{up}blog/rss/">RSS</a></li>
       </ul>
     </div>
     <p>{bi("Copyright © 2026 Athene Softworks. All rights reserved.", "Telif hakkı © 2026 Athene Softworks. Tüm hakları saklıdır.")}</p>
@@ -333,7 +335,7 @@ def build_index(posts):
       <p class="reveal">{bi("Plain-language writing on how malware works, how to stay safe online, and how to run AI on your own terms. From the team behind Agamemnon and Synapse.", "Zararlı yazılımların nasıl çalıştığı, internette nasıl güvende kalınacağı ve yapay zekânın kendi koşullarınızda nasıl çalıştırılacağı üzerine sade yazılar. Agamemnon ve Synapse’in ekibinden.")}</p>
       <div class="b-tools reveal">
         <div class="filters" role="group" aria-label="Filter"><button type="button" data-cat="all" aria-pressed="true">{bi("All posts", "Tüm yazılar")}</button>{filters}</div>
-        <a class="rss" href="feed.xml"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 17a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 10.5a10.5 10.5 0 0 1 10.5 10.5h-3A7.5 7.5 0 0 0 3 13.5Zm0-6A16.5 16.5 0 0 1 19.5 21h-3A13.5 13.5 0 0 0 3 7.5Z"/></svg>RSS</a>
+        <a class="rss" href="rss/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 17a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 10.5a10.5 10.5 0 0 1 10.5 10.5h-3A7.5 7.5 0 0 0 3 13.5Zm0-6A16.5 16.5 0 0 1 19.5 21h-3A13.5 13.5 0 0 0 3 7.5Z"/></svg>RSS</a>
       </div>
     </div>
   </header>
@@ -359,26 +361,44 @@ def build_index(posts):
     (OUT / "index.html").write_text(page, encoding="utf-8")
 
 
+def rfc822(d):
+    return dt.datetime.combine(d, dt.time(9, 0)).strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+
+def absolute(body, slug):
+    """Feed readers have no base URL, so resolve the post's relative links."""
+    base = f"{SITE}/blog/{slug}/"
+    return re.sub(r'(href|src)="(?!https?:|mailto:|#)([^"]*)"',
+                  lambda m: f'{m.group(1)}="{urllib.parse.urljoin(base, m.group(2))}"', body)
+
+
 def build_feed(posts):
     items = []
     for p in posts:
         url = f"{SITE}/blog/{p['slug']}/"
-        pub = dt.datetime.combine(p["date"], dt.time(9, 0)).strftime("%a, %d %b %Y %H:%M:%S +0000")
         items.append(f"""  <item>
     <title>{esc(p["title"])}</title>
     <link>{url}</link>
-    <guid>{url}</guid>
-    <pubDate>{pub}</pubDate>
+    <guid isPermaLink="true">{url}</guid>
+    <pubDate>{rfc822(p["date"])}</pubDate>
     <category>{CATS[p["cat"]][0]}</category>
     <description>{esc(p["summary"])}</description>
+    <content:encoded><![CDATA[{absolute(p["body"]["en"], p["slug"]).replace("]]>", "]]]]><![CDATA[>")}]]></content:encoded>
   </item>""")
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
   <title>Athene Softworks Blog</title>
   <link>{SITE}/blog/</link>
+  <atom:link href="{SITE}/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notes on security and AI from the team behind Agamemnon and Synapse.</description>
   <language>en</language>
+  <lastBuildDate>{rfc822(posts[0]["date"])}</lastBuildDate>
+  <image>
+    <url>https://raw.githubusercontent.com/Agamemnon-Intelligence/Agamemnon-macOS/main/docs/icon.png</url>
+    <title>Athene Softworks Blog</title>
+    <link>{SITE}/blog/</link>
+  </image>
 {chr(10).join(items)}
 </channel>
 </rss>
@@ -386,8 +406,65 @@ def build_feed(posts):
     (OUT / "feed.xml").write_text(feed, encoding="utf-8")
 
 
+RSS_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 17a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 10.5a10.5 10.5 0 0 1 10.5 10.5h-3A7.5 7.5 0 0 0 3 13.5Zm0-6A16.5 16.5 0 0 1 19.5 21h-3A13.5 13.5 0 0 0 3 7.5Z"/></svg>'
+
+
+def build_subscribe(posts):
+    """A readable page for the RSS link. Browsers show feed.xml as raw code."""
+    feed = f"{SITE}/blog/feed.xml"
+    enc = urllib.parse.quote(feed, safe="")
+    readers = [
+        ("Feedly", f"https://feedly.com/i/subscription/feed/{enc}"),
+        ("Inoreader", f"https://www.inoreader.com/?add_feed={enc}"),
+        ("NewsBlur", f"https://www.newsblur.com/?url={enc}"),
+    ]
+    links = "".join(f'<a class="pill" href="{u}" target="_blank" rel="noopener">{n}{ARROW}</a>' for n, u in readers)
+    latest = "".join(
+        f'<li><a href="../{p["slug"]}/">{bi(esc(p["title"]), esc(p["title_tr"]))}</a>'
+        f'<span>{bi(fmt_date(p["date"], "en"), fmt_date(p["date"], "tr"))}</span></li>'
+        for p in posts[:5])
+    page = head("RSS feed · Athene Softworks Blog", "RSS akışı · Athene Softworks Blogu",
+                "Follow the Athene Softworks blog in any RSS reader. Copy the feed address or add it to Feedly, Inoreader or NewsBlur in one click.",
+                f"{SITE}/blog/rss/", 2, '<meta property="og:type" content="website">\n')
+    page += nav(2)
+    page += f"""
+<main>
+  <header class="b-hero">
+    <div class="wrap">
+      <div class="eyebrow reveal">{RSS_ICON.replace('<svg', '<svg class="eyebrow-icon"')}{bi("RSS feed", "RSS akışı")}</div>
+      <h1 class="reveal">{bi("Get new posts <span>in your reader.</span>", "Yeni yazılar <span>okuyucunuza gelsin.</span>")}</h1>
+      <p class="reveal">{bi("RSS sends every new post straight to the app you read news in. No account with us, no email list, no tracking. Unsubscribe whenever you like.", "RSS, her yeni yazıyı haber okuduğunuz uygulamaya doğrudan getirir. Bize hesap açmanız, e-posta listesi ya da takip yok. İstediğiniz zaman abonelikten çıkabilirsiniz.")}</p>
+    </div>
+  </header>
+
+  <div class="wrap sub">
+    <section class="sub-card reveal">
+      <h2>{bi("1. Copy the feed address", "1. Akış adresini kopyalayın")}</h2>
+      <p>{bi("Paste it into any RSS reader: Feedly, Inoreader, NetNewsWire, Reeder, Thunderbird and many more.", "Herhangi bir RSS okuyucuya yapıştırın: Feedly, Inoreader, NetNewsWire, Reeder, Thunderbird ve daha birçoğu.")}</p>
+      <div class="feed-url">
+        <code id="feed-url">{feed}</code>
+        <button class="pill solid sm" type="button" id="copy-feed" data-done-en="Copied" data-done-tr="Kopyalandı">{bi("Copy", "Kopyala")}</button>
+      </div>
+    </section>
+    <section class="sub-card reveal">
+      <h2>{bi("2. Or add it in one click", "2. Ya da tek tıkla ekleyin")}</h2>
+      <p>{bi("Opens the reader with the feed filled in. You may need to sign in there first.", "Okuyucuyu akış doldurulmuş hâlde açar. Önce orada oturum açmanız gerekebilir.")}</p>
+      <div class="sub-actions">{links}<a class="pill" href="../feed.xml">{bi("View raw feed", "Ham akışı görüntüle")}</a></div>
+    </section>
+    <section class="sub-card reveal">
+      <h2>{bi("Latest posts", "Son yazılar")}</h2>
+      <ul class="sub-latest">{latest}</ul>
+    </section>
+  </div>
+</main>
+"""
+    page += footer(2)
+    (OUT / "rss").mkdir(exist_ok=True)
+    (OUT / "rss" / "index.html").write_text(page, encoding="utf-8")
+
+
 def build_sitemap(posts):
-    urls = ["/", "/agamemnon.html", "/synapse/", "/blog/"] + [f"/blog/{p['slug']}/" for p in posts]
+    urls = ["/", "/agamemnon.html", "/artemis.html", "/synapse/", "/blog/", "/blog/rss/"] + [f"/blog/{p['slug']}/" for p in posts]
     body = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in urls)
     (ROOT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n',
@@ -401,6 +478,7 @@ def main():
         build_post(p, posts)
     build_index(posts)
     build_feed(posts)
+    build_subscribe(posts)
     build_sitemap(posts)
     print(f"Built {len(posts)} posts.")
 

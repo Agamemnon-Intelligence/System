@@ -10,6 +10,7 @@
 <meta property="og:site_name" content="Athene Softworks">
 <meta property="og:title" content="Athene Softworks">
 <meta property="og:description" content="Simple, secure software. Meet Agamemnon, free antivirus for macOS and Windows, and Synapse, AI on your Mac or PC.">
+<link rel="alternate" type="application/rss+xml" title="Athene Softworks Blog" href="https://athenesoftworks.com/blog/feed.xml">
 <link rel="icon" href="https://raw.githubusercontent.com/Agamemnon-Intelligence/Agamemnon-macOS/main/docs/icon.png">
 <script>
 /* Apply the saved language before first paint. */
@@ -238,6 +239,38 @@ section { scroll-margin-top: 4rem; }
   .syn-feats { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 560px) { .syn-feats { grid-template-columns: 1fr; } }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Comparison */
+.cmp-table { width: 100%; margin-top: 1.4rem; border-collapse: separate; border-spacing: 0; font-size: .92rem;
+  border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: rgba(255,255,255,.015); }
+.cmp-table th, .cmp-table td { padding: .85rem 1.1rem; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.cmp-table thead th { border-top: 0; font: 700 .78rem var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); background: rgba(255,255,255,.02); }
+.cmp-table tbody th { font: 600 .92rem var(--display); color: var(--text); width: 26%; }
+.cmp-table .us { background: linear-gradient(180deg, rgba(76,116,232,.14), rgba(76,116,232,.07)); color: #fff; }
+.cmp-table thead .us { color: var(--gold-2); }
+.cmp-table td.them { color: var(--muted); }
+.cmp-table td span { display: inline-flex; gap: .5rem; align-items: baseline; }
+.cmp-table td span::before { content: ""; flex: none; width: .5rem; height: .5rem; border-radius: 50%; transform: translateY(-.05em); }
+.cmp-table td.us span::before { background: var(--green); }
+.cmp-table td.them span::before { background: rgba(255,255,255,.22); }
+.cmp-note { color: var(--muted); font-size: .78rem; margin: .8rem 0 0; opacity: .85; }
+@media (max-width: 640px) {
+  .cmp-table { font-size: .84rem; }
+  .cmp-table th, .cmp-table td { padding: .7rem .65rem; }
+  .cmp-table tbody th { width: 30%; }
+}
+
+/* Open numbers (live from GitHub) */
+.gh-stats { list-style: none; margin: 1.4rem auto 0; padding: 0; max-width: 760px; display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; }
+.gh-stats li { padding: .8rem .7rem; border-radius: 14px; border: 1px solid var(--line); background: linear-gradient(160deg, rgba(232,176,75,.08), transparent 70%); display: grid; gap: .15rem; }
+.gh-stats b { font: 900 1.4rem/1.1 var(--display); letter-spacing: -.02em; color: #fff; font-variant-numeric: tabular-nums; }
+.gh-stats span { color: var(--muted); font-size: .76rem; line-height: 1.35; }
+.gh-stats.failed { display: none; }
+.gh-src { color: var(--muted); font-size: .74rem; margin: .6rem 0 0; opacity: .7; }
+.gh-stats.failed + .gh-src { display: none; }
+@media (max-width: 640px) { .gh-stats { grid-template-columns: 1fr 1fr; } }
 
 /* History (compact) */
 .history { display: grid; grid-template-columns: .8fr 1.2fr; }
@@ -488,6 +521,29 @@ footer p { margin: .3rem 0; max-width: 60rem; }
     </div>
   </section>
 
+  <section class="section compact cmp" id="compare">
+    <div class="wrap">
+      <div class="section-head reveal drip">
+        <h2 data-i18n="cmp.title">How Agamemnon compares.</h2>
+        <p data-i18n="cmp.sub">Most antivirus is sold as a subscription. Here is what you get without one.</p>
+      </div>
+      <table class="cmp-table reveal">
+        <thead>
+          <tr><th scope="col"><span class="sr" data-i18n="cmp.h0">Feature</span></th><th scope="col" class="us">Agamemnon</th><th scope="col" data-i18n="cmp.h2">Typical paid antivirus</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row" data-i18n="cmp.r1">Price</th><td class="us"><span data-i18n="cmp.r1a">Free, for good</span></td><td class="them"><span data-i18n="cmp.r1b">Yearly subscription that renews itself</span></td></tr>
+          <tr><th scope="row" data-i18n="cmp.r2">Account</th><td class="us"><span data-i18n="cmp.r2a">Not needed</span></td><td class="them"><span data-i18n="cmp.r2b">Usually required</span></td></tr>
+          <tr><th scope="row" data-i18n="cmp.r3">Source code</th><td class="us"><span data-i18n="cmp.r3a">Open (GPL v2), anyone can read it</span></td><td class="them"><span data-i18n="cmp.r3b">Closed</span></td></tr>
+          <tr><th scope="row" data-i18n="cmp.r4">Threat checks</th><td class="us"><span data-i18n="cmp.r4a">On your device, 47M+ known threats</span></td><td class="them"><span data-i18n="cmp.r4b">Often in the vendor's cloud</span></td></tr>
+          <tr><th scope="row" data-i18n="cmp.r5">Ransomware shield &amp; encrypted DNS</th><td class="us"><span data-i18n="cmp.r5a">Included</span></td><td class="them"><span data-i18n="cmp.r5b">Often in a higher tier</span></td></tr>
+          <tr><th scope="row" data-i18n="cmp.r6">Upsells and pop-ups</th><td class="us"><span data-i18n="cmp.r6a">None</span></td><td class="them"><span data-i18n="cmp.r6b">VPNs, cleaners, renewal reminders</span></td></tr>
+        </tbody>
+      </table>
+      <p class="cmp-note reveal" data-i18n="cmp.note">Compared with typical paid consumer antivirus suites. Individual products differ, so check the details of any product you use.</p>
+    </div>
+  </section>
+
   <section class="section syn" id="synapse">
     <div class="wrap">
       <div class="syn-grid">
@@ -567,6 +623,13 @@ footer p { margin: .3rem 0; max-width: 60rem; }
           </span>
         </a>
       </div>
+      <ul class="gh-stats reveal" id="gh-stats" aria-live="polite">
+        <li><b data-gh="stars">–</b><span data-i18n="gh.stars">stars on GitHub</span></li>
+        <li><b data-gh="downloads">–</b><span data-i18n="gh.downloads">downloads of our apps</span></li>
+        <li><b data-gh="repos">–</b><span data-i18n="gh.repos">open-source repositories</span></li>
+        <li><b data-gh="updated">–</b><span data-i18n="gh.updated">since our last change</span></li>
+      </ul>
+      <p class="gh-src reveal" data-i18n="gh.src">Live from the GitHub API.</p>
     </div>
   </section>
 
@@ -618,6 +681,7 @@ footer p { margin: .3rem 0; max-width: 60rem; }
         <li><a href="#agamemnon">Agamemnon</a></li>
         <li><a href="#synapse">Synapse</a></li>
         <li><a href="blog/">Blog</a></li>
+        <li><a href="blog/rss/">RSS</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
     </div>
@@ -685,6 +749,34 @@ var TR = {
   'syn.f3p': 'Synapse belleğinizi ve ekran kartınızı kontrol eder ve gerçekten iyi çalışacak modelleri önerir.',
   'syn.f4t': 'Sohbetten fazlası',
   'syn.f4p': 'Web araması, görseller, bilgisayar kullanımı, dahili tarayıcı, projeler ve localhost üzerinde web siteleri.',
+  'cmp.title': 'Agamemnon ile karşılaştırma.',
+  'cmp.sub': 'Çoğu antivirüs abonelikle satılır. Abonelik olmadan elde ettikleriniz şunlar.',
+  'cmp.h0': 'Özellik',
+  'cmp.h2': 'Tipik ücretli antivirüs',
+  'cmp.r1': 'Fiyat',
+  'cmp.r1a': 'Ücretsiz, kalıcı olarak',
+  'cmp.r1b': 'Kendiliğinden yenilenen yıllık abonelik',
+  'cmp.r2': 'Hesap',
+  'cmp.r2a': 'Gerekmez',
+  'cmp.r2b': 'Genellikle zorunlu',
+  'cmp.r3': 'Kaynak kod',
+  'cmp.r3a': 'Açık (GPL v2), herkes okuyabilir',
+  'cmp.r3b': 'Kapalı',
+  'cmp.r4': 'Tehdit denetimi',
+  'cmp.r4a': 'Cihazınızda, 47 milyondan fazla bilinen tehdit',
+  'cmp.r4b': 'Çoğunlukla üreticinin bulutunda',
+  'cmp.r5': 'Fidye yazılımı kalkanı ve şifreli DNS',
+  'cmp.r5a': 'Dahil',
+  'cmp.r5b': 'Çoğunlukla üst pakette',
+  'cmp.r6': 'Ek satış ve açılır pencereler',
+  'cmp.r6a': 'Yok',
+  'cmp.r6b': 'VPN, temizleyici, yenileme hatırlatmaları',
+  'cmp.note': 'Tipik ücretli bireysel antivirüs paketleriyle karşılaştırılmıştır. Ürünler arasında farklar vardır; kullandığınız ürünün ayrıntılarını kontrol edin.',
+  'gh.stars': "GitHub'da yıldız",
+  'gh.downloads': 'uygulama indirmesi',
+  'gh.repos': 'açık kaynak depo',
+  'gh.updated': 'son değişiklikten bu yana',
+  'gh.src': "GitHub API'den canlı olarak.",
   'h.title': 'Hikâyemiz.',
   'h.p1': '<b>Ekim 2026.</b> Athene Softworks, ne yaptığı konusunda dürüst olan güvenlik yazılımları isteyen iki arkadaş, Mert Yeşil ve Miraz Bakış tarafından kuruldu.',
   'h.p2': "Agamemnon, macOS'ta bir araştırma projesi olarak başladı ve Mac ile Windows için eksiksiz bir antivirüse dönüştü. Ardından Synapse geldi. Bugün ikisini de açık olarak geliştiriyor, sıradaki projemiz üzerinde çalışıyoruz.",
@@ -741,6 +833,67 @@ var MSG = {
     try { localStorage.setItem('athene-lang', next); } catch (e) {}
   });
   if (lang === 'tr') apply('tr');
+
+  // ---------- Open numbers, live from GitHub (cached for 6 hours) ----------
+  (function () {
+    var box = document.getElementById('gh-stats');
+    var ORG = 'Agamemnon-Intelligence';
+    var REPOS = ['Agamemnon-macOS', 'Agamemnon-windows', 'Synapse-macOS', 'Synapse-windows'];
+    var KEY = 'athene-gh-stats', TTL = 6 * 3600 * 1000;
+    function compact(n) {
+      try { return new Intl.NumberFormat(lang === 'tr' ? 'tr-TR' : 'en-US', { notation: 'compact', maximumFractionDigits: 1 }).format(n); }
+      catch (e) { return String(n); }
+    }
+    // "3 days", "5 hours": the label under the number supplies "since our last change".
+    function ago(iso) {
+      var s = (Date.now() - Date.parse(iso)) / 1000;
+      var u = [['day', 86400], ['hour', 3600], ['minute', 60]];
+      for (var i = 0; i < u.length; i++) {
+        var v = Math.floor(s / u[i][1]);
+        if (v >= 1) {
+          try { return new Intl.NumberFormat(lang === 'tr' ? 'tr-TR' : 'en-US', { style: 'unit', unit: u[i][0], unitDisplay: 'long' }).format(v); }
+          catch (e) { return v + ' ' + u[i][0] + (v > 1 ? 's' : ''); }
+        }
+      }
+      return lang === 'tr' ? '1 dakika' : '1 minute';
+    }
+    var data = null;
+    function render() {
+      if (!data) return;
+      box.querySelector('[data-gh="stars"]').textContent = compact(data.stars);
+      box.querySelector('[data-gh="downloads"]').textContent = compact(data.downloads);
+      box.querySelector('[data-gh="repos"]').textContent = data.repos;
+      box.querySelector('[data-gh="updated"]').textContent = ago(data.updated);
+    }
+    btn.addEventListener('click', render);
+    try {
+      var c = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (c && Date.now() - c.t < TTL) { data = c.d; render(); return; }
+    } catch (e) {}
+    if (!window.fetch || !window.Promise) { box.classList.add('failed'); return; }
+    function get(path) {
+      return fetch('https://api.github.com/' + path, { headers: { Accept: 'application/vnd.github+json' } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+    }
+    Promise.all([
+      get('users/' + ORG),
+      Promise.all(REPOS.map(function (r) { return get('repos/' + ORG + '/' + r); })),
+      Promise.all(REPOS.map(function (r) {
+        return get('repos/' + ORG + '/' + r + '/releases?per_page=100').catch(function () { return []; });
+      }))
+    ]).then(function (res) {
+      var repos = res[1], d = { stars: 0, downloads: 0, repos: res[0].public_repos, updated: repos[0].pushed_at };
+      repos.forEach(function (r) {
+        d.stars += r.stargazers_count;
+        if (Date.parse(r.pushed_at) > Date.parse(d.updated)) d.updated = r.pushed_at;
+      });
+      res[2].forEach(function (list) {
+        list.forEach(function (rel) { (rel.assets || []).forEach(function (a) { d.downloads += a.download_count; }); });
+      });
+      data = d; render();
+      try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), d: d })); } catch (e) {}
+    }).catch(function () { box.classList.add('failed'); });
+  })();
 
   // ---------- OS-matched download ----------
   var ua = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || navigator.userAgent;
