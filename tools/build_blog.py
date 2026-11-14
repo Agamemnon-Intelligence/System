@@ -464,7 +464,7 @@ def build_subscribe(posts):
 
 
 def build_sitemap(posts):
-    urls = ["/", "/agamemnon.html", "/artemis.html", "/synapse/", "/blog/", "/blog/rss/"] + [f"/blog/{p['slug']}/" for p in posts]
+    urls = ["/", "/agamemnon.html", "/synapse/", "/blog/", "/blog/rss/"] + [f"/blog/{p['slug']}/" for p in posts]
     body = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in urls)
     (ROOT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n',
