@@ -477,25 +477,25 @@ a: Sürati | Its speed
 x: Çekim potansiyel enerjisi yükseklikle artar. | Gravitational potential energy grows with height.
 @7 fen 3
 t: Vücudumuzdaki Sistemler | Systems in Our Body
-d: Kalbin çalışmasını izle, vücuttaki sistemlerin görevlerini tekrar et. | Watch the heart at work and review what each body system does.
+d: Dört sistemin içine büyüteçle bak, organları iş başında gör. | Look inside four body systems with a magnifier and see the organs at work.
 k: Sindirim Sistemi | The digestive system
 k: Dolaşım Sistemi | The circulatory system
 k: Solunum Sistemi | The respiratory system
 k: Boşaltım Sistemi | The excretory system
-o: FB.7.3.1 - Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the digestive organs on a model
+o: FB.7.3.1 digestion Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the digestive organs on a model
 o: FB.7.3.2 - Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on digestive health
-o: FB.7.3.3 heart Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the circulatory organs on a model
+o: FB.7.3.3 circulation Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the circulatory organs on a model
 o: FB.7.3.4 - Kan bağışının toplumsal dayanışma açısından önemini tartışabilme | Discuss why donating blood matters
 o: FB.7.3.5 - Dolaşım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on circulatory health
-o: FB.7.3.6 - Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the respiratory organs on a model
+o: FB.7.3.6 breathing Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the respiratory organs on a model
 o: FB.7.3.7 - Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on respiratory health
-o: FB.7.3.8 - Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme | Observe the excretory organs on a model
+o: FB.7.3.8 excretion Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme | Observe the excretory organs on a model
 o: FB.7.3.9 - Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on excretory health
 q: Kanı vücuda pompalayan organ hangisidir? | Which organ pumps blood round the body?
 a: Akciğer | The lungs
 a*: Kalp | The heart
 a: Böbrek | The kidneys
-x: Kalp dört odacıklıdır: iki kulakçık, iki karıncık. | The heart has four chambers: two atria and two ventricles.
+x: Kalp kasılınca kanı atardamarlara iter. | When the heart contracts it pushes blood into the arteries.
 q: Besinlerin kana geçişi en çok nerede olur? | Where does most food pass into the blood?
 a: Mide | The stomach
 a*: İnce bağırsak | The small intestine

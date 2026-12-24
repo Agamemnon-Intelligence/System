@@ -43,7 +43,7 @@ def parse():
                 continue
             if line[0] == "@":
                 p = line[1:].split()
-                s = dict(id=p[0], sub=p[1], lv=p[2], wide="w" in p[3:], i=[], f=[], e=[], k=[], q=[])
+                s = dict(id=p[0], sub=p[1], lv=p[2], wide="w" in p[3:], body="b" in p[3:], i=[], f=[], e=[], k=[], q=[])
                 sims.append(s)
                 continue
             key, val = line.split(": ", 1)
@@ -178,6 +178,7 @@ def fx(f):
     return f'<div class="fx"><b>{e(f[0])}</b><span>{b((f[1], f[2]))}</span></div>'
 
 
+BODY = '<script src="../engine/body.js"></script>\n'
 ENGINE = "".join(f'<script src="../engine/{x}.js"></script>\n' for x in ("draw", "controls", "sim", "share", "notebook"))
 TURN = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M14 25h4" stroke="#f2b233" stroke-width="2.4" stroke-linecap="round"/></svg>'
 
@@ -388,7 +389,7 @@ def lesson(s, sims):
 </div>
 <div class="wash"><div class="wrap band"><h2>{b(("Sıradaki simülasyonlar", "Next simulations"))}</h2><div class="btns">{go}</div><div class="grid" style="margin-top:1.3rem">{"".join(card(x, "../") for x in rel)}</div></div></div></main>"""
     body = body.replace("<main-col>", '<div class="col">').replace("</main-col>", "</div>")
-    page(s["id"] + "/", s["t"], s["d"], body, f'{ENGINE}<script src="../sims/{s["id"]}.js"></script>\n', f' data-id="{s["id"]}"')
+    page(s["id"] + "/", s["t"], s["d"], body, f'{ENGINE}{BODY if s["body"] else ""}<script src="../sims/{s["id"]}.js"></script>\n', f' data-id="{s["id"]}"')
 
 
 def build():

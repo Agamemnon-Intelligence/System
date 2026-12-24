@@ -64,11 +64,17 @@ d: Genin proteine, özelliğin yavruya, küçük farkların türe etkisini izle.
 g: DNA’dan proteine giden adımları sıralamak | Put the steps from DNA to protein in order
 g: Çaprazlama sonucunu olasılıkla tahmin etmek | Predict the result of a cross using probability
 g: Doğal seçilimin popülasyonu nasıl değiştirdiğini açıklamak | Explain how natural selection changes a population
-@body-and-environment biyoloji neuron heart ecosystem epidemic
-t: Beden ve Çevre | Body and Environment
-d: Sinir iletisinden kalp atışına, av ve avcıdan salgına canlı sistemleri incele. | Study living systems, from nerve signals and heartbeats to predators and epidemics.
-g: Sinir iletisinin nasıl oluştuğunu açıklamak | Explain how a nerve signal forms
+@body-systems biyoloji digestion circulation heart breathing excretion
+t: Vücudumuzdaki Sistemler | Systems in Our Body
+d: Sindirim, dolaşım, solunum ve boşaltım sistemlerinin içine büyüteçle bak. | Look inside the digestive, circulatory, respiratory and excretory systems with a magnifier.
+g: Besinin izlediği yolu ve organların görevlerini açıklamak | Explain the path of food and what each organ does
+g: Küçük ve büyük kan dolaşımını karşılaştırmak | Compare the small and large blood circuits
 g: Nabız ile pompalanan kan arasındaki ilişkiyi hesaplamak | Calculate how heart rate relates to the blood pumped
+g: Gaz alışverişini ve kanın süzülmesini açıklamak | Explain gas exchange and how blood is filtered
+@body-and-environment biyoloji neuron ecosystem epidemic
+t: Beden ve Çevre | Body and Environment
+d: Sinir iletisinden av ve avcıya, oradan salgına canlı sistemleri incele. | Study living systems, from nerve signals to predators and epidemics.
+g: Sinir iletisinin nasıl oluştuğunu açıklamak | Explain how a nerve signal forms
 g: Popülasyon ve salgın grafiklerini yorumlamak | Interpret population and epidemic graphs
 @planet dunya water-cycle greenhouse recycling plate-tectonics earthquake
 t: Gezegenimiz | Our Planet

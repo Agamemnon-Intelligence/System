@@ -1,0 +1,114 @@
+@digestion biyoloji 2 w b
+t: Sindirim Sistemi | The Digestive System
+d: Bir lokmanın ağızdan başlayan yolculuğunu büyüteçle izle. | Follow a mouthful of food through the body with a magnifier.
+i: Yediğimiz besinler hücrelere geçemeyecek kadar büyüktür. Sindirim sistemi onları küçük parçalara ayırır ve kana geçirir. Besinler sırayla ağız, yutak, yemek borusu, mide, ince bağırsak ve kalın bağırsaktan geçer; atıklar anüsten atılır. | The food we eat is too large to enter our cells. The digestive system breaks it into small parts and passes them into the blood. Food goes through the mouth, pharynx, oesophagus, stomach, small intestine and large intestine; waste leaves through the anus.
+i: Besinin çiğnenerek ya da çalkalanarak küçülmesi fiziksel sindirimdir. Enzimlerin besini daha küçük yapılara ayırması kimyasal sindirimdir. Karaciğer ve pankreas besinin geçtiği yolda değildir, ürettikleri sıvılarla sindirime yardım ederler. | Making food smaller by chewing or churning is physical digestion. Enzymes breaking food into simpler parts is chemical digestion. Food does not pass through the liver or pancreas, but the liquids they make help digestion.
+e: Ekmek, et ve zeytinyağını sırayla seç. Her birinin kimyasal sindirimi nerede başlıyor? | Choose bread, meat and olive oil in turn. Where does the chemical digestion of each begin?
+e: Yolculuğu ince bağırsakta durdur. Villuslara giren besinler nereye gidiyor? | Pause the journey in the small intestine. Where do the nutrients entering the villi go?
+e: Organlara tıklayarak gez. Besin en uzun süre hangi organda kalıyor? | Click the organs to look round. Where does food stay longest?
+l: Lokmayı iyi çiğnemek midenin işini kolaylaştırır. Meyve, sebze ve su ise bağırsakların düzenli çalışmasına yardım eder. | Chewing well makes the stomach’s job easier. Fruit, vegetables and water help the intestines work regularly.
+m: Sindirim midede tamamlanır. | Digestion is finished in the stomach. | Sindirim ince bağırsakta tamamlanır. Besinlerin kana geçişi de en çok orada olur. | Digestion is completed in the small intestine, where most nutrients also pass into the blood.
+k: Enzim | Besinlerin kimyasal sindirimini hızlandıran madde. | Enzyme | A substance that speeds up the chemical digestion of food.
+k: Emilim | Sindirilen besinlerin ince bağırsaktan kana geçmesi. | Absorption | Digested nutrients passing from the small intestine into the blood.
+k: Villus | İnce bağırsağın iç yüzeyini genişleten parmak biçimli çıkıntı. | Villus | A finger-shaped fold that enlarges the inner surface of the small intestine.
+q: Yağların kimyasal sindirimi nerede olur? | Where are fats chemically digested?
+a: Ağızda | In the mouth
+a: Yemek borusunda | In the oesophagus
+a*: İnce bağırsakta | In the small intestine
+x: Safra yağları küçük damlalara ayırır, pankreas enzimleri de kimyasal olarak sindirir. | Bile splits fat into small drops and pancreatic enzymes digest it chemically.
+q: Hangisi fiziksel sindirime örnektir? | Which is an example of physical digestion?
+a*: Lokmanın dişlerle parçalanması | Teeth breaking up a mouthful
+a: Nişastanın tükürükle ayrışması | Saliva breaking down starch
+a: Proteinin enzimlerle ayrışması | Enzymes breaking down protein
+x: Çiğnerken besinin yapısı değişmez, yalnızca boyutu küçülür. | Chewing changes the size of the food, not what it is made of.
+q: Besin hangi organın içinden geçmez? | Which organ does food not pass through?
+a: Mide | The stomach
+a*: Karaciğer | The liver
+a: Kalın bağırsak | The large intestine
+x: Karaciğer sindirime safra üreterek yardım eder. | The liver helps by making bile.
+@circulation biyoloji 2 w b
+t: Dolaşım Sistemi | The Circulatory System
+d: Kanı kalpten kılcal damarlara kadar izle, küçük ve büyük dolaşımı ayır. | Follow blood from the heart to the capillaries and compare the two circuits.
+i: Dolaşım sistemi kalp, kan ve kan damarlarından oluşur. Kalp kanı pompalar. Atardamarlar kanı kalpten götürür, toplardamarlar kalbe getirir. Kılcal damarlar ise ikisini bağlar ve madde alışverişi burada olur. | The circulatory system is made of the heart, the blood and the blood vessels. The heart pumps blood. Arteries carry it away from the heart and veins bring it back. Capillaries join the two, and substances are exchanged there.
+i: Kan kalp ile akciğer arasında dolaşırken oksijen oranı artar. Buna küçük kan dolaşımı denir ve ilk kez İbnü’n-Nefîs tarafından keşfedilmiştir. Kan kalp ile vücut arasında dolaşırken oksijen oranı azalır. Bu da büyük kan dolaşımıdır. | Between the heart and the lungs, blood gains oxygen. This is the small circuit, first described by Ibn al-Nafis. Between the heart and the body, blood loses oxygen. This is the large circuit.
+f: pompalanan kan = nabız × bir atımda pompalanan kan | Bir dakikadaki kan miktarı | Blood pumped in one minute
+e: Yalnızca küçük dolaşımı seç. Kan nerede maviden kırmızıya dönüyor? | Show only the small circuit. Where does blood change from blue to red?
+e: Dinlenme ile koşuyu karşılaştır. Nabız ve pompalanan kan nasıl değişiyor? | Compare resting with running. How do the pulse and the blood pumped change?
+e: Damar çeşitlerine bak. En kalın duvar hangisinde, sence neden? | Look at the types of vessel. Which has the thickest wall, and why?
+l: Kanın yerini tutan yapay bir madde henüz yoktur, hastalar için gereken kan bağışla sağlanır. Ülkemizde kan bağışını Türk Kızılay toplar ve ihtiyacı olan hastalara ulaştırır. | There is no artificial replacement for blood yet, so patients depend on donations. In Türkiye the Turkish Red Crescent collects donated blood for patients who need it.
+m: Toplardamarlardaki kan mavidir. | The blood in veins is blue. | Kan her zaman kırmızıdır, oksijeni azalınca koyulaşır. Şemalarda ayırt etmek için mavi çizilir. | Blood is always red and gets darker with less oxygen. Diagrams use blue only to tell the vessels apart.
+k: Nabız | Kalbin her atışında atardamarlarda hissedilen vuruş. | Pulse | The beat felt in the arteries each time the heart pumps.
+k: Küçük kan dolaşımı | Kanın kalp ile akciğerler arasındaki dolaşımı. | Pulmonary circulation | The movement of blood between the heart and the lungs.
+k: Büyük kan dolaşımı | Kanın kalp ile bütün vücut arasındaki dolaşımı. | Systemic circulation | The movement of blood between the heart and the whole body.
+q: Küçük kan dolaşımında kanın oksijen oranı nasıl değişir? | How does the oxygen in blood change in the small circuit?
+a*: Artar | It rises
+a: Azalır | It falls
+a: Değişmez | It stays the same
+x: Kan akciğerlerde oksijen alır. | Blood takes in oxygen in the lungs.
+q: Mikroplarla savaşan kan hücresi hangisidir? | Which blood cell fights germs?
+a: Alyuvar | Red blood cell
+a*: Akyuvar | White blood cell
+a: Kan pulcuğu | Platelet
+x: Alyuvarlar oksijen taşır, kan pulcukları kanamayı durdurur. | Red cells carry oxygen and platelets stop bleeding.
+q: Kan ile dokular arasındaki madde alışverişi nerede olur? | Where are substances exchanged between blood and tissue?
+a: Atardamarlarda | In the arteries
+a: Toplardamarlarda | In the veins
+a*: Kılcal damarlarda | In the capillaries
+x: Kılcal damarların duvarı çok incedir, maddeler buradan geçebilir. | Capillary walls are so thin that substances can pass through.
+@breathing biyoloji 2 w b
+t: Solunum Sistemi | The Respiratory System
+d: Nefesi burundan hava keseciklerine kadar takip et. | Follow a breath from the nose to the air sacs.
+i: Aldığımız hava sırayla burun, yutak, gırtlak ve soluk borusundan geçip akciğerlere ulaşır. Burun havayı temizler, ısıtır ve nemlendirir. | The air we breathe passes through the nose, pharynx, larynx and windpipe to the lungs. The nose cleans, warms and moistens it.
+i: Akciğerlerdeki küçük hava keseciklerinin çevresi kılcal damarlarla sarılıdır. Oksijen havadan kana, karbondioksit kandan havaya burada geçer. Nefes alırken diyafram aşağı iner ve akciğerler genişler. | Tiny air sacs in the lungs are wrapped in capillaries. Here oxygen passes from air to blood and carbon dioxide from blood to air. When you breathe in, the diaphragm moves down and the lungs expand.
+f: alınan hava = nefes sayısı × bir nefesteki hava | Bir dakikada akciğere giren hava | Air entering the lungs in one minute
+e: Diyaframı izle. Nefes alırken hangi yöne hareket ediyor? | Watch the diaphragm. Which way does it move as you breathe in?
+e: Koşuyu seç. Bir dakikada alınan hava dinlenmeye göre kaç katına çıktı? | Choose running. How many times more air is taken in than at rest?
+e: Sigara dumanını aç ve soluk borusuna bak. Tüycüklere ne oluyor? | Turn on cigarette smoke and look in the windpipe. What happens to the tiny hairs?
+l: Soğuk havada ağızdan değil burundan nefes almak akciğere daha ılık ve temiz hava gönderir. Yeşilay, sigara ve diğer bağımlılıklarla mücadele eder. | In cold weather, breathing through the nose sends warmer, cleaner air to the lungs. The Turkish Green Crescent works against smoking and other addictions.
+m: Verdiğimiz nefeste oksijen yoktur. | The air we breathe out has no oxygen. | Verilen havanın yaklaşık %16’sı hâlâ oksijendir. Alınan havada bu oran %21’dir. | About 16% of exhaled air is still oxygen. In the air we breathe in it is 21%.
+k: Gırtlak | Yutak ile soluk borusu arasındaki, ses tellerinin bulunduğu organ. | Larynx | The organ between the pharynx and the windpipe that holds the vocal cords.
+k: Hava keseciği (alveol) | Akciğerde gaz alışverişinin yapıldığı küçük kesecik. | Air sac (alveolus) | A tiny sac in the lung where gases are exchanged.
+k: Diyafram | Akciğerlerin altındaki, nefes almaya yardım eden kas. | Diaphragm | The muscle below the lungs that helps you breathe in.
+q: Hava akciğerlere giderken hangi sırayla ilerler? | In which order does air travel to the lungs?
+a: Burun, soluk borusu, yutak | Nose, windpipe, pharynx
+a*: Burun, yutak, gırtlak, soluk borusu | Nose, pharynx, larynx, windpipe
+a: Gırtlak, burun, yutak | Larynx, nose, pharynx
+x: Yutak burnun arkasındadır, gırtlak ise soluk borusunun üst ucundadır. | The pharynx is behind the nose and the larynx is at the top of the windpipe.
+q: Hava keseciklerinde kandan havaya hangi gaz geçer? | Which gas passes from blood to air in the air sacs?
+a: Oksijen | Oxygen
+a: Azot | Nitrogen
+a*: Karbondioksit | Carbon dioxide
+x: Oksijen ise ters yönde, havadan kana geçer. | Oxygen goes the other way, from air to blood.
+q: Nefes alırken diyafram ne yapar? | What does the diaphragm do as you breathe in?
+a*: Kasılıp aşağı iner | It contracts and moves down
+a: Gevşeyip yukarı çıkar | It relaxes and moves up
+a: Hareket etmez | It does not move
+x: Aşağı inince göğüs boşluğu genişler ve hava içeri dolar. | As it moves down the chest gets bigger and air flows in.
+@excretion biyoloji 2 w b
+t: Boşaltım Sistemi | The Excretory System
+d: Böbreklerin kanı nasıl süzdüğünü ve su içmenin etkisini gör. | See how kidneys filter blood and what drinking water changes.
+i: Hücrelerimiz çalışırken atık maddeler üretir ve bunlar kana karışır. Böbrekler kanı süzer, atıkları suyla birlikte idrara dönüştürür. İdrar üreterle mesaneye taşınır, orada birikir ve üretradan dışarı atılır. | Our cells make waste as they work, and it enters the blood. The kidneys filter the blood and turn the waste and some water into urine. The ureters carry it to the bladder, where it collects before leaving through the urethra.
+i: Vücuttan atık uzaklaştıran başka organlar da vardır. Deri terle su ve tuz, akciğerler karbondioksit ve su buharı, kalın bağırsak ise besin atıklarını atar. Karaciğer zararlı maddeleri daha az zararlı hâle getirir. | Other organs remove waste too. Skin gives off water and salt in sweat, the lungs give off carbon dioxide and water vapour, and the large intestine removes food waste. The liver makes harmful substances less harmful.
+e: Suyu 0,5 litreye indir. İdrarın rengi ve miktarı nasıl değişiyor? | Reduce the water to 0.5 litres. How do the colour and amount of urine change?
+e: Sıcak havada sporu aç. Aynı idrar miktarı için kaç litre su içmelisin? | Turn on sport in hot weather. How much must you drink for the same amount of urine?
+e: Mesaneye bak ve dolmasını bekle. Sonra tıklayıp boşalt. | Watch the bladder fill, then click it to empty it.
+l: İdrarının rengi yeterince su içip içmediğini gösterir. Koyu sarı ise vücudunun suya ihtiyacı vardır. | The colour of your urine shows whether you drink enough. If it is dark yellow, your body needs water.
+m: Böbrekler yalnızca idrar yapar. | Kidneys only make urine. | Böbrekler kanı temizler ve vücuttaki su miktarını dengeler. İdrar bu işin sonucudur. | Kidneys clean the blood and balance the water in the body. Urine is the result.
+k: Üreter | İdrarı böbrekten mesaneye taşıyan boru (idrar borusu). | Ureter | The tube that carries urine from a kidney to the bladder.
+k: Mesane | İdrarın biriktiği, esneyebilen kese (idrar kesesi). | Bladder | The stretchy bag where urine collects.
+k: Üretra | İdrarın vücuttan çıktığı kanal (idrar kanalı). | Urethra | The canal through which urine leaves the body.
+q: İdrar vücutta hangi sırayla ilerler? | In which order does urine travel?
+a: Mesane, üreter, böbrek, üretra | Bladder, ureter, kidney, urethra
+a: Böbrek, üretra, mesane, üreter | Kidney, urethra, bladder, ureter
+a*: Böbrek, üreter, mesane, üretra | Kidney, ureter, bladder, urethra
+x: Üreter mesaneden önce, üretra mesaneden sonra gelir. | The ureter comes before the bladder and the urethra after it.
+q: Az su içince idrar neden koyulaşır? | Why does urine get darker when you drink little?
+a*: Aynı atık daha az suda bulunur | The same waste is in less water
+a: Böbrekler çalışmayı bırakır | The kidneys stop working
+a: Kan idrara karışır | Blood mixes with it
+x: Böbrekler suyu vücutta tutar, idrar yoğunlaşır. | The kidneys keep water in the body, so urine becomes concentrated.
+q: Hangisi vücuttan atık uzaklaştıran bir organ değildir? | Which one does not remove waste from the body?
+a: Deri | The skin
+a: Akciğer | The lungs
+a*: Yemek borusu | The oesophagus
+x: Yemek borusu yalnızca besini mideye taşır. | The oesophagus only carries food to the stomach.
