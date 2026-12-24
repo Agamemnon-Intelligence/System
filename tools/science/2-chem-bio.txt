@@ -29,7 +29,7 @@ x: 23 − 11 = 12. | 23 − 11 = 12.
 @states-of-matter kimya 12
 t: Maddenin Hâlleri | States of Matter
 d: Tanecikleri ısıt ve soğut: katı, sıvı, gaz. | Heat and cool particles: solid, liquid, gas.
-i: Bütün maddeler sürekli hareket eden taneciklerden oluşur. Sıcaklık, bu taneciklerin ortalama hareket enerjisinin ölçüsüdür. | All matter is made of particles that never stop moving. Temperature measures their average kinetic energy.
+i: Bütün maddeler sürekli hareket eden taneciklerden oluşur. Sıcaklık, bu taneciklerin ortalama kinetik enerjisinin ölçüsüdür. | All matter is made of particles that never stop moving. Temperature measures their average kinetic energy.
 i: Katıda tanecikler düzenli dizilir ve yerinde titreşir. Sıvıda birbirinin üzerinden kayar. Gazda ise birbirinden kopup bütün kabı doldurur. | In a solid, particles sit in a pattern and vibrate. In a liquid they slide past each other. In a gas they break apart and fill the container.
 f: T(K) = T(°C) + 273,15 | Mutlak sıcaklık | Absolute temperature
 e: −60 °C’den yavaşça ısıt. Düzen ne zaman bozuluyor? | Warm slowly from −60 °C. When does the pattern break?

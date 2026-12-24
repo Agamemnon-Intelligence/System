@@ -87,7 +87,7 @@ x: Yer çekimi uçuşun her anında aynıdır. | Gravity acts equally at every m
 t: Fren Mesafesi | Stopping Distance
 d: Hız, yol durumu ve dikkat bir aracın nerede duracağını nasıl değiştirir? | How do speed, road surface and attention change where a car stops?
 i: Sürücü engeli görünce hemen duramaz. Önce tepki süresi geçer ve araç bu sırada aynı hızla gider: tepki yolu. Sonra fren başlar: fren yolu. İkisinin toplamı durma mesafesidir. | A driver cannot stop at once. First comes the reaction time, during which the car travels at full speed: the reaction distance. Then the brakes act: the braking distance. Together they are the stopping distance.
-i: Hareket enerjisi hızın karesiyle arttığı için fren yolu da hızın karesiyle uzar. Islak, karlı ve buzlu yolda sürtünme azalır, yol daha da uzar. | Kinetic energy grows with the square of speed, so braking distance does too. On wet, snowy or icy roads friction is lower and the distance is longer still.
+i: Kinetik enerji hızın karesiyle arttığı için fren yolu da hızın karesiyle uzar. Islak, karlı ve buzlu yolda sürtünme azalır, yol daha da uzar. | Kinetic energy grows with the square of speed, so braking distance does too. On wet, snowy or icy roads friction is lower and the distance is longer still.
 f: d = v·t + v² / (2μg) | Tepki yolu + fren yolu (v, m/s cinsinden) | Reaction distance + braking distance (v in m/s)
 e: 50 km/sa ile 100 km/sa için fren yollarını karşılaştır. | Compare braking distances at 50 km/h and 100 km/h.
 e: 50 km/sa hızda buzlu yolda kaç metrede duruluyor? | How many metres does it take to stop from 50 km/h on ice?
@@ -343,7 +343,7 @@ e: Demirin yüzdüğü bir sıvı bul. | Find a liquid in which iron floats.
 e: Buzun suda yüzde kaçı batıyor? Buzdağlarını düşün. | What percentage of ice is under water? Think of icebergs.
 l: Çelik gemi yüzer, çünkü içi hava doludur ve geminin ortalama yoğunluğu sudan azdır. | A steel ship floats because it is full of air, so its average density is less than water’s.
 m: Ağır cisimler batar, hafifler yüzer. | Heavy things sink and light things float. | Belirleyici olan ağırlık değil, yoğunluktur. Koca kütük yüzer, küçük çakıl batar. | Density decides, not weight. A huge log floats while a tiny pebble sinks.
-k: Yoğunluk | Birim hacimdeki madde miktarı, g/cm³. | Density | Mass per unit volume, in g/cm³.
+k: Yoğunluk | Birim hacmin kütlesi, birimi g/cm³. | Density | Mass per unit volume, in g/cm³.
 q: Yoğunluğu 0,8 g/cm³ olan cisim suda ne yapar? | What does an object of density 0.8 g/cm³ do in water?
 a*: Yüzer, %80’i batar | Floats with 80% under water
 a: Batar | Sinks
@@ -612,7 +612,7 @@ a: Diğerleri daha parlak yanar | The others get brighter
 a: Hiçbir şey değişmez | Nothing changes
 x: Tek yol kopar, akım durur. | The only path is broken and the current stops.
 @electric-field fizik 3
-t: Elektrik Alanı | Electric Field
+t: Elektrik Alan | Electric Field
 d: Yükleri sürükle, görünmeyen alanı gör. | Drag charges and see the invisible field.
 i: Her elektrik yükü çevresinde bir alan oluşturur. Başka bir yük bu alana girince kuvvet hisseder. Aynı işaretli yükler iter, zıt işaretliler çeker. | Every electric charge creates a field around it. Another charge in that field feels a force. Like charges repel, opposite charges attract.
 i: Alan çizgileri artı yükten çıkıp eksi yüke girer ve asla kesişmez. Çizgilerin sık olduğu yerde alan güçlüdür. | Field lines leave positive charges, enter negative ones and never cross. Where they crowd together the field is strong.
@@ -623,7 +623,7 @@ e: Bir artı ve bir eksi yükü birbirine yaklaştır. | Bring a positive and a 
 e: Dört yükle simetrik bir desen yap. | Make a symmetric pattern with four charges.
 l: Şimşek, bulutla yer arasındaki elektrik alanı havayı iletken hâle getirecek kadar güçlenince çakar. | Lightning strikes when the field between cloud and ground becomes strong enough to make air conduct.
 m: Alan çizgileri gerçek teller gibi uzayda durur. | Field lines are real strings in space. | Çizgiler yalnızca bizim çizimimizdir. Alan ise çizgilerin arasında da vardır. | Lines are only our drawing. The field exists between them too.
-k: Elektrik alanı | Birim artı yüke etki eden kuvvet, birimi N/C. | Electric field | Force per unit positive charge, in N/C.
+k: Elektrik alan | Birim artı yüke etki eden kuvvet, birimi N/C. | Electric field | Force per unit positive charge, in N/C.
 q: İki yük arasındaki uzaklık 2 katına çıkarsa kuvvet ne olur? | If the distance between two charges doubles, the force…
 a: Yarıya iner | halves
 a*: Dörtte birine iner | falls to a quarter

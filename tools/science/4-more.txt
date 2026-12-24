@@ -1,8 +1,8 @@
 @sound fizik 23
 t: Ses ve Notalar | Sound and Notes
-d: Kendi sesini üret: incelik, şiddet ve tınıyı değiştir. | Make your own sound: change its pitch, loudness and timbre.
+d: Kendi sesini üret: yükseklik, şiddet ve tınıyı değiştir. | Make your own sound: change its pitch, loudness and timbre.
 i: Ses, titreşen bir cismin havayı sıkıştırıp genleştirmesiyle yayılır. Hava tanecikleri kulağına kadar gelmez; yerlerinde ileri geri titreşip enerjiyi birbirine aktarır. | Sound spreads when a vibrating object squeezes and stretches the air. Air particles do not travel to your ear; they vibrate back and forth and pass the energy on.
-i: Frekans sesin inceliğini, genlik şiddetini belirler. Bir çalgının sesinde ana frekansın katları (harmonikler) da vardır; bunların karışımı tınıyı oluşturur. | Frequency sets the pitch and amplitude the loudness. An instrument also produces multiples of its main frequency (harmonics); their mix makes its timbre.
+i: Frekans sesin yüksekliğini (ince ya da kalın oluşunu), genlik ise şiddetini belirler. Bir çalgının sesinde ana frekansın katları (harmonikler) da vardır; bunların karışımı tınıyı oluşturur. | Frequency sets the pitch and amplitude the loudness. An instrument also produces multiples of its main frequency (harmonics); their mix makes its timbre.
 f: v = λ · f | Ses hızı havada (20 °C) yaklaşık 343 m/s | The speed of sound in air (20 °C) is about 343 m/s
 e: Frekansı 220, 440 ve 880 Hz yap. Hepsi aynı nota mı? | Try 220, 440 and 880 Hz. Are they all the same note?
 e: Kırmızı taneciği izle. Yerinden uzaklaşıyor mu? | Watch the red particle. Does it travel away?
@@ -11,7 +11,7 @@ l: Yarasalar insanın duyamadığı kadar tiz sesler çıkarır ve yankısından
 m: Uzayda patlamalar duyulur. | Explosions can be heard in space. | Ses yayılmak için maddeye ihtiyaç duyar. Boşlukta ses yoktur. | Sound needs matter to travel through. There is no sound in a vacuum.
 k: Tını | Aynı notayı çalan iki çalgıyı ayırt etmemizi sağlayan özellik. | Timbre | The quality that lets us tell two instruments apart on the same note.
 k: Harmonik | Ana frekansın tam katı olan titreşim. | Harmonic | A vibration at a whole multiple of the main frequency.
-q: Sesin inceliğini ne belirler? | What determines pitch?
+q: Sesin yüksekliğini (ince ya da kalın oluşunu) ne belirler? | What determines pitch?
 a*: Frekans | Frequency
 a: Genlik | Amplitude
 a: Ses hızı | The speed of sound
@@ -57,7 +57,7 @@ x: Gaz sıkışırsa hareket iletilmez. | If gas compresses, the motion is not p
 @heat-transfer fizik 23
 t: Isı ve Sıcaklık | Heat and Temperature
 d: Sıcak demiri suya değdir, denge sıcaklığını tahmin et. | Touch hot iron to water and predict the final temperature.
-i: Sıcaklık, taneciklerin ortalama hareket enerjisidir. Isı ise sıcak cisimden soğuğa akan enerjidir. Akış sıcaklıklar eşitlenince durur. | Temperature reflects the average kinetic energy of particles. Heat is energy flowing from a hot object to a cold one. The flow stops when temperatures are equal.
+i: Sıcaklık, taneciklerin ortalama kinetik enerjisidir. Isı ise sıcak cisimden soğuğa akan enerjidir. Akış sıcaklıklar eşitlenince durur. | Temperature reflects the average kinetic energy of particles. Heat is energy flowing from a hot object to a cold one. The flow stops when temperatures are equal.
 i: Her maddenin öz ısısı farklıdır: 1 gramını 1 °C ısıtmak için gereken enerji. Suyunki çok büyüktür, bu yüzden su yavaş ısınır ve yavaş soğur. | Each material has its own specific heat: the energy needed to warm 1 gram by 1 °C. Water’s is very high, so it warms and cools slowly.
 f: Q = m · c · ΔT | Alınan ya da verilen ısı | Heat gained or lost
 e: 1 kg demir 90 °C, 1 kg su 20 °C. Denge neden 55 °C değil? | 1 kg iron at 90 °C, 1 kg water at 20 °C. Why is the result not 55 °C?
@@ -356,7 +356,7 @@ x: 4.000.000 cm = 40 km. | 4,000,000 cm = 40 km.
 q: Kuzey Anadolu Fayı hangi türdür? | What type is the North Anatolian Fault?
 a: Uzaklaşan | Diverging
 a: Yaklaşan | Converging
-a*: Yanal kayan | Sliding past
+a*: Yanal yer değiştiren | Sliding past
 x: Bloklar yatay olarak yan yana kayar. | The blocks slide past each other horizontally.
 @water-cycle dunya 12
 t: Su Döngüsü | The Water Cycle
