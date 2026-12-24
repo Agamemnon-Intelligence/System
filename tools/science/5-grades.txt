@@ -1,0 +1,142 @@
+@shadow fizik 12 w
+t: Işık ve Gölge | Light and Shadow
+d: Cismi ışığa yaklaştır, gölgesi neden büyür? | Move an object closer to the light. Why does its shadow grow?
+i: Işık bir kaynaktan her yöne ve doğrular boyunca yayılır. Önüne opak bir cisim çıkarsa arkasına geçemez ve orada tam gölge oluşur. | Light spreads from a source in every direction and in straight lines. If an opaque object is in the way, light cannot pass and a full shadow forms behind it.
+i: Saydam maddeler ışığın çoğunu, yarı saydam maddeler bir kısmını geçirir. Opak maddeler ise geçirmez. | Transparent materials let most light through and translucent ones let some through. Opaque materials let none through.
+f: gölge = cisim × (perde uzaklığı / cisim uzaklığı) | Uzaklıklar ışık kaynağından ölçülür | Distances are measured from the light source
+e: Cismi ışık kaynağına yaklaştır. Gölgenin boyu nasıl değişiyor? | Move the object towards the light. How does the shadow change?
+e: Perdeyi uzaklaştır. Gölge büyüyor mu, küçülüyor mu? | Move the screen away. Does the shadow grow or shrink?
+e: Tahtayı camla değiştir. Gölgeye ne oldu? | Swap the wood for glass. What happened to the shadow?
+l: Güneş saatleri, çubuğun gölgesinin yönüne bakarak zamanı gösterir. | Sundials tell the time from the direction of a rod’s shadow.
+m: Gölge cismin kendisinden çıkan karanlıktır. | A shadow is darkness given off by the object. | Gölge, ışığın ulaşamadığı yerdir. Cisimden hiçbir şey çıkmaz. | A shadow is simply where light does not reach. Nothing comes out of the object.
+k: Tam gölge | Işık kaynağından hiç ışık almayan bölge. | Umbra | The region that gets no light from the source.
+k: Saydam madde | Işığın çoğunu geçiren madde, örneğin cam. | Transparent material | A material that lets most light through, such as glass.
+k: Opak madde | Işığı geçirmeyen madde, örneğin tahta. | Opaque material | A material that lets no light through, such as wood.
+q: Işık kaynağına yakın bir cismin gölgesi, uzaktakine göre nasıldır? | How does the shadow of an object near the light compare with one farther away?
+a*: Daha büyük | Larger
+a: Daha küçük | Smaller
+a: Aynı | The same
+x: Yakındaki cisim daha çok ışını keser. | A nearby object blocks more of the rays.
+q: Gölgenin oluşması ışığın hangi özelliğini gösterir? | Which property of light do shadows show?
+a: Renkli olduğunu | That it is coloured
+a*: Doğrusal yayıldığını | That it travels in straight lines
+a: Isıttığını | That it warms things
+x: Işık bükülüp cismin arkasına dolanamadığı için gölge oluşur. | Shadows form because light does not bend round the object.
+q: Hangisi yarı saydamdır? | Which one is translucent?
+a: Tahta | Wood
+a: Pencere camı | Window glass
+a*: Yağlı kâğıt | Greaseproof paper
+x: Yağlı kâğıt ışığın bir kısmını geçirir, arkası net görünmez. | It lets some light through, but you cannot see clearly behind it.
+@mirrors fizik 23 w
+t: Yansıma ve Aynalar | Reflection and Mirrors
+d: Işığı düz, pürüzlü, çukur ve tümsek yüzeylerden yansıt. | Reflect light from flat, rough, concave and convex surfaces.
+i: Işık bir yüzeye çarpıp geri dönerse buna yansıma denir. Gelen ışının normalle yaptığı açı, yansıyan ışının normalle yaptığı açıya eşittir. | When light bounces off a surface we call it reflection. The incident ray and the reflected ray make equal angles with the normal.
+i: Pürüzsüz yüzeylerde ışınlar düzenli yansır ve görüntü oluşur. Pürüzlü yüzeylerde her ışın başka yöne gider. Çukur ayna paralel ışınları toplar, tümsek ayna dağıtır. | Smooth surfaces reflect rays in an orderly way and form images. On rough surfaces each ray goes a different way. A concave mirror gathers parallel rays and a convex one spreads them.
+f: gelme açısı = yansıma açısı | Yansıma yasası | Law of reflection
+e: Düz aynada gelme açısını 20°, 40° ve 60° yap. Yansıma açısı kaç oluyor? | With the flat mirror set the angle to 20°, 40° and 60°. What is the reflection angle?
+e: Pürüzlü yüzeyi seç. Işınlar neden aynı yöne gitmiyor? | Choose the rough surface. Why do the rays not go the same way?
+e: Çukur ve tümsek aynayı karşılaştır. Hangisi güneş ocağı için uygundur? | Compare the concave and convex mirrors. Which suits a solar cooker?
+l: Virajlardaki tümsek aynalar geniş bir alanı gösterir. Diş hekimi ise yakındaki dişi büyük gösteren çukur ayna kullanır. | Convex mirrors on road bends show a wide area. Dentists use a concave mirror, which enlarges a nearby tooth.
+m: Pürüzlü yüzeyler yansıma yasasına uymaz. | Rough surfaces break the law of reflection. | Her ışın çarptığı küçük yüzeyde yasaya uyar. Yüzey parçaları farklı yönlere baktığı için ışınlar dağılır. | Each ray obeys the law on the tiny patch it hits. The patches face different ways, so the rays scatter.
+k: Normal | Işının yüzeye çarptığı noktada yüzeye dik çizilen doğru. | Normal | The line at right angles to the surface where the ray hits.
+k: Dağınık yansıma | Işınların pürüzlü yüzeyden farklı yönlere yansıması. | Diffuse reflection | Rays reflecting in many directions from a rough surface.
+q: Gelme açısı 35° ise yansıma açısı kaçtır? | If the angle of incidence is 35°, what is the angle of reflection?
+a*: 35°
+a: 55°
+a: 70°
+x: Gelme ve yansıma açıları eşittir. | The two angles are equal.
+q: Hangisinde düzgün yansıma olur? | Which one gives regular reflection?
+a: Halı | A carpet
+a*: Durgun su yüzeyi | A calm water surface
+a: Duvar | A wall
+x: Durgun su pürüzsüzdür, bu yüzden görüntü oluşturur. | Calm water is smooth, so it forms an image.
+q: Mağazalarda geniş alanı görmek için hangi ayna kullanılır? | Which mirror do shops use to watch a wide area?
+a: Düz ayna | Flat mirror
+a: Çukur ayna | Concave mirror
+a*: Tümsek ayna | Convex mirror
+x: Tümsek aynanın görüş alanı geniştir. | A convex mirror has a wide field of view.
+@wire-resistance fizik 23 w
+t: İletkenlik ve Direnç | Conductors and Resistance
+d: Telin cinsini, boyunu ve kalınlığını değiştir, ampulün parlaklığını izle. | Change a wire’s material, length and thickness and watch the bulb.
+i: Bakır ve demir gibi iletkenler elektriği iletir, plastik gibi yalıtkanlar iletmez. İletkenler de akıma bir zorluk gösterir. Buna direnç denir. | Conductors such as copper and iron carry electricity, while insulators such as plastic do not. Even conductors oppose the current a little. This is resistance.
+i: Telin direnci boyu uzadıkça artar, kesiti büyüdükçe azalır ve telin cinsine göre değişir. Direnç büyüyünce akım azalır, ampul sönükleşir. | A wire’s resistance grows with length, falls with thickness and depends on its material. More resistance means less current and a dimmer bulb.
+f: R = ρ · L / A | Telin direnci: özdirenç × uzunluk / kesit alanı | Resistance of a wire: resistivity × length / cross-section
+e: Nikrom telin boyunu iki katına çıkar. Direnç kaç katına çıkıyor? | Double the length of the nichrome wire. How many times bigger is the resistance?
+e: Kesit alanını iki katına çıkar. Direnç ve parlaklık nasıl değişiyor? | Double the cross-section. How do resistance and brightness change?
+e: Aynı ölçülerde bakır, demir ve nikromu karşılaştır. Hangisi en iyi iletken? | Compare copper, iron and nichrome of the same size. Which conducts best?
+l: Tost makinesinin telleri nikromdur: direnci büyük olduğu için akım geçince kızarır. | Toaster wires are nichrome: their high resistance makes them glow red when current flows.
+m: Kalın telin direnci daha büyüktür. | A thicker wire has more resistance. | Kalın telde akım için daha geniş yol vardır, bu yüzden direnci daha küçüktür. | A thick wire gives the current a wider path, so its resistance is smaller.
+k: Direnç | Bir maddenin elektrik akımına gösterdiği zorluk, birimi ohm (Ω). | Resistance | How strongly a material opposes electric current, in ohms (Ω).
+k: Yalıtkan | Elektriği iletmeyen madde. | Insulator | A material that does not conduct electricity.
+q: Telin boyu uzarsa ampulün parlaklığı nasıl değişir? | What happens to the bulb if the wire gets longer?
+a: Artar | It gets brighter
+a*: Azalır | It gets dimmer
+a: Değişmez | No change
+x: Uzun telin direnci büyüktür, akım azalır. | A longer wire has more resistance, so the current falls.
+q: Hangisi elektriği iletmez? | Which one does not conduct electricity?
+a: Bakır tel | Copper wire
+a: Demir çivi | Iron nail
+a*: Plastik cetvel | Plastic ruler
+x: Plastik yalıtkandır. | Plastic is an insulator.
+q: Aynı maddeden, aynı boyda iki telden hangisinin direnci küçüktür? | Two wires have the same material and length. Which has the lower resistance?
+a*: Kalın olanın | The thicker one
+a: İnce olanın | The thinner one
+a: İkisi de eşittir | They are equal
+x: Kesit alanı büyüdükçe direnç azalır. | Resistance falls as the cross-section grows.
+@recycling dunya 12
+t: Atıkları Ayır | Sort the Waste
+d: Her atığı doğru kumbaraya at, neyin geri dönüştüğünü öğren. | Put each item in the right bin and learn what can be recycled.
+i: Kâğıt, plastik, cam ve metal atıklar ayrı toplanırsa yeniden ham madde olur. Meyve ve sebze atıkları ise komposta dönüşüp toprağı besler. | Paper, plastic, glass and metal become raw materials again if they are collected separately. Fruit and vegetable waste turns into compost and feeds the soil.
+i: Kirli ya da yağlı kâğıt, kırık porselen gibi atıklar geri dönüşümü bozar. Onları “diğer” kutusuna atmak gerekir. | Dirty or greasy paper and broken china spoil recycling. They belong in the residual bin.
+f: Azalt → Yeniden kullan → Geri dönüştür | Atık yönetiminde öncelik sırası | The order of priority in waste management
+e: On atığı ayır. Kaçını doğru attın? | Sort ten items. How many did you get right?
+e: “Diğer” kutusuna gidenleri bul. Neden geri dönüştürülemiyorlar? | Find the items for the residual bin. Why can they not be recycled?
+e: Evinizde bugün çıkan atıkları aynı altı gruba ayır. En çok hangisi var? | Sort today’s waste at home into the same six groups. Which is the largest?
+l: Alüminyum içecek kutusunu geri dönüştürmek, onu cevherden üretmekten yaklaşık yüzde 95 daha az enerji ister. | Recycling an aluminium can takes about 95 per cent less energy than making the metal from ore.
+m: Her kâğıt geri dönüştürülebilir. | All paper can be recycled. | Yağlı ve kirli kâğıtlar geri dönüştürülemez. Temiz ve kuru olanlar ayrılmalıdır. | Greasy or dirty paper cannot. Only clean, dry paper should be separated.
+k: Geri dönüşüm | Atıkların işlenip yeniden ham madde ya da ürün hâline getirilmesi. | Recycling | Processing waste into raw materials or products again.
+k: Kompost | Organik atıkların çürümesiyle oluşan gübre. | Compost | Fertiliser made by letting organic waste rot down.
+q: Hangisi cam kumbarasına atılmaz? | Which one must not go in the glass bin?
+a: Reçel kavanozu | Jam jar
+a*: Kırık porselen tabak | Broken china plate
+a: Maden suyu şişesi | Mineral water bottle
+x: Porselen camla birlikte erimez, geri dönüşümü bozar. | China does not melt with glass and spoils the recycling.
+q: Elma kabuğu en iyi nasıl değerlendirilir? | What is the best use for apple peel?
+a*: Kompost yapılarak | Making compost
+a: Plastikle birlikte toplanarak | Collecting it with plastic
+a: Yakılarak | Burning it
+x: Organik atıklar kompostla toprağa geri döner. | Organic waste returns to the soil as compost.
+q: Atık yönetiminde önce hangisi gelir? | What comes first in waste management?
+a: Geri dönüştürmek | Recycling
+a*: Atığı azaltmak | Reducing waste
+a: Çöpe atmak | Throwing it away
+x: En iyi atık, hiç oluşmayandır. | The best waste is the waste never made.
+@star-life dunya 23 w
+t: Yıldızların Yaşamı | The Life of Stars
+d: Kütlesini seç, yıldızın doğumunu ve sonunu izle. | Choose a mass and watch a star from birth to its end.
+i: Yıldızlar gaz ve toz bulutlarının, yani bulutsuların kütle çekimiyle çökmesiyle doğar. Ömürlerinin çoğunda merkezlerindeki hidrojeni helyuma dönüştürerek ışık yayarlar. | Stars are born when clouds of gas and dust, called nebulae, collapse under gravity. For most of their lives they shine by turning hydrogen into helium in their cores.
+i: Yıldızın sonunu kütlesi belirler. Güneş gibi yıldızlar beyaz cüceye dönüşür. Çok büyük kütleli yıldızlar süpernova olarak patlar, geriye nötron yıldızı ya da kara delik kalır. | A star’s mass decides its end. Stars like the Sun become white dwarfs. Very massive stars explode as supernovae and leave a neutron star or a black hole.
+f: ömür ≈ 10 milyar yıl × M⁻²·⁵ | Yaklaşık ömür, M: Güneş kütlesi cinsinden kütle | Approximate lifetime, M: mass in Suns
+e: Kütleyi 1 Güneş yap ve yaşamını baştan izle. Sonunda ne kalıyor? | Set the mass to 1 Sun and watch from birth. What is left at the end?
+e: Kütleyi 10 ve 25 yap. Sonları nasıl farklı? | Try masses of 10 and 25. How do their ends differ?
+e: Büyük kütleli yıldız mı, küçük kütleli yıldız mı daha uzun yaşıyor? | Which lives longer, a high-mass or a low-mass star?
+l: Vücudundaki kalsiyum ve kanındaki demir, eski yıldızların içinde ve patlamalarında oluştu. | The calcium in your bones and the iron in your blood formed in old stars and their explosions.
+m: Büyük yıldızlar daha çok yakıtları olduğu için daha uzun yaşar. | Big stars live longer because they have more fuel. | Yakıtlarını çok daha hızlı tüketirler, bu yüzden daha kısa yaşarlar. | They burn their fuel far faster, so their lives are shorter.
+k: Bulutsu | Uzaydaki gaz ve toz bulutu. | Nebula | A cloud of gas and dust in space.
+k: Süpernova | Büyük kütleli bir yıldızın ömrünün sonundaki patlama. | Supernova | The explosion at the end of a massive star’s life.
+k: Beyaz cüce | Güneş benzeri yıldızlardan geriye kalan küçük, sıcak cisim. | White dwarf | The small, hot remnant of a Sun-like star.
+q: Yıldızlar nerede doğar? | Where are stars born?
+a*: Bulutsularda | In nebulae
+a: Kara deliklerde | In black holes
+a: Gezegenlerde | On planets
+x: Bulutsudaki gaz ve toz çökerek yıldızı oluşturur. | Gas and dust in a nebula collapse to form a star.
+q: Güneş ömrünün sonunda neye dönüşecek? | What will the Sun become at the end of its life?
+a: Kara deliğe | A black hole
+a*: Beyaz cüceye | A white dwarf
+a: Nötron yıldızına | A neutron star
+x: Güneş’in kütlesi süpernova için yeterli değildir. | The Sun does not have enough mass for a supernova.
+q: Hangi yıldızın ömrü daha kısadır? | Which star has the shorter life?
+a: 1 Güneş kütleli | One with 1 solar mass
+a*: 20 Güneş kütleli | One with 20 solar masses
+a: İkisi de eşittir | They are equal
+x: Büyük kütleli yıldız yakıtını çok hızlı tüketir. | A massive star uses up its fuel very quickly.

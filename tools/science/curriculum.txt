@@ -1,0 +1,832 @@
+@5 fen 1
+t: Gökyüzündeki Komşularımız ve Biz | Our Neighbours in the Sky and Us
+d: Güneş’i ve Ay’ı tanı, Ay’ın neden biçim değiştirir gibi göründüğünü keşfet. | Get to know the Sun and the Moon and find out why the Moon seems to change shape.
+k: Gökyüzündeki Komşumuz: Güneş | Our neighbour the Sun
+k: Gökyüzündeki Komşumuz: Ay | Our neighbour the Moon
+k: Dünyamız ve Gökyüzündeki Komşularımız | Earth and its neighbours in the sky
+o: FB.5.1.1 - Güneş’in yapısı ve dönme hareketi ile ilgili bilgi toplayabilme | Gather information on the Sun’s structure and rotation
+o: FB.5.1.2 moon-phases Ay’ın özellikleri, dönme ve dolanma hareketleri ile ilgili bilimsel çıkarım yapabilme | Make inferences about the Moon’s features, rotation and orbit
+o: FB.5.1.3 moon-phases Ay’ın evrelerini temsil eden bilimsel model oluşturabilme | Build a model of the phases of the Moon
+o: FB.5.1.4 moon-phases,solar-system Güneş, Dünya ve Ay’ın birbirlerine göre hareketlerini ve hacimsel büyüklüklerini temsil eden bilimsel model oluşturabilme | Model the relative motions and sizes of the Sun, Earth and Moon
+q: Ay’ın evreleri neden oluşur? | Why does the Moon have phases?
+a: Dünya’nın gölgesi Ay’ı örttüğü için | Earth’s shadow covers the Moon
+a*: Ay’ın aydınlık yüzünün farklı kısımlarını gördüğümüz için | We see different parts of its sunlit side
+a: Ay’ın biçimi değiştiği için | The Moon changes shape
+x: Ay’ın yarısı hep aydınlıktır. Ay dolandıkça bu yarının ne kadarını gördüğümüz değişir. | Half of the Moon is always lit. As it orbits, we see more or less of that half.
+q: Büyükten küçüğe sıralama hangisidir? | Which order goes from largest to smallest?
+a*: Güneş, Dünya, Ay | Sun, Earth, Moon
+a: Güneş, Ay, Dünya | Sun, Moon, Earth
+a: Dünya, Güneş, Ay | Earth, Sun, Moon
+x: Ay küçüktür ama yakın olduğu için Güneş kadar büyük görünür. | The Moon is small, but it is close, so it looks as big as the Sun.
+q: Ay’ın Dünya’dan görünen yüzü neden hep aynıdır? | Why do we always see the same side of the Moon?
+a: Ay kendi çevresinde dönmediği için | The Moon does not spin
+a*: Dönme ve dolanma süreleri eşit olduğu için | It spins once in each orbit
+a: Dünya dönmediği için | Earth does not spin
+x: Ay kendi çevresinde bir kez dönerken Dünya’nın çevresinde de bir kez dolanır. | The Moon turns once in the time it takes to go round Earth.
+q: Yeni ay evresinde Ay’ı neden göremeyiz? | Why can we not see the Moon at new moon?
+a*: Aydınlık yüzü bize dönük olmadığı için | Its lit side faces away from us
+a: Ay çok uzaklaştığı için | It has moved far away
+a: Güneş söndüğü için | The Sun goes out
+x: Yeni ayda Ay, Güneş ile Dünya arasındadır. | At new moon the Moon is between the Sun and Earth.
+@5 fen 2
+t: Kuvveti Tanıyalım | Getting to Know Force
+d: Kuvveti ölç, kütleyle ağırlığı ayır, sürtünmeyi farklı zeminlerde karşılaştır. | Measure force, tell mass from weight and compare friction on different surfaces.
+k: Kuvvet ve Kuvvetin Ölçülmesi | Force and measuring force
+k: Kütle ve Ağırlık İlişkisi | Mass and weight
+k: Sürtünme Kuvveti | Friction
+o: FB.5.2.1 forces Kuvveti büyüklüğü ile operasyonel tanımlayabilme | Define force by its size
+o: FB.5.2.2 spring Basit araç gereçle bilimsel bir dinamometre modeli oluşturabilme | Build a simple model of a force meter
+o: FB.5.2.3 spring Kütle ve ağırlık kavramlarını karşılaştırabilme | Compare mass and weight
+o: FB.5.2.4 forces,braking-distance Sürtünme kuvvetinin çeşitli ortamlardaki etkilerine yönelik tümevarımsal akıl yürütebilme | Reason about the effects of friction in different settings
+q: Kuvvet hangi araçla ölçülür? | What do we use to measure force?
+a: Eşit kollu terazi | A balance
+a*: Dinamometre | A force meter
+a: Termometre | A thermometer
+x: Dinamometrenin içindeki yay kuvvetle uzar. Birimi newtondur (N). | The spring inside stretches with force. The unit is the newton (N).
+q: Bir astronot Ay’a gidince ne değişir? | What changes when an astronaut goes to the Moon?
+a: Kütlesi | Their mass
+a*: Ağırlığı | Their weight
+a: İkisi de | Both
+x: Madde miktarı aynı kalır, ona etki eden çekim kuvveti azalır. | The amount of matter stays the same, but the pull of gravity is smaller.
+q: Aynı kutuyu itmek en çok hangi zeminde zordur? | On which floor is the same box hardest to push?
+a: Buz | Ice
+a: Cilalı ahşap | Polished wood
+a*: Halı | Carpet
+x: Pürüzlü zeminde sürtünme daha büyüktür. | Friction is larger on a rough surface.
+q: Kışın araçlara neden kış lastiği takılır? | Why do cars use winter tyres?
+a*: Sürtünmeyi artırmak için | To increase friction
+a: Sürtünmeyi azaltmak için | To reduce friction
+a: Ağırlığı azaltmak için | To reduce weight
+x: Sürtünme artınca araç daha kısa mesafede durur. | With more friction the car stops in a shorter distance.
+@5 fen 3
+t: Canlıların Yapısına Yolculuk | A Journey into Living Things
+d: Bitki ve hayvan hücresinin bölümlerini keşfet, hücreden organizmaya uzanan düzeni öğren. | Explore plant and animal cells and learn how cells build up into an organism.
+k: Hücre ve Organelleri | The cell and its organelles
+k: Destek ve Hareket Sistemi | The support and movement system
+o: FB.5.3.1 cell-explorer Bitki ve hayvan hücrelerini temel kısımları ve özellikleri açısından karşılaştırabilme | Compare the main parts and features of plant and animal cells
+o: FB.5.3.2 - Hücre-doku-organ-sistem-organizma kavramlarını yapılandırabilme | Connect cell, tissue, organ, system and organism
+o: FB.5.3.3 - Destek ve hareket sistemine ait yapıları sınıflandırabilme | Classify the parts of the support and movement system
+o: FB.5.3.4 - Destek ve hareket sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on keeping bones and muscles healthy
+q: Hangisi bitki hücresinde olup hayvan hücresinde bulunmaz? | Which is found in a plant cell but not in an animal cell?
+a: Çekirdek | Nucleus
+a: Hücre zarı | Cell membrane
+a*: Hücre duvarı | Cell wall
+x: Hücre duvarı bitki hücresine sağlamlık ve biçim verir. | The cell wall gives a plant cell strength and shape.
+q: Küçükten büyüğe doğru sıralama hangisidir? | Which order goes from smallest to largest?
+a*: Hücre, doku, organ, sistem | Cell, tissue, organ, system
+a: Doku, hücre, organ, sistem | Tissue, cell, organ, system
+a: Organ, doku, hücre, sistem | Organ, tissue, cell, system
+x: Benzer hücreler dokuyu, dokular organı, organlar sistemi oluşturur. | Similar cells form tissues, tissues form organs and organs form systems.
+q: Hücrenin yaşamsal olaylarını yöneten bölüm hangisidir? | Which part controls the activities of the cell?
+a: Sitoplazma | Cytoplasm
+a*: Çekirdek | Nucleus
+a: Koful | Vacuole
+x: Çekirdek, hücrenin yönetim bilgisini taşıyan DNA’yı içerir. | The nucleus holds the DNA, which carries the cell’s instructions.
+q: Kemiklerin birbirine bağlandığı yere ne denir? | What do we call the place where bones meet?
+a: Kas | Muscle
+a*: Eklem | Joint
+a: Kıkırdak | Cartilage
+x: Oynar eklemler hareket etmemizi sağlar. | Movable joints let us move.
+@5 fen 4
+t: Işığın Dünyası | The World of Light
+d: Işığın nasıl yayıldığını, nelerin içinden geçtiğini ve gölgenin nasıl oluştuğunu gör. | See how light travels, what it passes through and how shadows form.
+k: Işığın Yayılması | How light travels
+k: Maddenin Işık Geçirgenliği | Which materials let light through
+k: Tam Gölgenin Oluşumu | How a full shadow forms
+o: FB.5.4.1 shadow Bir kaynaktan çıkan ışığın her yönde doğrusal bir yol izlediğini bilimsel olarak gözlemleyebilme | Observe that light leaves a source in straight lines in every direction
+o: FB.5.4.2 shadow Maddeleri ışığı geçirme durumlarına göre sınıflandırabilme | Classify materials by how much light they let through
+o: FB.5.4.3 shadow Tam gölgeyi bilimsel olarak gözlemleyebilme | Observe a full shadow
+q: Işık nasıl yayılır? | How does light travel?
+a: Yalnızca yukarı doğru | Only upwards
+a*: Her yöne ve doğrular boyunca | In every direction, in straight lines
+a: Eğri çizgiler boyunca | Along curved lines
+x: Işık kaynaktan her yöne çıkar ve düz gider. | Light leaves the source in every direction and goes straight.
+q: Hangi üçlü sırasıyla saydam, yarı saydam ve opaktır? | Which three are transparent, translucent and opaque, in that order?
+a*: Cam, yağlı kâğıt, tahta | Glass, greaseproof paper, wood
+a: Tahta, cam, yağlı kâğıt | Wood, glass, greaseproof paper
+a: Yağlı kâğıt, tahta, cam | Greaseproof paper, wood, glass
+x: Cam ışığın çoğunu, yağlı kâğıt bir kısmını geçirir, tahta geçirmez. | Glass lets most light through, greaseproof paper some and wood none.
+q: Perde ve ışık sabitken cisim ışığa yaklaşırsa gölge ne olur? | The light and screen stay still and the object moves towards the light. What happens to the shadow?
+a: Küçülür | It shrinks
+a*: Büyür | It grows
+a: Kaybolur | It vanishes
+x: Cisim daha çok ışını keser. | The object blocks more rays.
+q: Hangi maddenin arkasında tam gölge oluşur? | Behind which material does a full shadow form?
+a: Saydam | Transparent
+a: Yarı saydam | Translucent
+a*: Opak | Opaque
+x: Opak madde ışığı hiç geçirmez. | An opaque material lets no light through.
+@5 fen 5
+t: Maddenin Doğası | The Nature of Matter
+d: Tanecikleri hareket hâlinde izle, ısı ile sıcaklığı ayır, hâl değişimini dene. | Watch particles move, tell heat from temperature and try changes of state.
+k: Maddenin Tanecikli Yapısı | Matter is made of particles
+k: Isı ve Sıcaklık | Heat and temperature
+k: Maddenin Hâl Değişimi | Changes of state
+k: Madde ve Isı | Matter and heat
+o: FB.5.5.1 states-of-matter,diffusion Maddeleri tanecikli, boşluklu ve hareketli yapısına göre sınıflandırabilme | Classify matter by its particles, the gaps between them and their motion
+o: FB.5.5.2 heat-transfer Isı ve sıcaklık kavramlarını karşılaştırabilme | Compare heat and temperature
+o: FB.5.5.3 heat-transfer Sıcaklığı farklı olan sıvıların karıştırılması sonucu ısı alışverişi olduğuna yönelik bilimsel çıkarım yapabilme | Infer that heat is exchanged when liquids at different temperatures mix
+o: FB.5.5.4 states-of-matter Maddenin ısı etkisiyle hâl değiştirebileceğini bilimsel gözleme dayalı tahmin edebilme | Predict that heat can change the state of matter
+o: FB.5.5.5 - Maddeleri ısı iletimi bakımından sınıflandırabilme | Classify materials by how well they conduct heat
+o: FB.5.5.6 heat-transfer Isı yalıtımını gösteren bilimsel model oluşturabilme | Build a model that shows thermal insulation
+q: Tanecikler arasındaki boşluk en çok hangi hâldedir? | In which state are the gaps between particles largest?
+a: Katı | Solid
+a: Sıvı | Liquid
+a*: Gaz | Gas
+x: Gaz tanecikleri birbirinden uzaktır ve bulundukları kabı doldurur. | Gas particles are far apart and fill their container.
+q: Isı hangi yönde akar? | Which way does heat flow?
+a*: Sıcaktan soğuğa | From hot to cold
+a: Soğuktan sıcağa | From cold to hot
+a: Büyük cisimden küçüğe | From large objects to small ones
+x: Isı alışverişi sıcaklıklar eşitlenince durur. | The exchange stops when the temperatures are equal.
+q: 20 °C ve 60 °C’deki eşit miktarda su karıştırılırsa son sıcaklık ne olabilir? | Equal amounts of water at 20 °C and 60 °C are mixed. What could the final temperature be?
+a: 80 °C
+a*: 40 °C
+a: 20 °C
+x: Son sıcaklık iki değerin arasındadır. Miktarlar eşitse ortasıdır. | It lies between the two values, and halfway if the amounts are equal.
+q: Tencere saplarının plastik olmasının nedeni nedir? | Why are saucepan handles made of plastic?
+a: Isıyı iyi ilettiği için | It conducts heat well
+a*: Isıyı kötü ilettiği için | It conducts heat poorly
+a: Ağır olduğu için | It is heavy
+x: Isı yalıtkanı olan plastik elimizi yanmaktan korur. | Plastic is a thermal insulator and protects our hands.
+@5 fen 6
+t: Yaşamımızdaki Elektrik | Electricity in Our Lives
+d: Devre kur, pili ve ampulü değiştir, parlaklığı neyin etkilediğini bul. | Build a circuit, change the battery and bulbs and find what affects brightness.
+k: Devre Elemanlarının Sembolleri ve Devre Şeması | Circuit symbols and diagrams
+k: Basit Bir Elektrik Devresinde Ampul Parlaklığını Etkileyen Değişkenler | What affects bulb brightness in a simple circuit
+o: FB.5.6.1 - Bir elektrik devresindeki elemanları sembollerinin olup olmamasına göre sınıflandırabilme | Classify circuit parts by whether they have a symbol
+o: FB.5.6.2 circuits Şemasını çizdiği elektrik devresine uygun deney yapabilme | Experiment with a circuit that matches a diagram
+o: FB.5.6.3 circuits Bir elektrik devresindeki ampul parlaklığını etkileyen değişkenlerin neler olduğuna ilişkin hipotez oluşturabilme | Form a hypothesis about what affects bulb brightness
+q: Tek ampullü devreye bir pil daha uygun biçimde eklenirse ne olur? | A second battery is correctly added in line to a circuit with one bulb. What happens?
+a*: Ampul daha parlak yanar | The bulb gets brighter
+a: Ampul söner | The bulb goes out
+a: Parlaklık değişmez | Nothing changes
+x: Pil sayısı artınca devredeki akım artar. | More batteries give a larger current.
+q: Anahtar açıkken ampul neden yanmaz? | Why does the bulb stay off when the switch is open?
+a: Pil bittiği için | The battery is flat
+a*: Devre tamamlanmadığı için | The circuit is not complete
+a: Ampul bozulduğu için | The bulb is broken
+x: Açık anahtar devrede boşluk bırakır, akım geçmez. | An open switch leaves a gap, so no current flows.
+q: Aynı pile art arda (seri) bağlı ampul sayısı artarsa her ampulün parlaklığı nasıl değişir? | More bulbs are added in line to the same battery. How does each bulb change?
+a: Artar | It gets brighter
+a*: Azalır | It gets dimmer
+a: Değişmez | No change
+x: Akım azalır, bu yüzden ampuller sönükleşir. | The current falls, so the bulbs are dimmer.
+q: Pil sayısının parlaklığa etkisini araştırırken ne değiştirilir? | You are testing how the number of batteries affects brightness. What do you change?
+a: Pil ve ampul sayısı | Batteries and bulbs
+a*: Yalnızca pil sayısı | Only the number of batteries
+a: Yalnızca ampul sayısı | Only the number of bulbs
+x: Kontrollü deneyde bir seferde yalnızca bir değişken değiştirilir. | In a fair test only one variable changes at a time.
+@5 fen 7
+t: Sürdürülebilir Yaşam ve Geri Dönüşüm | Sustainable Living and Recycling
+d: Atıkları doğru ayır, hangilerinin yeniden kullanılabildiğini öğren. | Sort waste correctly and learn what can be used again.
+k: Evsel Atıklar ve Geri Dönüşüm | Household waste and recycling
+o: FB.5.7.1 recycling Evsel atıklarda geri dönüştürülebilen ve dönüştürülemeyen maddeleri sınıflandırabilme | Sort household waste into recyclable and non-recyclable
+o: FB.5.7.2 recycling Kaynakların etkili kullanımı konusunda geri dönüşümün önemli olduğuna yönelik bilimsel çıkarım yapabilme | Infer why recycling matters for using resources well
+o: FB.5.7.3 - Yakın çevresinde atık yönetiminin uygulanabilirliğine ilişkin deneyimlerini yansıtabilme | Reflect on how waste is managed nearby
+q: Hangisi geri dönüştürülemez? | Which one cannot be recycled?
+a: Gazete | Newspaper
+a: Cam şişe | Glass bottle
+a*: Kullanılmış peçete | Used tissue
+x: Kirli ve kısa lifli kâğıtlar geri dönüştürülemez. | Dirty paper with short fibres cannot be recycled.
+q: Geri dönüşüm neden önemlidir? | Why does recycling matter?
+a*: Ham madde ve enerji tasarrufu sağlar | It saves raw materials and energy
+a: Atık miktarını artırır | It makes more waste
+a: Doğal kaynakları daha hızlı tüketir | It uses up natural resources faster
+x: Atıktan üretim çoğu zaman ham maddeden üretime göre daha az enerji ister. | Making things from waste usually needs less energy than starting from raw materials.
+q: Sıfır Atık uygulamasında cam atıklar hangi renk kumbaraya atılır? | In Türkiye’s Zero Waste scheme, which colour bin is for glass?
+a: Mavi | Blue
+a*: Yeşil | Green
+a: Sarı | Yellow
+x: Mavi kâğıt, sarı plastik, yeşil cam içindir. | Blue is for paper, yellow for plastic and green for glass.
+q: Eski kavanozu kalemlik yapmak neye örnektir? | Turning an old jar into a pencil holder is an example of what?
+a: Geri dönüşüm | Recycling
+a*: Yeniden kullanım | Reuse
+a: Kompost | Composting
+x: Kavanoz işlenmeden başka bir amaçla kullanılmıştır. | The jar is used for something else without being processed.
+@6 fen 1
+t: Güneş Sistemi ve Tutulmalar | The Solar System and Eclipses
+d: Gezegenleri karşılaştır, Güneş ve Ay tutulmasını kendin oluştur. | Compare the planets and create solar and lunar eclipses yourself.
+k: Güneş Sistemi | The solar system
+k: Güneş ve Ay Tutulmaları | Solar and lunar eclipses
+o: FB.6.1.1 solar-system Güneş sistemindeki gezegenleri niteliklerine göre sınıflandırabilme | Classify the planets by their features
+o: FB.6.1.2 solar-system Güneş sistemi ile ilgili bilimsel model oluşturabilme | Build a model of the solar system
+o: FB.6.1.3 eclipses Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme | Make inferences about solar and lunar eclipses
+o: FB.6.1.4 eclipses Güneş ve Ay tutulması ile ilgili bilimsel model oluşturabilme | Build a model of solar and lunar eclipses
+q: Güneş tutulmasında ortada hangi gök cismi vardır? | Which body is in the middle during a solar eclipse?
+a: Dünya | Earth
+a*: Ay | The Moon
+a: Güneş | The Sun
+x: Ay, Güneş ile Dünya arasına girer ve gölgesi Dünya’ya düşer. | The Moon passes between the Sun and Earth and casts its shadow on Earth.
+q: Ay tutulması hangi evrede olur? | At which phase does a lunar eclipse happen?
+a: Yeni ay | New moon
+a: İlk dördün | First quarter
+a*: Dolunay | Full moon
+x: Dünya ortadadır ve gölgesi Ay’a düşer. | Earth is in the middle and its shadow falls on the Moon.
+q: Hangisi gaz yapılı gezegendir? | Which one is a gas planet?
+a: Mars | Mars
+a*: Jüpiter | Jupiter
+a: Venüs | Venus
+x: Merkür, Venüs, Dünya ve Mars karasal gezegenlerdir. | Mercury, Venus, Earth and Mars are rocky planets.
+q: Neden her ay tutulma olmaz? | Why is there not an eclipse every month?
+a*: Ay’ın yörüngesi eğik olduğu için | The Moon’s orbit is tilted
+a: Ay bazen dolanmadığı için | The Moon sometimes stops orbiting
+a: Güneş hareket ettiği için | The Sun moves
+x: Ay çoğu zaman Dünya–Güneş doğrultusunun üstünden ya da altından geçer. | The Moon usually passes above or below the Earth–Sun line.
+@6 fen 2
+t: Kuvvetin Etkisinde Hareket | Motion Under Forces
+d: Kuvvetleri birleştir, dengeyi boz, hareketi grafikten oku. | Combine forces, upset the balance and read motion from a graph.
+k: Bileşke Kuvvet | Net force
+k: Sabit Süratli ve Sabit Hızlı Hareket | Motion at constant speed and velocity
+o: FB.6.2.1 forces Bir cisme etki eden aynı doğrultudaki kuvvetler arasındaki ilişkileri açıklayarak bileşke kuvveti yapılandırabilme | Work out the net force from forces along one line
+o: FB.6.2.2 forces Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme | Experiment with balanced and unbalanced forces
+o: FB.6.2.3 motion-graphs Sürat ve hız kavramlarını karşılaştırabilme | Compare speed and velocity
+q: Bir cisme aynı yönde 5 N ve 3 N kuvvet uygulanıyor. Bileşke kaç N’dur? | Forces of 5 N and 3 N act on an object in the same direction. What is the net force?
+a: 2 N
+a*: 8 N
+a: 15 N
+x: Aynı yönlü kuvvetler toplanır: 5 + 3 = 8 N. | Forces in the same direction add: 5 + 3 = 8 N.
+q: Zıt yönlü 10 N ve 10 N kuvvetin etkisindeki duran cisim ne yapar? | An object at rest feels 10 N each way in opposite directions. What does it do?
+a*: Durmaya devam eder | It stays at rest
+a: Hızlanır | It speeds up
+a: Sağa gider | It moves right
+x: Bileşke kuvvet sıfırdır, kuvvetler dengelenmiştir. | The net force is zero, so the forces are balanced.
+q: Bir koşucu 100 m’yi 20 saniyede koşuyor. Ortalama sürati nedir? | A runner covers 100 m in 20 seconds. What is the average speed?
+a: 2 m/s
+a*: 5 m/s
+a: 20 m/s
+x: Sürat = yol / zaman = 100 / 20 = 5 m/s. | Speed = distance / time = 100 / 20 = 5 m/s.
+q: Hız ile sürat arasındaki fark nedir? | How do velocity and speed differ?
+a: Fark yoktur | They are the same
+a*: Hızın yönü de vardır | Velocity also has a direction
+a: Süratin birimi yoktur | Speed has no unit
+x: “Kuzeye 60 km/sa” hızdır, “60 km/sa” sürattir. | “60 km/h north” is a velocity and “60 km/h” is a speed.
+@6 fen 3
+t: Canlılarda Sistemler | Systems in Living Things
+d: Üremeyi, büyümeyi ve vücudu yöneten sinir sistemini tanı. | Learn about reproduction, growth and the nervous system that runs the body.
+k: Bitki ve Hayvanlarda Üreme, Büyüme ve Gelişme | Reproduction, growth and development in plants and animals
+k: Denetleyici ve Düzenleyici Sistemler | Control and regulation systems
+o: FB.6.3.1 - Eşeyli ve eşeysiz üremeyi karşılaştırabilme | Compare sexual and asexual reproduction
+o: FB.6.3.2 - Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme | Make inferences about reproduction and growth in plants
+o: FB.6.3.3 - Tohumun çimlenmesine etki eden faktörlere ilişkin hipotez oluşturabilme | Form a hypothesis about what affects germination
+o: FB.6.3.4 - Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme | Make inferences about reproduction and growth in animals
+o: FB.6.3.5 - İnsanda üremeyi sağlayan yapı ve organlar arasındaki ilişkileri çözümleyebilme | Analyse the human reproductive organs
+o: FB.6.3.6 neuron Sinir sisteminin görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the work of the nervous system on a model
+o: FB.6.3.7 - İç salgı bezlerinin vücut için önemini yapılandırabilme | Explain why the endocrine glands matter
+o: FB.6.3.8 - Çocukluktan ergenliğe geçişte oluşan bedensel ve ruhsal değişimleri genelleyebilme | Generalise about the changes of puberty
+o: FB.6.3.9 - Denetleyici ve düzenleyici sistemlerin sağlığı için yapılması gerekenlerle ilgili bilgi toplayabilme | Gather information on keeping these systems healthy
+q: Sinir hücresinin görevi nedir? | What does a nerve cell do?
+a: Besinleri sindirmek | Digests food
+a*: Uyarıları iletmek | Carries signals
+a: Oksijen taşımak | Carries oxygen
+x: Uyarılar sinir hücresi boyunca elektriksel ileti olarak ilerler. | Signals travel along the nerve cell as electrical impulses.
+q: Çimlenme için hangisi gerekli değildir? | Which is not needed for most seeds to germinate?
+a: Su | Water
+a: Uygun sıcaklık | A suitable temperature
+a*: Toprak | Soil
+x: Çoğu tohum su, oksijen ve uygun sıcaklık bulunca topraksız da çimlenir. | Given water, oxygen and warmth, most seeds sprout even without soil.
+q: Çileğin sürünücü gövdeyle çoğalması neye örnektir? | Strawberries spread by runners. What is this an example of?
+a*: Eşeysiz üreme | Asexual reproduction
+a: Eşeyli üreme | Sexual reproduction
+a: Tozlaşma | Pollination
+x: Tek bir ata canlıdan, onunla aynı kalıtsal özellikte yavrular oluşur. | One parent produces offspring with the same genes.
+q: Hormonları hangi yapılar üretir? | What makes hormones?
+a: Kaslar | Muscles
+a*: İç salgı bezleri | Endocrine glands
+a: Kemikler | Bones
+x: Hormonlar kana karışır ve ilgili organları uyarır. | Hormones enter the blood and act on particular organs.
+@6 fen 4
+t: Işığın Yansıması ve Renkler | Reflection of Light and Colours
+d: Işığı farklı aynalarla yansıt, renkleri birleştirip beyaz ışığı elde et. | Reflect light with different mirrors and mix colours into white light.
+k: Işığın Yansıması | Reflection of light
+k: Aynalar | Mirrors
+k: Işığın Soğurulması | Absorption of light
+o: FB.6.4.1 mirrors Işığın farklı yüzeylerdeki yansıma olaylarına ilişkin bilimsel çıkarım yapabilme | Make inferences about reflection from different surfaces
+o: FB.6.4.2 mirrors Işığın yansımasında gelen ışın, yansıyan ışın ve yüzeyin normali arasındaki ilişki ile ilgili kanıt kullanabilme | Use evidence to relate the incident ray, reflected ray and normal
+o: FB.6.4.3 mirrors Günlük hayattaki ayna çeşitlerine ilişkin bilimsel çıkarım yapabilme | Make inferences about everyday kinds of mirror
+o: FB.6.4.4 - Işığın madde ile etkileşimi sonucunda soğurulabileceğini bilimsel olarak gözlemleyebilme | Observe that matter can absorb light
+o: FB.6.4.5 color-mixing Beyaz ışığın tüm ışık renklerinin bileşiminden oluştuğuna ilişkin bilimsel çıkarım yapabilme | Infer that white light is made of all the colours
+o: FB.6.4.6 - Cisimlerin siyah, beyaz ve renkli görünmesini bilimsel olarak gözlemleyebilme | Observe why objects look black, white or coloured
+o: FB.6.4.7 - Güneş enerjisinin günlük hayat ve teknolojideki yenilikçi uygulamalarına ilişkin eleştirel düşünebilme | Think critically about new uses of solar energy
+q: Işın aynaya normalle 30° açı yaparak geliyor. Yansıma açısı kaçtır? | A ray hits a mirror at 30° to the normal. What is the angle of reflection?
+a*: 30°
+a: 60°
+a: 150°
+x: Gelme açısı yansıma açısına eşittir. | The two angles are equal.
+q: Kırmızı, yeşil ve mavi ışık eşit parlaklıkta birleşirse ne görülür? | Red, green and blue light of equal brightness overlap. What do we see?
+a: Siyah | Black
+a*: Beyaz | White
+a: Kahverengi | Brown
+x: Işık renkleri birleştikçe aydınlık artar, üçü birlikte beyazı verir. | Adding light makes it brighter, and all three together look white.
+q: Yazın neden açık renk giyilir? | Why do we wear light colours in summer?
+a: Işığı daha çok soğurdukları için | They absorb more light
+a*: Işığın çoğunu yansıttıkları için | They reflect most of the light
+a: Işığı kırdıkları için | They bend the light
+x: Koyu renkler ışığı daha çok soğurur ve daha çok ısınır. | Dark colours absorb more light and warm up more.
+q: Araçların yan aynaları çoğunlukla neden tümsektir? | Why are side mirrors on cars usually convex?
+a: Görüntüyü büyüttüğü için | They enlarge the image
+a*: Görüş alanı geniş olduğu için | They give a wide view
+a: Işığı topladığı için | They gather light
+x: Görüntü küçülür ama daha geniş alan görünür. | The image is smaller, but more of the road is visible.
+@6 fen 5
+t: Maddenin Ayırt Edici Özellikleri | Properties That Identify Matter
+d: Yoğunluğu hesapla, yüzen ve batan cisimleri tahmin et, hâl değişim noktalarını bul. | Calculate density, predict what floats or sinks and find melting and boiling points.
+k: Genleşme ve Büzülme | Expansion and contraction
+k: Maddenin Hâl Değişim Noktaları | Melting, freezing and boiling points
+k: Yoğunluk | Density
+o: FB.6.5.1 - Isı etkisiyle maddelerin genleşip büzüleceğine yönelik bilimsel gözleme dayalı tahmin edebilme | Predict that matter expands and contracts with heat
+o: FB.6.5.2 states-of-matter Maddelerin erime, donma ve kaynama noktasını gösteren deney yapabilme | Experiment to show melting, freezing and boiling points
+o: FB.6.5.3 buoyancy Yoğunluğa ilişkin hesaplamalar yaparak bilimsel veriye dayalı tahmin edebilme | Calculate density and use it to predict
+o: FB.6.5.4 buoyancy Deneyler sonucunda çeşitli maddelerin yoğunluklarına ilişkin tümdengelimsel akıl yürütebilme | Reason about the densities of different materials from experiments
+o: FB.6.5.5 buoyancy Suyun katı ve sıvı hâllerine ait yoğunlukları karşılaştırarak bu durumun canlılar için önemi hakkında bilimsel çıkarımlar yapabilme | Compare the densities of ice and water and infer why this matters for life
+o: FB.6.5.6 buoyancy Yoğunluk ile ilgili bilimsel model oluşturabilme | Build a model about density
+q: Kütlesi 60 g, hacmi 20 cm³ olan cismin yoğunluğu kaçtır? | An object has a mass of 60 g and a volume of 20 cm³. What is its density?
+a*: 3 g/cm³
+a: 40 g/cm³
+a: 1200 g/cm³
+x: Yoğunluk = kütle / hacim = 60 / 20 = 3 g/cm³. | Density = mass / volume = 60 / 20 = 3 g/cm³.
+q: Buz suda neden yüzer? | Why does ice float on water?
+a: Daha soğuk olduğu için | It is colder
+a*: Yoğunluğu sudan küçük olduğu için | It is less dense than water
+a: Ağırlığı olmadığı için | It has no weight
+x: Göllerin yalnızca üstü donar, canlılar alttaki suda yaşamayı sürdürür. | Lakes freeze only at the top, so life continues in the water below.
+q: Saf bir madde kaynarken sıcaklığı nasıl değişir? | What happens to the temperature of a pure substance while it boils?
+a: Artar | It rises
+a: Azalır | It falls
+a*: Sabit kalır | It stays the same
+x: Verilen ısı hâl değişimine harcanır. | The heat goes into the change of state.
+q: Tren rayları arasında neden boşluk bırakılır? | Why were gaps left between railway tracks?
+a: Demirden tasarruf etmek için | To save iron
+a*: Isınınca genleştikleri için | They expand when heated
+a: Ses çıkarmaları için | To make a sound
+x: Boşluk olmazsa genleşen raylar eğilir. | Without gaps the expanding rails would bend.
+@6 fen 6
+t: Elektriğin İletimi ve Direnç | Conduction and Resistance
+d: Hangi maddeler elektriği iletir, telin boyu ve kalınlığı parlaklığı nasıl değiştirir? | Which materials conduct, and how do a wire’s length and thickness change brightness?
+k: Elektriğin İletimi | Conducting electricity
+k: Elektriksel Direnç ve Bağlı Olduğu Faktörler | Resistance and what it depends on
+o: FB.6.6.1 wire-resistance Maddelerin elektriği iletme durumlarını gösteren deney yapabilme | Experiment to show which materials conduct
+o: FB.6.6.2 wire-resistance Elektrik devresindeki ampulün parlaklığının bağlı olduğu değişkenleri belirlemeye yönelik deney yapabilme | Experiment to find what bulb brightness depends on
+o: FB.6.6.3 wire-resistance,circuits Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme | Infer how a variable resistor affects brightness
+q: Hangisi iletkendir? | Which one is a conductor?
+a: Cam | Glass
+a*: Bakır | Copper
+a: Kuru tahta | Dry wood
+x: Metaller elektriği iyi iletir. | Metals conduct electricity well.
+q: Direncin birimi nedir? | What is the unit of resistance?
+a: Volt | Volt
+a: Newton | Newton
+a*: Ohm | Ohm
+x: Ohm, Ω simgesiyle gösterilir. | The ohm is written with the symbol Ω.
+q: Ampulün daha parlak yanması için tel nasıl seçilmelidir? | Which wire makes the bulb brighter?
+a*: Kısa ve kalın | Short and thick
+a: Uzun ve ince | Long and thin
+a: Uzun ve kalın | Long and thick
+x: Kısa ve kalın telin direnci en küçüktür. | A short, thick wire has the least resistance.
+q: Sürgülü dimmer ışığı nasıl kısar? | How does a simple slide dimmer lower the light?
+a: Pili çıkararak | By removing the battery
+a*: Direnci artırarak | By increasing the resistance
+a: Ampulü değiştirerek | By changing the bulb
+x: Direnç artınca akım azalır, ampul sönükleşir. | More resistance means less current and a dimmer bulb.
+@6 fen 7
+t: Sürdürülebilir Yaşam ve Etkileşim | Sustainable Living and Interaction
+d: Türler arasındaki dengeyi gözle, insan etkisinin doğayı nasıl değiştirdiğini dene. | Watch the balance between species and test how people change nature.
+k: Biyoçeşitlilik | Biodiversity
+k: İnsan ve Çevre Etkileşimi | People and the environment
+o: FB.6.7.1 ecosystem Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme | Question why biodiversity matters
+o: FB.6.7.2 ecosystem Biyoçeşitliliği tehdit eden faktörleri araştırma verilerine dayalı tahmin edebilme | Predict threats to biodiversity from data
+o: FB.6.7.3 greenhouse Isınma amaçlı yakıt kullanımının insan ve çevre üzerine etkilerini tartışabilme | Discuss the effects of burning fuel for heating
+o: FB.6.7.4 - Yakın çevresindeki veya ülkemizdeki bir çevre problemini çözebilme | Solve a local or national environmental problem
+q: Bir bölgede avcı hayvanlar yok olursa av sayısı önce nasıl değişir? | Predators vanish from an area. What happens first to their prey?
+a*: Artar | It rises
+a: Azalır | It falls
+a: Değişmez | No change
+x: Ardından besin azalır ve denge bozulur. | Then food runs short and the balance is upset.
+q: Hangisi biyoçeşitliliği tehdit eder? | Which one threatens biodiversity?
+a: Millî parklar | National parks
+a*: Aşırı avlanma | Overhunting
+a: Ağaçlandırma | Planting trees
+x: Aşırı avlanma ve yaşam alanı kaybı türleri yok olma tehlikesine sokar. | Overhunting and habitat loss put species at risk.
+q: Fosil yakıt kullanımı havadaki hangi gazı artırır? | Which gas in the air increases when fossil fuels are burned?
+a: Oksijen | Oxygen
+a*: Karbondioksit | Carbon dioxide
+a: Helyum | Helium
+x: Karbondioksit sera etkisini güçlendirir. | Carbon dioxide strengthens the greenhouse effect.
+q: Evi yalıtmak çevreye nasıl yardım eder? | How does insulating a home help the environment?
+a*: Daha az yakıt harcanır | Less fuel is burned
+a: Daha çok ısı kaybolur | More heat escapes
+a: Duman artar | There is more smoke
+x: Isı kaybı azalınca daha az yakıt gerekir. | With less heat lost, less fuel is needed.
+@7 fen 1
+t: Uzay Çağı | The Space Age
+d: Yıldızların doğumundan sonuna uzanan yaşamını kütlelerine göre karşılaştır. | Compare the lives of stars of different mass, from birth to their end.
+k: Türkiye ve Uzay Araştırmaları | Türkiye and space research
+k: Uzayda Neler Var? | What is out there in space?
+o: FB.7.1.1 - Uzay araştırmaları için geliştirilen teknolojileri karşılaştırabilme | Compare technologies developed for space research
+o: FB.7.1.2 - Uzay gözlem araçları ile ilgili bilimsel model oluşturabilme | Build a model of a space observation tool
+o: FB.7.1.3 - Uzay araştırmalarının yol açabileceği problemleri çözebilme | Solve problems that space research may cause
+o: FB.7.1.4 star-life Yıldızların yaşamını açıklayarak yapılandırabilme | Explain the life of stars
+o: FB.7.1.5 - Yıldız, galaksi ve evren kavramlarını açıklayarak yapılandırabilme | Explain star, galaxy and universe
+q: Yıldızın sonunu en çok ne belirler? | What decides how a star ends?
+a: Rengi | Its colour
+a*: Kütlesi | Its mass
+a: Dünya’ya uzaklığı | Its distance from Earth
+x: Büyük kütleli yıldızlar süpernova olarak patlar. | Massive stars explode as supernovae.
+q: Büyükten küçüğe sıralama hangisidir? | Which order goes from largest to smallest?
+a*: Evren, galaksi, yıldız | Universe, galaxy, star
+a: Galaksi, evren, yıldız | Galaxy, universe, star
+a: Yıldız, galaksi, evren | Star, galaxy, universe
+x: Evrende milyarlarca galaksi, her birinde çok sayıda yıldız vardır. | The universe has billions of galaxies, each with huge numbers of stars.
+q: Güneş sistemimiz hangi galaksidedir? | Which galaxy is our solar system in?
+a: Andromeda | Andromeda
+a*: Samanyolu | The Milky Way
+a: Büyük Macellan Bulutu | The Large Magellanic Cloud
+x: Andromeda, Samanyolu’nun büyük komşusudur. | Andromeda is the Milky Way’s large neighbour.
+q: Uzay kirliliği nedir? | What is space debris?
+a: Yıldızların yaydığı ışık | Light from stars
+a: Göktaşlarının bıraktığı toz | Dust from meteorites
+a*: Görevi bitmiş uydu ve roket parçaları | Dead satellites and rocket parts
+x: Bu parçalar çalışan uydulara çarpabilir. | These pieces can hit working satellites.
+@7 fen 2
+t: Kuvvet ve Enerjiyi Keşfedelim | Exploring Force and Energy
+d: Kinetik ve potansiyel enerjinin birbirine dönüşmesini izle, toplamı kontrol et. | Watch kinetic and potential energy turn into each other and check the total.
+k: Kuvvet, İş ve Enerji İlişkisi | Force, work and energy
+k: Enerji Dönüşümleri | Energy conversions
+o: FB.7.2.1 - Fiziksel anlamda yapılan işin bağlı olduğu faktörlere ilişkin bilimsel çıkarım yapabilme | Infer what the work done depends on
+o: FB.7.2.2 energy-track,pendulum Enerji çeşitlerinden kinetik ve potansiyel enerjiyi karşılaştırabilme | Compare kinetic and potential energy
+o: FB.7.2.3 energy-track,pendulum Enerji dönüşümünden hareketle enerjinin korunduğuna yönelik tümevarımsal akıl yürütebilme | Reason from energy conversions that energy is conserved
+q: Sarkacın kinetik enerjisi nerede en büyüktür? | Where is a pendulum’s kinetic energy greatest?
+a: En uç noktada | At the ends of the swing
+a*: En alt noktada | At the lowest point
+a: Her yerde aynıdır | It is the same everywhere
+x: En altta sürat en büyük, potansiyel enerji en küçüktür. | At the bottom the speed is greatest and the potential energy smallest.
+q: Duvarı iten ama kımıldatamayan kişi fiziksel anlamda iş yapar mı? | Someone pushes a wall but it does not move. Is work done on the wall in the physical sense?
+a: Evet, çünkü yorulur | Yes, because they get tired
+a*: Hayır, çünkü duvar yer değiştirmez | No, because the wall does not move
+a: Evet, çünkü kuvvet uygular | Yes, because they apply a force
+x: İş için cismin kuvvet doğrultusunda yer değiştirmesi gerekir. | Work needs movement along the line of the force.
+q: Sürtünme varken kaykaycının enerjisine ne olur? | What happens to a skater’s energy when there is friction?
+a: Yok olur | It is destroyed
+a*: Bir kısmı ısıya dönüşür | Some of it becomes heat
+a: Artar | It increases
+x: Toplam enerji korunur, yalnızca biçim değiştirir. | The total is conserved. It only changes form.
+q: Kütlesi aynı olan iki cisimden yüksekte duranın neyi daha büyüktür? | Two objects have the same mass. What is greater for the higher one?
+a: Kinetik enerjisi | Its kinetic energy
+a*: Çekim potansiyel enerjisi | Its gravitational potential energy
+a: Sürati | Its speed
+x: Çekim potansiyel enerjisi yükseklikle artar. | Gravitational potential energy grows with height.
+@7 fen 3
+t: Vücudumuzdaki Sistemler | Systems in Our Body
+d: Kalbin çalışmasını izle, vücuttaki sistemlerin görevlerini tekrar et. | Watch the heart at work and review what each body system does.
+k: Sindirim Sistemi | The digestive system
+k: Dolaşım Sistemi | The circulatory system
+k: Solunum Sistemi | The respiratory system
+k: Boşaltım Sistemi | The excretory system
+o: FB.7.3.1 - Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the digestive organs on a model
+o: FB.7.3.2 - Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on digestive health
+o: FB.7.3.3 heart Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the circulatory organs on a model
+o: FB.7.3.4 - Kan bağışının toplumsal dayanışma açısından önemini tartışabilme | Discuss why donating blood matters
+o: FB.7.3.5 - Dolaşım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on circulatory health
+o: FB.7.3.6 - Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme | Observe the respiratory organs on a model
+o: FB.7.3.7 - Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on respiratory health
+o: FB.7.3.8 - Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme | Observe the excretory organs on a model
+o: FB.7.3.9 - Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme | Gather information on excretory health
+q: Kanı vücuda pompalayan organ hangisidir? | Which organ pumps blood round the body?
+a: Akciğer | The lungs
+a*: Kalp | The heart
+a: Böbrek | The kidneys
+x: Kalp dört odacıklıdır: iki kulakçık, iki karıncık. | The heart has four chambers: two atria and two ventricles.
+q: Besinlerin kana geçişi en çok nerede olur? | Where does most food pass into the blood?
+a: Mide | The stomach
+a*: İnce bağırsak | The small intestine
+a: Yutak | The throat
+x: İnce bağırsaktaki villuslar emilim yüzeyini büyütür. | Villi in the small intestine enlarge the surface for absorption.
+q: Akciğerlerde gaz alışverişi hangi yapıda olur? | Where in the lungs are gases exchanged?
+a*: Alveollerde | In the alveoli
+a: Soluk borusunda | In the windpipe
+a: Diyaframda | In the diaphragm
+x: Oksijen alveollerden kana, karbondioksit kandan alveollere geçer. | Oxygen passes from the alveoli to the blood and carbon dioxide passes back.
+q: Kanı süzerek idrarı oluşturan organ hangisidir? | Which organ filters blood to make urine?
+a: Karaciğer | The liver
+a: Kalın bağırsak | The large intestine
+a*: Böbrek | The kidney
+x: Süzülen atıklar idrarla dışarı atılır. | The filtered waste leaves the body in urine.
+@7 fen 4
+t: Işığın Kırılması ve Mercekler | Refraction and Lenses
+d: Işığı ortam değiştirirken izle, merceklerle görüntü oluştur. | Follow light as it changes material and form images with lenses.
+k: Işığın Kırılması | Refraction of light
+k: Mercekler | Lenses
+o: FB.7.4.1 refraction Ortam değiştiren ışığın izlediği yolu gözlemleyerek kırılma olayına yönelik bilimsel çıkarım yapabilme | Observe light changing material and make inferences about refraction
+o: FB.7.4.2 lens Mercek çeşitlerine yönelik bilimsel çıkarım yapabilme | Make inferences about kinds of lens
+o: FB.7.4.3 - Merceklerin günlük hayatta kullanım alanlarını örneklerle sınıflandırabilme | Classify everyday uses of lenses with examples
+q: Su dolu bardaktaki kalem neden kırık görünür? | Why does a pencil in a glass of water look broken?
+a: Kalem eğildiği için | The pencil bends
+a*: Işık kırıldığı için | Light is refracted
+a: Işık yansıdığı için | Light is reflected
+x: Işık sudan havaya geçerken yön değiştirir. | Light changes direction as it passes from water to air.
+q: Hangi mercek paralel ışınları bir noktada toplar? | Which lens brings parallel rays to a point?
+a*: İnce kenarlı | Converging (thin-edged)
+a: Kalın kenarlı | Diverging (thick-edged)
+a: Düz cam | Flat glass
+x: Bu noktaya odak noktası denir. Büyüteç ince kenarlı mercektir. | That point is the focus. A magnifying glass is a converging lens.
+q: Miyop göz kusuru hangi mercekle düzeltilir? | Which lens corrects short sight?
+a: İnce kenarlı | Converging
+a*: Kalın kenarlı | Diverging
+a: Düz cam | Flat glass
+x: Kalın kenarlı mercek ışınları dağıtarak görüntüyü ağ tabakaya taşır. | A diverging lens spreads the rays and moves the image onto the retina.
+q: Işık bir ortamdan diğerine dik gelirse ne olur? | What happens when light meets a boundary at a right angle?
+a*: Doğrultusu değişmez | Its direction does not change
+a: Normale yaklaşır | It bends towards the normal
+a: Tamamı geri döner | It all returns
+x: Hızı değişir ama doğrultusu aynı kalır. | Its speed changes, but not its direction.
+@7 fen 5
+t: Maddenin Doğasına Yolculuk | A Journey into the Nature of Matter
+d: Atom kur, molekülleri üç boyutta incele, çözelti hazırla. | Build atoms, study molecules in 3D and prepare solutions.
+k: Maddenin Tanecikli Yapısı | Matter is made of particles
+k: Saf Maddeler | Pure substances
+k: Karışımlar | Mixtures
+k: Karışımların Ayrılması | Separating mixtures
+o: FB.7.5.1 build-an-atom Atomun yapısını ve yapısındaki temel parçacıkları çözümleyebilme | Analyse the structure of the atom and its particles
+o: FB.7.5.2 - Geçmişten günümüze atom kavramı ile ilgili bilimsel bilgilerin değişebileceğini sorgulayabilme | Question how ideas about the atom have changed
+o: FB.7.5.3 molecule-shapes Farklı moleküllere ait bilimsel model oluşturabilme | Build models of different molecules
+o: FB.7.5.4 - Saf maddeleri element ve bileşik olarak sınıflandırabilme | Classify pure substances as elements or compounds
+o: FB.7.5.5 build-an-atom Periyodik tablodaki ilk 18 elementin isimlerini sembolleriyle yapılandırabilme | Match the names and symbols of the first 18 elements
+o: FB.7.5.6 periodic-table Periyodik tabloda grup ve periyotları karşılaştırabilme | Compare groups and periods in the periodic table
+o: FB.7.5.7 - Bileşiklerin isimlerini formülleriyle yapılandırabilme | Match compound names and formulas
+o: FB.7.5.8 solutions Karışımları homojen ve heterojen olarak sınıflandırabilme | Classify mixtures as homogeneous or heterogeneous
+o: FB.7.5.9 - Çözünme hızına etki eden faktörler ile ilgili hipotez oluşturabilme | Form a hypothesis about what affects the rate of dissolving
+o: FB.7.5.10 - Karışımları ayırmak için deney yapabilme | Experiment to separate mixtures
+q: Atomun çekirdeğinde hangi parçacıklar bulunur? | Which particles are in the nucleus of an atom?
+a: Elektron ve proton | Electrons and protons
+a*: Proton ve nötron | Protons and neutrons
+a: Yalnızca elektron | Only electrons
+x: Elektronlar çekirdeğin çevresindedir. | Electrons are around the nucleus.
+q: Hangisi bileşiktir? | Which one is a compound?
+a: O₂
+a: Fe
+a*: H₂O
+x: Su, iki farklı elementin atomlarından oluşur. | Water is made of atoms of two different elements.
+q: Tuzlu su nasıl bir karışımdır? | What kind of mixture is salt water?
+a*: Homojen | Homogeneous
+a: Heterojen | Heterogeneous
+a: Karışım değildir | It is not a mixture
+x: Tuz suyun her yerine eşit dağılır. Homojen karışımlara çözelti denir. | The salt spreads evenly. Homogeneous mixtures are called solutions.
+q: Hangisi şekerin suda daha hızlı çözünmesini sağlar? | Which makes sugar dissolve faster in water?
+a: Suyu soğutmak | Cooling the water
+a*: Suyu karıştırmak | Stirring the water
+a: Küp şeker kullanmak | Using sugar cubes
+x: Karıştırmak, ısıtmak ve şekeri ufalamak çözünmeyi hızlandırır. | Stirring, heating and crushing the sugar all speed it up.
+@7 fen 6
+t: Elektriklenme | Static Electricity
+d: Artı ve eksi yükleri yerleştir, çevrelerindeki etkiyi gör. | Place positive and negative charges and see their effect around them.
+k: Elektrik Yükleri ve Elektriklenme | Electric charge and charging
+o: FB.7.6.1 - Elektriklenme ile ilgili bilgi toplayabilme | Gather information on static electricity
+o: FB.7.6.2 - Elektriklenme çeşitlerini belirlemeye yönelik deney yapabilme | Experiment to identify the ways objects become charged
+o: FB.7.6.3 electric-field Cisimlerin elektrik yüklerini sınıflandırabilme | Classify the electric charge of objects
+q: Aynı cins yükler birbirine ne yapar? | What do like charges do to each other?
+a: Çeker | Attract
+a*: İter | Repel
+a: Etki etmez | Nothing
+x: Zıt yükler çeker, aynı yükler iter. | Opposite charges attract and like charges repel.
+q: Nötr bir cisimde yükler nasıldır? | How are the charges in a neutral object?
+a: Hiç yük yoktur | There are no charges
+a*: Artı ve eksi yükler eşittir | Positive and negative charges are equal
+a: Yalnızca eksi yük vardır | There are only negative charges
+x: Yükler vardır ama birbirini dengeler. | There are charges, but they balance.
+q: Yün kumaşa sürtülen balon saçı neden çeker? | Why does a balloon rubbed on wool attract hair?
+a: Isındığı için | It has warmed up
+a*: Elektron aktarımıyla yüklendiği için | It is charged by transferred electrons
+a: Mıknatıs olduğu için | It has become a magnet
+x: Sürtünmeyle elektriklenmede elektronlar bir cisimden ötekine geçer. | When things are charged by rubbing, electrons move from one to the other.
+q: Yıldırımdan korunmak için binalara ne takılır? | What protects buildings from lightning?
+a*: Paratoner | A lightning conductor
+a: Sigorta | A fuse
+a: Pil | A battery
+x: Paratoner yükü güvenli biçimde toprağa iletir. | It carries the charge safely to the ground.
+@7 fen 7
+t: Sürdürülebilir Yaşam ve Enerji | Sustainable Living and Energy
+d: Besin zincirinde enerjinin izini sür, kaynakları tasarruflu kullanmayı öğren. | Trace energy through a food chain and learn to use resources sparingly.
+k: Besin Zinciri ve Enerji Akışı | Food chains and energy flow
+k: Sürdürülebilir Yaşam | Sustainable living
+o: FB.7.7.1 photosynthesis,ecosystem Besin zincirindeki canlılar arasındaki ilişkileri yapılandırabilme | Relate the living things in a food chain
+o: FB.7.7.2 recycling Kaynakların tasarruflu kullanımının önemini sorgulayabilme | Question why saving resources matters
+q: Besin zincirinin ilk halkasında hangi canlılar bulunur? | What is at the start of a food chain?
+a*: Üreticiler | Producers
+a: Otçullar | Herbivores
+a: Etçiller | Carnivores
+x: Bitkiler gibi üreticiler besinini fotosentezle üretir. | Producers such as plants make their own food by photosynthesis.
+q: Besin zincirinde üst basamaklara çıkıldıkça aktarılan enerji nasıl değişir? | How does the energy passed on change higher up a food chain?
+a: Artar | It increases
+a*: Azalır | It decreases
+a: Değişmez | No change
+x: Enerjinin büyük kısmı yaşamsal olaylarda harcanır ve ısı olarak yayılır. | Most of it is used for living and given off as heat.
+q: Ot → tavşan → tilki zincirinde tavşanın görevi nedir? | In grass → rabbit → fox, what is the rabbit?
+a: Üretici | A producer
+a*: Birincil tüketici | A primary consumer
+a: Ayrıştırıcı | A decomposer
+x: Üreticiyi yiyen canlı birincil tüketicidir. | An animal that eats the producer is a primary consumer.
+q: Hangisi su tasarrufu sağlar? | Which one saves water?
+a: Muslukta akan suyla bulaşık yıkamak | Washing dishes under a running tap
+a*: Damlatan musluğu onarmak | Fixing a dripping tap
+a: Bahçeyi öğle sıcağında sulamak | Watering the garden in midday heat
+x: Damlatan bir musluk yılda binlerce litre su kaybettirebilir. | A dripping tap can waste thousands of litres a year.
+@5 mat 1b
+t: Sayılar ve Nicelikler: Kesirler | Numbers and Quantities: Fractions
+d: Kesirleri farklı biçimlerde gör ve karşılaştır. | See fractions in different forms and compare them.
+k: Kesirlerin Farklı Gösterimleri | Different ways to show fractions
+k: Kesirlerin Karşılaştırılması | Comparing fractions
+o: MAT.5.1.3 fractions Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil edebilme | Represent real-life fractions in different ways
+o: MAT.5.1.4 fractions Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme | Make inferences when comparing fractions in different forms
+q: Hangisi 1/2’ye eşittir? | Which one equals 1/2?
+a: 2/3
+a*: 3/6
+a: 3/5
+x: 3/6 kesrini 3 ile sadeleştirince 1/2 olur. | Dividing top and bottom of 3/6 by 3 gives 1/2.
+q: 3/4 ile 2/3’ten hangisi büyüktür? | Which is larger, 3/4 or 2/3?
+a*: 3/4
+a: 2/3
+a: Eşittirler | They are equal
+x: 3/4 = 9/12, 2/3 = 8/12. | 3/4 = 9/12 and 2/3 = 8/12.
+q: 1/4 yüzde kaçtır? | What percentage is 1/4?
+a: %4 | 4%
+a: %14 | 14%
+a*: %25 | 25%
+x: 1/4 = 25/100. | 1/4 = 25/100.
+@5 mat 4
+t: Geometrik Nicelikler | Geometric Quantities
+d: Dikdörtgenin çevresini sabit tut, alanının nasıl değiştiğini gör. | Keep a rectangle’s perimeter fixed and see how its area changes.
+k: Dikdörtgenin Çevre Uzunluğu ve Alanı | Perimeter and area of a rectangle
+o: MAT.5.4.1 area-perimeter Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme | Interpret side lengths when the perimeter is given
+o: MAT.5.4.2 area-perimeter Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme | Evaluate the area of a rectangle from unit squares
+o: MAT.5.4.3 area-perimeter Kenar uzunlukları doğal sayı olan bir dikdörtgenin alanının ölçüsü verildiğinde çevre uzunluğunu, çevre uzunluğu verildiğinde alanını yorumlayabilme | Relate perimeter and area when one of them is given
+o: MAT.5.4.4 area-perimeter Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme | Solve problems on the perimeter and area of rectangles
+q: Kenarları 7 cm ve 3 cm olan dikdörtgenin çevresi kaç cm’dir? | A rectangle has sides of 7 cm and 3 cm. What is its perimeter in cm?
+a: 10
+a*: 20
+a: 21
+x: 2 × (7 + 3) = 20 cm. | 2 × (7 + 3) = 20 cm.
+q: Çevresi 24 birim olan dikdörtgenlerden alanı en büyük olan hangisidir? | Of the rectangles with perimeter 24, which has the largest area?
+a: 10 × 2
+a: 8 × 4
+a*: 6 × 6
+x: Alanlar 20, 32 ve 36’dır. Kare en büyük alanı verir. | The areas are 20, 32 and 36. The square gives the largest.
+q: Alanı 36 cm² olan dikdörtgenin bir kenarı 9 cm ise öteki kaç cm’dir? | A rectangle has an area of 36 cm² and one side of 9 cm. What is the other side in cm?
+a*: 4
+a: 9
+a: 27
+x: 36 ÷ 9 = 4 cm. | 36 ÷ 9 = 4 cm.
+@5 mat 6
+t: Veriden Olasılığa | From Data to Probability
+d: Olasılığı imkânsızdan kesine kaydır, topların nereye gittiğini izle. | Slide a chance from impossible to certain and watch where the balls go.
+k: Öznel Olasılık | Subjective probability
+o: MAT.5.6.1 probability Herhangi bir olayın olasılığının 0 (imkânsız) ile 1 (kesin) arasında (0 ve 1 dâhil) olduğunu (olasılık spektrumu) yorumlayabilme | Interpret probability as a value from 0 (impossible) to 1 (certain)
+o: MAT.5.6.2 probability Olayları az ya da çok olasılıklı şeklinde yapılandırabilme | Describe events as less or more likely
+q: Kesin olan bir olayın olasılığı kaçtır? | What is the probability of a certain event?
+a: 0
+a: 0,5 | 0.5
+a*: 1
+x: İmkânsız olayın olasılığı 0, kesin olayınki 1’dir. | Impossible events have probability 0 and certain ones 1.
+q: Torbada 8 kırmızı, 2 mavi top var. Hangi renk daha olasıdır? | A bag has 8 red and 2 blue balls. Which colour is more likely?
+a*: Kırmızı | Red
+a: Mavi | Blue
+a: Eşit olasılıklıdır | They are equally likely
+x: Kırmızı top sayısı daha çoktur. | There are more red balls.
+q: Zarı atınca 7 gelmesi nasıl bir olaydır? | Rolling a 7 on one ordinary die is what kind of event?
+a: Kesin | Certain
+a*: İmkânsız | Impossible
+a: Az olasılıklı | Unlikely
+x: Zarın yüzlerinde 1’den 6’ya kadar sayılar vardır. | A die only has the numbers 1 to 6.
+@6 mat 1b
+t: Sayılar ve Nicelikler: Kesirlerle İşlemler | Numbers and Quantities: Working with Fractions
+d: Kesirleri topla, çıkar, çarp ve sonucu şekil üzerinde gör. | Add, subtract and multiply fractions and see the result as a picture.
+k: Ondalık Gösterimleri Çözümleme | Understanding decimals
+k: Kesir-Bölme İlişkisi | Fractions and division
+k: Kesirlerle Dört İşlem İçeren Problem Çözme | Problems with fractions
+k: Uzunluk Ölçme | Measuring length
+o: MAT.6.1.5 - Gerçek yaşam durumlarında ondalık gösterimlerin basamak değerlerini kesirlerden yararlanarak yorumlayabilme | Interpret decimal place values using fractions
+o: MAT.6.1.6 - Kesir ve bölme işlemi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme | Reason about how fractions relate to division
+o: MAT.6.1.7 fractions Gerçek yaşam durumlarında karşılaşılan kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem gerektiren problemleri çözebilme | Solve real-life problems with fractions, decimals and percentages
+o: MAT.6.1.8 - Karşılaştığı günlük hayat ya da matematiksel durumlarda standart uzunluk ölçme birimlerini değerlendirebilme | Evaluate standard units of length
+q: 1/2 + 1/3 kaçtır? | What is 1/2 + 1/3?
+a: 2/5
+a*: 5/6
+a: 1/6
+x: 3/6 + 2/6 = 5/6. | 3/6 + 2/6 = 5/6.
+q: 2/3 × 3/4 kaçtır? | What is 2/3 × 3/4?
+a*: 1/2
+a: 5/7
+a: 8/9
+x: 6/12 = 1/2. | 6/12 = 1/2.
+q: 3 ekmek 4 kişiye eşit bölünürse her birine ne kadar düşer? | Three loaves are shared equally by four people. How much does each get?
+a: 4/3
+a*: 3/4
+a: 1/4
+x: 3 ÷ 4 = 3/4. | 3 ÷ 4 = 3/4.
+@6 mat 4
+t: Geometrik Nicelikler | Geometric Quantities
+d: Dikdörtgenden paralelkenara ve üçgene geç, alan bağıntısını kendin bul. | Move from rectangle to parallelogram and triangle and find the area rules yourself.
+k: Uzunluk ve Alan Ölçme Birimleri Arasındaki İlişki | Units of length and area
+k: Paralelkenar ve Üçgenin Alanı | Area of parallelograms and triangles
+k: Çemberin ve Çapın Uzunlukları Arasındaki İlişki | Circumference and diameter
+k: Çemberde Merkez Açı ve Gördüğü Yay Uzunluğu | Central angle and arc length
+o: MAT.6.4.1 - Uzunluk ve alan ölçme birimleri arasındaki ilişkilerle ilgili analojik akıl yürütebilme | Reason by analogy about units of length and area
+o: MAT.6.4.2 area-perimeter Dikdörtgenin alan bağıntısına yönelik deneyimlerini paralelkenar ve üçgenin alan bağıntılarına yansıtabilme | Carry the area rule from rectangles to parallelograms and triangles
+o: MAT.6.4.3 area-perimeter Geometrik şekillerin alanları ile modellenen gerçek yaşam durumlarına yönelik problem çözebilme | Solve real-life problems modelled by areas
+o: MAT.6.4.4 - Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik çıkarım yapabilme | Infer how circumference relates to diameter
+o: MAT.6.4.5 - Çap veya yarıçap uzunluğu verilen bir çemberin uzunluğu ile ilgili problemleri çözebilme | Solve problems on the circumference of a circle
+o: MAT.6.4.6 - Çemberde merkez açının ölçüsü ile gördüğü yayın uzunluğu arasındaki ilişkiye dair tümevarımsal akıl yürütebilme | Reason about central angle and arc length
+q: Tabanı 8 cm, yüksekliği 5 cm olan paralelkenarın alanı kaç cm²’dir? | A parallelogram has base 8 cm and height 5 cm. What is its area in cm²?
+a: 20
+a: 26
+a*: 40
+x: Taban × yükseklik = 8 × 5 = 40. | Base × height = 8 × 5 = 40.
+q: Aynı taban ve yükseklikteki üçgenin alanı paralelkenarınkinin kaçta kaçıdır? | A triangle and a parallelogram share base and height. What fraction of the parallelogram’s area is the triangle’s?
+a*: Yarısı | Half
+a: Üçte biri | A third
+a: Aynısı | The same
+x: Köşegen, paralelkenarı iki eş üçgene ayırır. | A diagonal splits the parallelogram into two equal triangles.
+q: Yüksekliği aynı kalıp yana yatan paralelkenarın alanı nasıl değişir? | A parallelogram leans further but keeps its base and height. What happens to its area?
+a: Artar | It grows
+a: Azalır | It shrinks
+a*: Değişmez | It stays the same
+x: Alan yalnızca taban ve yüksekliğe bağlıdır. Çevre ise değişir. | Area depends only on base and height. The perimeter does change.
+@6 mat 5
+t: İstatistiksel Araştırma Süreci | The Statistical Investigation Process
+d: Veri ekle, çıkar, ortalama ve ortancanın nasıl kaydığını gör. | Add and remove data and see how the mean and median shift.
+k: Kategorik ve Nicel (Kesikli) Veri Dağılımları | Categorical and discrete data
+o: MAT.6.5.1 statistics Kategorik veya nicel (kesikli) veri ile çalışabilme ve veriye dayalı karar verebilme | Work with categorical or discrete data and make decisions from it
+o: MAT.6.5.2 - Başkaları tarafından oluşturulan kategorik veya nicel (kesikli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme | Discuss statistical claims made by others
+q: 4, 6, 8 sayılarının ortalaması kaçtır? | What is the mean of 4, 6 and 8?
+a*: 6
+a: 8
+a: 18
+x: 18 ÷ 3 = 6. | 18 ÷ 3 = 6.
+q: Veriye çok büyük bir değer eklenirse en çok hangisi değişir? | A very large value is added to the data. Which changes most?
+a: Ortanca | The median
+a*: Ortalama | The mean
+a: Tepe değer | The mode
+x: Ortalama aykırı değerden çok etkilenir. | The mean is strongly affected by an outlier.
+q: 3, 5, 5, 9, 10 verisinin açıklığı kaçtır? | What is the range of 3, 5, 5, 9, 10?
+a: 5
+a*: 7
+a: 10
+x: En büyük eksi en küçük: 10 − 3 = 7. | Largest minus smallest: 10 − 3 = 7.
+@6 mat 6
+t: Veriden Olasılığa | From Data to Probability
+d: Az sayıda ve çok sayıda deneme yap, sonuçları karşılaştır. | Run a few trials, then many, and compare the results.
+k: Deneysel Olasılık | Experimental probability
+o: MAT.6.6.1 probability Bir olayın olasılığını gözleme dayalı tahmin edebilme | Estimate the probability of an event from observation
+q: 50 atışta 20 tura geldi. Turanın deneysel olasılığı kaçtır? | A coin shows heads 20 times in 50 throws. What is the experimental probability of heads?
+a: 1/2
+a*: 2/5
+a: 1/20
+x: 20/50 = 2/5. | 20/50 = 2/5.
+q: Deneme sayısı arttıkça sonuçlar neye yaklaşır? | As the number of trials grows, what do results approach?
+a*: Beklenen değere | The expected value
+a: Sıfıra | Zero
+a: Her zaman yüzde 100’e | Always 100 per cent
+x: Çok sayıda topta dağılım beklenen eğriye benzer. | With many balls the distribution looks like the expected curve.
+q: 10 atışta 7 yazı gelmesi neyi gösterir? | You get 7 tails in 10 throws. What does it show?
+a: Para kesinlikle hilelidir | The coin is certainly unfair
+a*: Az denemede sapma olağandır | Small samples often vary
+a: Sonraki atış kesin turadır | The next throw must be heads
+x: Karar vermek için çok daha fazla deneme gerekir. | You need many more trials to decide.
+@7 mat 7
+t: Veriden Olasılığa | From Data to Probability
+d: Bir olayın ve tümleyeninin olasılığını değiştir, beklenen dağılımla karşılaştır. | Change the chance of an event and its complement and compare with the expected distribution.
+k: Teorik Olasılık | Theoretical probability
+o: MAT.7.7.1 probability Bir olayın ve tümleyeninin olasılığına ilişkin tümevarımsal akıl yürütebilme | Reason about the probability of an event and its complement
+o: MAT.7.7.2 probability Aynı deneye ait olayların eşit olasılıklı olma durumlarını değerlendirebilme | Judge whether events in one experiment are equally likely
+o: MAT.7.7.3 - Olayları ayrık olma ve ayrık olmama durumlarına göre sınıflandırabilme | Classify events as mutually exclusive or not
+q: Yağmur yağma olasılığı 0,3 ise yağmama olasılığı kaçtır? | The chance of rain is 0.3. What is the chance of no rain?
+a: 0,3 | 0.3
+a*: 0,7 | 0.7
+a: 1,3 | 1.3
+x: Bir olayla tümleyeninin olasılıkları toplamı 1’dir. | An event and its complement add up to 1.
+q: Zarda çift sayı gelme olasılığı kaçtır? | What is the chance of an even number on a die?
+a*: 1/2
+a: 1/3
+a: 1/6
+x: Altı sonuçtan üçü çifttir: 2, 4, 6. | Three of the six results are even: 2, 4 and 6.
+q: Zar atışında hangi iki olay ayrıktır? | Which two events on one die roll are mutually exclusive?
+a: Çift sayı ve 4’ten büyük sayı | Even number and more than 4
+a*: Tek sayı ve 6 gelmesi | Odd number and a 6
+a: Asal sayı ve tek sayı | Prime number and odd number
+x: 6 çift olduğu için ikisi aynı anda gerçekleşemez. | 6 is even, so both cannot happen together.
+@missing 5 mat
+o: 1 Sayılar ve Nicelikler: Doğal Sayılar ve İşlemler | Numbers and Quantities: Natural Numbers
+o: 2 İşlemlerle Cebirsel Düşünme | Algebraic Thinking with Operations
+o: 3 Geometrik Şekiller | Geometric Shapes
+o: 5 İstatistiksel Araştırma Süreci | The Statistical Investigation Process
+@missing 6 mat
+o: 1 Sayılar ve Nicelikler: Çarpanlar ve Katlar | Numbers and Quantities: Factors and Multiples
+o: 2 İşlemlerle Cebirsel Düşünme ve Değişimler | Algebraic Thinking with Operations and Change
+o: 3 Geometrik Şekiller | Geometric Shapes
+@missing 7 mat
+o: 1 Sayılar ve Nicelikler: Rasyonel Sayılar | Numbers and Quantities: Rational Numbers
+o: 1 Sayılar ve Nicelikler: Oran ve Orantı | Numbers and Quantities: Ratio and Proportion
+o: 2 İşlemlerle Cebirsel Düşünme ve Değişimler | Algebraic Thinking with Operations and Change
+o: 3 Dönüşüm | Transformation
+o: 4 Geometrik Nicelikler | Geometric Quantities
+o: 5 Geometrik Şekiller | Geometric Shapes
+o: 6 İstatistiksel Araştırma Süreci | The Statistical Investigation Process

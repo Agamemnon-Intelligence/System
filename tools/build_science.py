@@ -4,7 +4,8 @@
 Run from anywhere:  python3 tools/build_science.py
 Simulations live in science/sims/<slug>.js; lessons and quizzes in tools/science/*.txt
 ("Turkish | English" on each line). tools/science/modules.txt groups them into learning
-modules; every simulation belongs to exactly one. The shared simulation code is in
+modules; every simulation belongs to exactly one. curriculum.txt holds the grade 5-7 units of
+the Türkiye Yüzyılı Maarif Modeli (outcome codes and texts from tymm.meb.gov.tr, 2 Sept 2026 PDFs). The shared simulation code is in
 science/engine/. Also adds the /science pages to sitemap.xml,
 so run it after build_blog.py, which rewrites that file.
 """
@@ -35,7 +36,7 @@ def fold(s):
 def parse():
     sims = []
     for f in sorted((ROOT / "tools/science").glob("*.txt")):
-        if f.name == "modules.txt":
+        if f.name in ("modules.txt", "curriculum.txt"):
             continue
         for no, line in enumerate(f.read_text("utf-8").splitlines(), 1):
             if not line.strip():
@@ -102,7 +103,7 @@ def parse_modules(by):
 
 
 LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="#2f6bff" stroke-width="2.4" transform="rotate(35 16 16)"/><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="#12a3b4" stroke-width="2.4" transform="rotate(-35 16 16)"/><circle cx="16" cy="16" r="4" fill="#f2b233"/></svg>'
-NAV = [("", ("Simülasyonlar", "Simulations")), ("modules/", ("Modüller", "Modules")), ("formulas/", ("Formüller", "Formulas")), ("glossary/", ("Sözlük", "Glossary")),
+NAV = [("", ("Simülasyonlar", "Simulations")), ("grades/", ("Sınıflar", "Grades")), ("modules/", ("Modüller", "Modules")), ("formulas/", ("Formüller", "Formulas")), ("glossary/", ("Sözlük", "Glossary")),
        ("periodic-table/", ("Periyodik tablo", "Periodic table")), ("quiz/", ("Karışık test", "Mixed quiz")), ("about/", ("Hakkında", "About"))]
 HEAD_JS = "(function(){var d=document.documentElement,q=/[?&]lang=(tr|en)/.exec(location.search),l=q&&q[1];try{if(l)localStorage.setItem('athene-lang',l);else l=localStorage.getItem('athene-lang')}catch(e){}d.lang=l==='en'?'en':'tr'})()"
 
@@ -173,6 +174,115 @@ ENGINE = "".join(f'<script src="../engine/{x}.js"></script>\n' for x in ("draw",
 TURN = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M14 25h4" stroke="#f2b233" stroke-width="2.4" stroke-linecap="round"/></svg>'
 
 
+PDF = {"fen": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf",
+       "mat": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-matematik-dersi_20260902_111111_630.pdf"}
+COURSE = {"fen": ("Fen Bilimleri", "Science"), "mat": ("Matematik", "Mathematics")}
+UNIT = {"fen": ("ünite", "unit"), "mat": ("tema", "theme")}
+
+
+def parse_curriculum(by):
+    """@grade course number, then t, d, k (topics), o (CODE slug,slug|- text) and quiz lines as in the lessons.
+    "@missing grade course" lists themes that have no simulation yet."""
+    units, missing = [], {}
+    for no, line in enumerate((ROOT / "tools/science/curriculum.txt").read_text("utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        if line[0] == "@":
+            p = line[1:].split()
+            u = dict(k=[], o=[], q=[])
+            if p[0] == "missing":
+                missing[p[1], p[2]] = u["o"]
+            else:
+                u.update(grade=p[0], course=p[1], no=p[2].rstrip("ab"), id="-".join(p), sub="dunya" if p[1] == "fen" else "matematik")
+                units.append(u)
+            head = p[0]
+            continue
+        key, val = line.split(": ", 1)
+        v = [x.strip() for x in val.split(" | ")]
+        assert len(v) == 2 or (key[0] == "a" and len(v) == 1), f"curriculum.txt:{no}"
+        v = (v[0], v[-1])
+        if key == "o":
+            n = 1 if head == "missing" else 2
+            *lead, text = v[0].split(" ", n)
+            u["o"].append((lead[0], [] if n == 1 or lead[1] == "-" else lead[1].split(","), (text, v[1])))
+        elif key == "k":
+            u["k"].append(v)
+        elif key == "q":
+            u["q"].append(dict(q=v, a=[], x=None))
+        elif key in ("a", "a*"):
+            u["q"][-1]["a"].append((v, key == "a*"))
+        elif key == "x":
+            u["q"][-1]["x"] = v
+        else:
+            u[key] = v
+    for u in units:
+        pre = f'{"FB" if u["course"] == "fen" else "MAT"}.{u["grade"]}.{u["no"]}.'
+        assert all(c.startswith(pre) for c, _, _ in u["o"]), u["id"]
+        assert u["q"] and all(len(q["a"]) == 3 and sum(o for _, o in q["a"]) == 1 and q["x"] for q in u["q"]), u["id"]
+        seen = list(dict.fromkeys(x for _, xs, _ in u["o"] for x in xs if x != "periodic-table"))
+        u["sims"] = [by[x] for x in seen]
+        assert seen, u["id"]
+        if u["course"] == "fen":
+            u["sub"] = u["sims"][0]["sub"]
+    assert len({u["id"] for u in units}) == len(units)
+    return units, missing
+
+
+def unit_card(u, up=""):
+    n, c = len(u["sims"]), len(u["o"])
+    done = sum(bool(x) for _, x, _ in u["o"])
+    return (f'<a class="mod" href="{up}grades/{u["id"]}/" data-sub="{u["sub"]}"><img src="{up}img/{u["sims"][0]["id"]}.jpg" alt="" width="640" height="400" loading="lazy">'
+            f'<div><small>{b((f"{u['no']}. {UNIT[u['course']][0]} · {n} simülasyon", f"{UNIT[u['course']][1].capitalize()} {u['no']} · {n} simulation{'s' * (n > 1)}"))}</small><h3>{b(u["t"])}</h3><p>{b(u["d"])}</p>'
+            f'<p class="cover">{b((f"{c} öğrenme çıktısının {done} tanesi simülasyonlu", f"{done} of {c} outcomes have a simulation"))}</p>{ticks(u)}</div></a>')
+
+
+def unit_page(u, units):
+    same = [x for x in units if x["grade"] == u["grade"]]
+    k = same.index(u)
+    names = {"periodic-table": ("Periyodik tablo", "Periodic table"), **{s["id"]: s["t"] for s in u["sims"]}}
+    steps = "".join(step(s) for s in u["sims"])
+    outs = "".join(f'<li><code>{c}</code><p>{b(t)}</p><p class="via">' + (" · ".join(f'<a href="../../{x}/">{b(names[x])}</a>' for x in xs) if xs else f'<span>{b(("Simülasyonu henüz yok", "No simulation yet"))}</span>') + "</p></li>" for c, xs, t in u["o"])
+    pool = "".join(f'<div>{question(q)}<span hidden></span></div>' for q in u["q"])
+    near = "".join(unit_card(same[(k + d) % len(same)], "../../") for d in (1, 2, 3))
+    g, cs, un = u["grade"], COURSE[u["course"]], UNIT[u["course"]]
+    page(f'grades/{u["id"]}/', (f'{g}. sınıf {u["t"][0]}', f'Grade {g} {u["t"][1]}'), u["d"], f"""<main id="main" data-sub="{u['sub']}"><div class="wrap">
+<div class="head"><div class="crumb"><a href="../">{b(("Sınıflar", "Grades"))}</a> / <a class="meta" href="../{g}/">{b((f"{g}. sınıf", f"Grade {g}"))}</a> · {b((f"{cs[0]}, {u['no']}. {un[0]}", f"{cs[1]}, {un[1]} {u['no']}"))}</div><h1>{b(u['t'])}</h1><p>{b(u['d'])}</p>
+<p class="progress" data-progress="{" ".join(s["id"] for s in u["sims"])}"></p><div class="btns"><a class="btn" id="next" href="../../{u['sims'][0]['id']}/">{b(("Başla", "Start"))}</a><a class="btn alt" href="#test">{b(("Teste geç", "Go to the quiz"))}</a></div></div></div>
+<div class="wrap band lesson"><div class="col">
+<section><h2>{b(("Simülasyonlar", "Simulations"))}</h2><ol class="steps">{steps}</ol></section>
+<section><h2>{b(("Öğrenme çıktıları", "Learning outcomes"))}</h2><ul class="outs">{outs}</ul></section>
+<section id="test"><h2>{b(("Kendini sına", "Check yourself"))}</h2><p>{b((f"{g}. sınıf düzeyinde {len(u['q'])} soru.", f"{len(u['q'])} questions at grade {g} level."))} <span id="best"></span></p><div id="mix"></div><button class="btn ink" id="again" type="button" style="margin-top:1.4rem">{b(("Yeniden çöz", "Try again"))}</button><template id="pool">{pool}</template></section>
+</div>
+<aside><section><h2>{b(("Konular", "Topics"))}</h2><ul class="goals">{"".join(f"<li>{b(x)}</li>" for x in u["k"])}</ul></section>
+<section><h3>{b(("Kaynak", "Source"))}</h3><p>{b(("Kodlar ve öğrenme çıktıları MEB Türkiye Yüzyılı Maarif Modeli öğretim programından alınmıştır.", "Codes and outcomes come from Türkiye’s national curriculum (the English is our translation)."))} <a href="{PDF[u['course']]}">{b(("Programı aç (PDF)", "Open the programme (PDF, Turkish)"))}</a></p><p>{b(("Bu sayfayı MEB hazırlamamıştır. Simülasyonlar ders kitabının yerini tutmaz, konuyu denemeni sağlar.", "This page was not made by the Ministry of Education. The simulations support the textbook and do not replace it."))}</p></section></aside></div>
+<div class="wash"><div class="wrap band"><h2>{b(("Sıradaki üniteler", "Next units"))}</h2><div class="mods">{near}</div></div></div></main>""", attrs=f' data-module="g{u["id"]}"', img=u["sims"][0]["id"])
+
+
+def grade_pages(units, missing):
+    grades = sorted({u["grade"] for u in units})
+    cards = ""
+    for g in grades:
+        us = [u for u in units if u["grade"] == g]
+        ids = " ".join(dict.fromkeys(s["id"] for u in us for s in u["sims"]))
+        n = {c: sum(u["course"] == c for u in us) for c in COURSE}
+        cards += f'<a class="gradecard" href="{g}/"><b>{g}</b><div><h2>{b((f"{g}. sınıf", f"Grade {g}"))}</h2><p>{b((f"{n['fen']} fen bilimleri ünitesi, {n['mat']} matematik teması", f"{n['fen']} science units, {n['mat']} mathematics theme{'s' * (n['mat'] != 1)}"))}</p></div></a>'
+        body = ""
+        for c in COURSE:
+            body += f'<h2 class="subj" data-sub="{"fizik" if c == "fen" else "matematik"}">{b(COURSE[c])}</h2><div class="mods">{"".join(unit_card(u, "../../") for u in us if u["course"] == c)}</div>'
+            if (g, c) in missing:
+                body += f'<p class="gap"><strong>{b(("Henüz simülasyonu olmayan temalar:", "Themes without a simulation yet:"))}</strong> {b(tuple("; ".join(f"{k}. {t[i]}" for k, _, t in missing[g, c]) + "." for i in (0, 1)))}</p>'
+        tabs = "".join(f'<a href="../{x}/"{" aria-current=" + chr(34) + "page" + chr(34) if x == g else ""}>{b((f"{x}. sınıf", f"Grade {x}"))}</a>' for x in grades)
+        page(f"grades/{g}/", (f"{g}. sınıf fen bilimleri ve matematik", f"Grade {g} science and mathematics"), (f"{g}. sınıf Türkiye Yüzyılı Maarif Modeli ünitelerine göre simülasyonlar, öğrenme çıktıları ve testler.", ""),
+             f"""<main id="main"><div class="wrap band"><div class="crumb"><a href="../">{b(("Sınıflar", "Grades"))}</a></div><h1>{b((f"{g}. sınıf", f"Grade {g}"))}</h1><p>{b(("Türkiye Yüzyılı Maarif Modeli’ndeki ünite sırasıyla.", "In the unit order of Türkiye’s national curriculum."))}</p><nav class="tabs" aria-label="Sınıflar / Grades">{tabs}</nav>
+<p class="progress" data-progress="{ids}"></p>{body}</div></main>""", img=us[0]["sims"][0]["id"])
+    page("grades/", ("Sınıflara göre simülasyonlar", "Simulations by grade"), ("5, 6 ve 7. sınıf Türkiye Yüzyılı Maarif Modeli ünitelerine göre etkileşimli simülasyonlar.", ""),
+         f"""<main id="main"><div class="wrap band"><h1>{b(("Sınıfını seç", "Choose your grade"))}</h1><p>{b(("Üniteler MEB’in Türkiye Yüzyılı Maarif Modeli öğretim programına göre dizildi. Her ünitede simülasyonlar, resmî öğrenme çıktıları ve sınıf düzeyinde sorular var.", "Units follow Türkiye’s national curriculum. Each has simulations, the official learning outcomes and questions at grade level."))}</p><div class="gradecards">{cards}</div></div></main>""")
+
+
+def step(s):
+    return f'<li><a href="../../{s["id"]}/"><img src="../../img/{s["id"]}.jpg" alt="" width="640" height="400" loading="lazy"><div><h3>{b(s["t"])}</h3><p>{b(s["d"])}</p></div><i data-id="{s["id"]}"></i></a></li>'
+
+
 def ticks(m, up=""):
     """Progress marks for a module, filled in by page.js."""
     return '<span class="ticks" aria-hidden="true">' + "".join(f'<i data-id="{s["id"]}"></i>' for s in m["sims"]) + "</span>"
@@ -187,7 +297,7 @@ def module_card(m, up=""):
 def module_page(m, mods):
     ids = " ".join(s["id"] for s in m["sims"])
     k = mods.index(m)
-    steps = "".join(f'<li><a href="../../{s["id"]}/"><img src="../../img/{s["id"]}.jpg" alt="" width="640" height="400" loading="lazy"><div><h3>{b(s["t"])}</h3><p>{b(s["d"])}</p></div><i data-id="{s["id"]}"></i></a></li>' for s in m["sims"])
+    steps = "".join(step(s) for s in m["sims"])
     fs = [(f, s) for s in m["sims"] for f in s["f"]]
     formulas = f'<section><h2>{b(("Bu modülün formülleri", "Formulas in this module"))}</h2><div class="fxs">{"".join(fx(f) for f, _ in fs)}</div></section>' if fs else ""
     seen, terms = set(), ""
@@ -264,9 +374,14 @@ def build():
         lesson(s, sims)
     for m in mods:
         module_page(m, mods)
+    units, missing = parse_curriculum({s["id"]: s for s in sims})
+    for u in units:
+        unit_page(u, units)
+    grade_pages(units, missing)
     subs = "".join(f'<button type="button" data-sub="{k}" aria-pressed="false">{b(v)}</button>' for k, v in SUB.items())
     lvs = "".join(f'<button type="button" class="lv" data-v="{k}" aria-pressed="false">{b(v)}</button>' for k, v in LEVEL.items())
-    tools = [("formulas/", ("Formüller", "Formulas"), ("Bütün formüller tek sayfada, yazdırmaya hazır.", "Every formula on one page, ready to print.")),
+    tools = [("grades/", ("Sınıfına göre", "By grade"), ("5, 6 ve 7. sınıf Maarif Modeli üniteleri.", "Grade 5, 6 and 7 units of Türkiye’s curriculum.")),
+             ("formulas/", ("Formüller", "Formulas"), ("Bütün formüller tek sayfada, yazdırmaya hazır.", "Every formula on one page, ready to print.")),
              ("glossary/", ("Sözlük", "Glossary"), ("Kavramların kısa ve sade açıklamaları.", "Short, plain explanations of the terms.")),
              ("periodic-table/", ("Periyodik tablo", "Periodic table"), ("118 element, Türkçe ve İngilizce.", "All 118 elements in Turkish and English.")),
              ("quiz/", ("Karışık test", "Mixed quiz"), (f"{nq} soruluk havuzdan 10 soru.", f"10 questions from a pool of {nq}."))]
@@ -281,7 +396,7 @@ def build():
 <p>{b((f"{len(sims)} canlı simülasyon, kısa dersler ve testler. Ücretsiz, üyelik yok. Gökyüzüne dokun, topu ateşle.", f"{len(sims)} live simulations with short lessons and quizzes. Free, no account. Tap the sky to fire the cannon."))}</p>
 <form class="ask" id="ask" action="#sims"><input id="q0" type="search" data-ph-tr="Ne öğrenmek istiyorsun?" data-ph-en="What do you want to learn?"><button class="btn">{b(("Bul", "Find"))}</button></form></div>{spots}</div>
 <div class="wrap band" id="day" hidden></div><template id="days">{days}</template>
-<div class="wrap band" id="sims" style="padding-top:0"><p class="go" id="resume" hidden>{b(("Kaldığın yer:", "Where you left off:"))} <a></a></p><h2>{b(("Bütün simülasyonlar", "All simulations"))}</h2><p>{b((f"{len(mods)} modüle ayrıldı. Bir modülü sırayla bitirebilir ya da istediğin simülasyonu seçebilirsin.", f"Arranged in {len(mods)} modules. Work through a module in order or pick any simulation."))}</p>
+<div class="wrap band" id="sims" style="padding-top:0"><p class="go" id="resume" hidden>{b(("Kaldığın yer:", "Where you left off:"))} <a></a></p><h2>{b(("Bütün simülasyonlar", "All simulations"))}</h2><p>{b((f"{len(mods)} modüle ayrıldı. Bir modülü sırayla bitirebilir ya da istediğin simülasyonu seçebilirsin.", f"Arranged in {len(mods)} modules. Work through a module in order or pick any simulation."))}</p><nav class="tabs" aria-label="Sınıflar / Grades">{"".join(f'<a href="grades/{x}/">{b((f"{x}. sınıf", f"Grade {x}"))}</a>' for x in "567")}</nav>
 <div class="find"><input id="q" type="search" data-ph-tr="Ara: hız, asit, hücre…" data-ph-en="Search: velocity, acid, cell…"><div class="chips"><button type="button" aria-pressed="true">{b(("Tümü", "All"))}</button>{subs}</div><div class="chips">{lvs}</div></div>
 {groups}<p class="none" id="none" hidden>{b(("Sonuç yok. Başka bir kelime dene ya da filtreleri kaldır.", "Nothing found. Try another word or clear the filters."))}</p></div>
 <div class="wrap band"><h2>{b(("Başvuru sayfaları", "Reference"))}</h2><div class="tools">{"".join(f'<a href="{h}"><h3>{b(t)}</h3><p>{b(d)}</p></a>' for h, t, d in tools)}</div></div>
@@ -333,9 +448,9 @@ def build():
 {b(("Üyelik ve reklam yok. Test sonuçların ve deney defterin yalnızca kendi tarayıcında saklanır. Yazı tipleri Google Fonts üzerinden yüklenir.", "No accounts and no ads. Your quiz results and lab notebook are kept only in your own browser. Fonts are loaded from Google Fonts."), "p")}</div></main>""")
     sm = ROOT / "sitemap.xml"
     x = re.sub(r"  <url><loc>https://athenesoftworks\.com/science/.*?</url>\n", "", sm.read_text("utf-8"))
-    urls = ["", *(n for n, _ in NAV if n), *(f'modules/{m["id"]}/' for m in mods), *(s["id"] + "/" for s in sims)]
+    urls = ["", *(n for n, _ in NAV if n), *(f'modules/{m["id"]}/' for m in mods), *(f"grades/{g}/" for g in sorted({u["grade"] for u in units})), *(f'grades/{u["id"]}/' for u in units), *(s["id"] + "/" for s in sims)]
     sm.write_text(x.replace("</urlset>", "".join(f"  <url><loc>{URL}{u}</loc></url>\n" for u in urls) + "</urlset>"), "utf-8")
-    print(len(sims), "simulations,", len(mods), "modules,", nq, "questions,", len(ts), "terms")
+    print(len(sims), "simulations,", len(mods), "modules,", len(units), "grade units,", nq, "questions,", len(ts), "terms")
 
 
 build()

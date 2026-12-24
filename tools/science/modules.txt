@@ -22,13 +22,13 @@ d: Sarkaçtan sese, tekrar eden hareketlerin ortak kurallarını bul. | From pen
 g: Periyot, frekans, genlik ve dalga boyunu ayırt etmek | Tell period, frequency, amplitude and wavelength apart
 g: Sarkacın ve yayın periyodunu neyin belirlediğini deneyle bulmak | Find by experiment what sets the period of a pendulum and a spring
 g: Doppler olayını ve girişimi açıklamak | Explain the Doppler effect and interference
-@light fizik refraction lens color-mixing photoelectric
+@light fizik shadow mirrors refraction lens color-mixing photoelectric
 t: Işık | Light
-d: Işığı kır, odakla, renklerini karıştır ve metalden elektron söktür. | Bend light, focus it, mix its colours and use it to free electrons from metal.
+d: Gölge oluştur, ışığı yansıt, kır, odakla ve renklerini karıştır. | Make shadows, reflect and bend light, focus it, mix its colours and use it to free electrons from metal.
 g: Işığın ortam değiştirirken neden yön değiştirdiğini açıklamak | Explain why light changes direction between materials
 g: Merceklerde görüntünün yerini ve boyunu bulmak | Find the position and size of an image made by a lens
 g: Işığın hem dalga hem tanecik gibi davrandığını örnekle göstermek | Show with examples that light behaves as both wave and particle
-@electricity fizik circuits electric-field induction
+@electricity fizik circuits wire-resistance electric-field induction
 t: Elektrik ve Manyetizma | Electricity and Magnetism
 d: Yüklerden devreye, mıknatıstan üretece uzanan yolu izle. | Follow the path from charges to circuits and from magnets to generators.
 g: Seri ve paralel devrelerde akımı ve direnci hesaplamak | Calculate current and resistance in series and parallel circuits
@@ -70,13 +70,13 @@ d: Sinir iletisinden kalp atışına, av ve avcıdan salgına canlı sistemleri 
 g: Sinir iletisinin nasıl oluştuğunu açıklamak | Explain how a nerve signal forms
 g: Nabız ile pompalanan kan arasındaki ilişkiyi hesaplamak | Calculate how heart rate relates to the blood pumped
 g: Popülasyon ve salgın grafiklerini yorumlamak | Interpret population and epidemic graphs
-@planet dunya water-cycle greenhouse plate-tectonics earthquake
+@planet dunya water-cycle greenhouse recycling plate-tectonics earthquake
 t: Gezegenimiz | Our Planet
 d: Suyun, havanın ve kayaların durmayan hareketini keşfet. | Explore the constant movement of water, air and rock.
 g: Su döngüsünün aşamalarını açıklamak | Explain the stages of the water cycle
 g: Sera gazlarının sıcaklığı nasıl etkilediğini göstermek | Show how greenhouse gases affect temperature
 g: Üç istasyondan depremin merkezini bulmak | Locate an epicentre from three stations
-@sky dunya solar-system seasons moon-phases eclipses orbits
+@sky dunya solar-system seasons moon-phases eclipses orbits star-life
 t: Gökyüzü | The Sky
 d: Gezegenlerin, Ay’ın ve Dünya’nın hareketi gördüğümüz gökyüzünü nasıl değiştirir? | How do the motions of the planets, the Moon and Earth change the sky we see?
 g: Mevsimlerin gerçek nedenini açıklamak | Explain the real cause of the seasons
