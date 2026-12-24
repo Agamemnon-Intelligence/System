@@ -3,7 +3,9 @@
 
 Run from anywhere:  python3 tools/build_science.py
 Simulations live in science/sims/<slug>.js; lessons and quizzes in tools/science/*.txt
-("Turkish | English" on each line). Also adds the /science pages to sitemap.xml,
+("Turkish | English" on each line). tools/science/modules.txt groups them into learning
+modules; every simulation belongs to exactly one. The shared simulation code is in
+science/engine/. Also adds the /science pages to sitemap.xml,
 so run it after build_blog.py, which rewrites that file.
 """
 import html, re, unicodedata
@@ -15,15 +17,6 @@ URL = "https://athenesoftworks.com/science/"
 SUB = {"fizik": ("Fizik", "Physics"), "kimya": ("Kimya", "Chemistry"), "biyoloji": ("Biyoloji", "Biology"),
        "dunya": ("Dünya ve Uzay", "Earth and Space"), "matematik": ("Matematik", "Mathematics")}
 LEVEL = {"1": ("İlkokul", "Primary"), "2": ("Ortaokul", "Middle school"), "3": ("Lise", "High school")}
-PATHS = [(("Hareket", "Motion"), ["motion-graphs", "free-fall", "projectile", "circular-motion", "braking-distance"]),
-         (("Kuvvet ve enerji", "Forces and energy"), ["vectors", "forces", "inclined-plane", "energy-track", "collisions"]),
-         (("Dalgalar ve ışık", "Waves and light"), ["string-wave", "interference", "doppler", "refraction", "lens"]),
-         (("Atomdan tepkimeye", "From atoms to reactions"), ["build-an-atom", "molecule-shapes", "states-of-matter", "balancing-equations", "reaction-rate"]),
-         (("Yaşamın kuralları", "The rules of life"), ["cell-explorer", "dna-to-protein", "heredity", "natural-selection", "ecosystem"]),
-         (("Gezegenimiz", "Our planet"), ["water-cycle", "seasons", "greenhouse", "plate-tectonics", "earthquake"]),
-         (("Gökyüzü", "The sky"), ["solar-system", "moon-phases", "eclipses", "orbits"]),
-         (("İnsan bedeni", "The human body"), ["osmosis", "heart", "neuron", "epidemic"]),
-         (("Sayılar ve şekiller", "Numbers and shapes"), ["fractions", "area-perimeter", "pythagoras", "functions", "unit-circle", "integral"])]
 e = html.escape
 
 
@@ -42,6 +35,8 @@ def fold(s):
 def parse():
     sims = []
     for f in sorted((ROOT / "tools/science").glob("*.txt")):
+        if f.name == "modules.txt":
+            continue
         for no, line in enumerate(f.read_text("utf-8").splitlines(), 1):
             if not line.strip():
                 continue
@@ -79,17 +74,44 @@ def parse():
     return sims
 
 
+def parse_modules(by):
+    """@id subject slug slug … followed by t (title), d (description) and g (goals)."""
+    mods = []
+    for no, line in enumerate((ROOT / "tools/science/modules.txt").read_text("utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        if line[0] == "@":
+            p = line[1:].split()
+            mods.append(dict(id=p[0], sub=p[1], sims=[by[x] for x in p[2:]], g=[]))
+            continue
+        key, val = line.split(": ", 1)
+        v = tuple(x.strip() for x in val.split(" | "))
+        assert len(v) == 2 and key in "tdg", f"modules.txt:{no}"
+        if key == "g":
+            mods[-1]["g"].append(v)
+        else:
+            mods[-1][key] = v
+    used = [s["id"] for m in mods for s in m["sims"]]
+    assert sorted(used) == sorted(by), "every simulation must be in exactly one module"
+    assert len({m["id"] for m in mods}) == len(mods)
+    for m in mods:
+        for s in m["sims"]:
+            assert s["sub"] == m["sub"], (m["id"], s["id"])
+            s["mod"] = m
+    return mods
+
+
 LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="#2f6bff" stroke-width="2.4" transform="rotate(35 16 16)"/><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="#12a3b4" stroke-width="2.4" transform="rotate(-35 16 16)"/><circle cx="16" cy="16" r="4" fill="#f2b233"/></svg>'
-NAV = [("", ("Simülasyonlar", "Simulations")), ("formulas/", ("Formüller", "Formulas")), ("glossary/", ("Sözlük", "Glossary")),
+NAV = [("", ("Simülasyonlar", "Simulations")), ("modules/", ("Modüller", "Modules")), ("formulas/", ("Formüller", "Formulas")), ("glossary/", ("Sözlük", "Glossary")),
        ("periodic-table/", ("Periyodik tablo", "Periodic table")), ("quiz/", ("Karışık test", "Mixed quiz")), ("about/", ("Hakkında", "About"))]
 HEAD_JS = "(function(){var d=document.documentElement,q=/[?&]lang=(tr|en)/.exec(location.search),l=q&&q[1];try{if(l)localStorage.setItem('athene-lang',l);else l=localStorage.getItem('athene-lang')}catch(e){}d.lang=l==='en'?'en':'tr'})()"
 
 
-def page(path, title, desc, body, scripts="", attrs=""):
+def page(path, title, desc, body, scripts="", attrs="", img=""):
     up = "../" * path.count("/")
     tt = tuple(f"{t} | Athene Bilim" if n == 0 else f"{t} | Athene Science" for n, t in enumerate(title))
     nav = "".join('<a href="%s"%s>%s</a>' % ((up + h) or "./", ' aria-current="page"' if h == path else "", b(n)) for h, n in NAV)
-    img = f"{URL}img/{path.strip('/')}.jpg" if (OUT / "img" / f"{path.strip('/')}.jpg").exists() else f"{URL}img/energy-track.jpg"
+    img = f"{URL}img/{img}.jpg" if img else f"{URL}img/{path.strip('/')}.jpg" if (OUT / "img" / f"{path.strip('/')}.jpg").exists() else f"{URL}img/energy-track.jpg"
     doc = f"""<!doctype html>
 <html lang="tr">
 <head>
@@ -147,28 +169,77 @@ def fx(f):
     return f'<div class="fx"><b>{e(f[0])}</b><span>{b((f[1], f[2]))}</span></div>'
 
 
+ENGINE = "".join(f'<script src="../engine/{x}.js"></script>\n' for x in ("draw", "controls", "sim", "share", "notebook"))
 TURN = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M14 25h4" stroke="#f2b233" stroke-width="2.4" stroke-linecap="round"/></svg>'
 
 
+def ticks(m, up=""):
+    """Progress marks for a module, filled in by page.js."""
+    return '<span class="ticks" aria-hidden="true">' + "".join(f'<i data-id="{s["id"]}"></i>' for s in m["sims"]) + "</span>"
+
+
+def module_card(m, up=""):
+    n = len(m["sims"])
+    return (f'<a class="mod" href="{up}modules/{m["id"]}/" data-mod="{m["id"]}" data-sub="{m["sub"]}"><img src="{up}img/{m["sims"][0]["id"]}.jpg" alt="" width="640" height="400" loading="lazy">'
+            f'<div><small>{b(SUB[m["sub"]])} · {b((f"{n} simülasyon", f"{n} simulations"))}</small><h3>{b(m["t"])}</h3><p>{b(m["d"])}</p>{ticks(m)}</div></a>')
+
+
+def module_page(m, mods):
+    ids = " ".join(s["id"] for s in m["sims"])
+    k = mods.index(m)
+    steps = "".join(f'<li><a href="../../{s["id"]}/"><img src="../../img/{s["id"]}.jpg" alt="" width="640" height="400" loading="lazy"><div><h3>{b(s["t"])}</h3><p>{b(s["d"])}</p></div><i data-id="{s["id"]}"></i></a></li>' for s in m["sims"])
+    fs = [(f, s) for s in m["sims"] for f in s["f"]]
+    formulas = f'<section><h2>{b(("Bu modülün formülleri", "Formulas in this module"))}</h2><div class="fxs">{"".join(fx(f) for f, _ in fs)}</div></section>' if fs else ""
+    seen, terms = set(), ""
+    for s in m["sims"]:
+        for t in s["k"]:
+            if fold(t[0]) not in seen:
+                seen.add(fold(t[0]))
+                terms += f"<dt>{b((t[0], t[2]))}</dt><dd>{b((t[1], t[3]))}</dd>"
+    pool = "".join(f'<div data-sub="{s["sub"]}">{question(q)}<a class="src" href="../../{s["id"]}/" hidden>{b(s["t"])}</a></div>' for s in m["sims"] for q in s["q"])
+    near = "".join(module_card(mods[(k + d) % len(mods)], "../../") for d in (1, 2, 3))
+    nq = min(10, 3 * len(m["sims"]))
+    page(f'modules/{m["id"]}/', m["t"], m["d"], f"""<main id="main" data-sub="{m['sub']}"><div class="wrap">
+<div class="head"><div class="crumb"><a href="../">{b(("Modüller", "Modules"))}</a> / <span class="meta">{b(SUB[m['sub']])}</span></div><h1>{b(m['t'])}</h1><p>{b(m['d'])}</p>
+<p class="progress" data-progress="{ids}"></p><div class="btns"><a class="btn" id="next" href="../../{m['sims'][0]['id']}/">{b(("Modüle başla", "Start the module"))}</a><a class="btn alt" href="#test">{b(("Modül testine geç", "Go to the module quiz"))}</a></div></div></div>
+<div class="wrap band lesson"><div class="col">
+<section><h2>{b(("Simülasyonlar", "Simulations"))}</h2><ol class="steps">{steps}</ol></section>
+{formulas}
+<section id="test"><h2>{b(("Modül testi", "Module quiz"))}</h2><p>{b((f"Bu modülün konularından {nq} soru.", f"{nq} questions on the topics in this module."))} <span id="best"></span></p><div id="mix"></div><button class="btn ink" id="again" type="button" style="margin-top:1.4rem">{b(("Yeniden çöz", "Try again"))}</button><template id="pool">{pool}</template></section>
+</div>
+<aside><section><h2>{b(("Neler öğreneceksin?", "What you will learn"))}</h2><ul class="goals">{"".join(f"<li>{b(g)}</li>" for g in m["g"])}</ul></section>
+<section><h2>{b(("Kavramlar", "Key terms"))}</h2><dl>{terms}</dl></section></aside></div>
+<div class="wash"><div class="wrap band"><h2>{b(("Sıradaki modüller", "Next modules"))}</h2><div class="mods">{near}</div></div></div></main>""", attrs=f' data-module="{m["id"]}"', img=m["sims"][0]["id"])
+
+
 def lesson(s, sims):
-    rel = [x for x in sims if x["sub"] == s["sub"] and x is not s]
-    pos = [x for x in sims if x["sub"] == s["sub"]].index(s)
-    rel = (rel[pos:] + rel[:pos])[:4]
+    m = s["mod"]
+    ms = m["sims"]
+    pos = ms.index(s)
+    rel = ms[pos + 1:] + ms[:pos]
+    rel = (rel + [x for x in sims if x["sub"] == s["sub"] and x["mod"] is not m])[:4]
+    after = ms[pos + 1] if pos + 1 < len(ms) else None
+    go = (f'<a class="btn" href="../{after["id"]}/">{b(("Sıradaki:", "Next:"))} {b(after["t"])}</a>' if after else
+          f'<a class="btn" href="../modules/{m["id"]}/#test">{b(("Modül testini çöz", "Take the module quiz"))}</a>')
+    strip = (f'<nav class="strip" aria-label="Modül / Module"><a href="../modules/{m["id"]}/">{b(m["t"])}</a><ol>' + "".join(
+        f'<li><a href="../{x["id"]}/"{" aria-current=\"page\"" if x is s else ""}><i data-id="{x["id"]}"></i>{b(x["t"])}</a></li>' for x in ms) + "</ol></nav>")
     lv = tuple(", ".join(LEVEL[c][n] for c in s["lv"]) for n in (0, 1))
     turn = (f'<div class="turn">{TURN}<span>{b(("Telefonunu yan çevirirsen simülasyon tüm ekranı kaplar.", "Turn your phone sideways and the simulation fills the screen."))}</span>'
             f'<button type="button">{b(("Tamam", "OK"))}</button></div>') if s["wide"] else ""
     formulas = "".join(fx(f) for f in s["f"])
     tries = "".join(f'<li><label><input type="checkbox" id="try-{n}"><span>{b(x)}</span></label></li>' for n, x in enumerate(s["e"]))
     terms = "".join(f"<dt>{b((k[0], k[2]))}</dt><dd>{b((k[1], k[3]))}</dd>" for k in s["k"])
-    m = s["m"]
+    myth = s["m"]
     body = f"""<main id="main" data-sub="{s['sub']}"><div class="wrap">
-<div class="head"><div class="crumb"><a href="../">{b(("Simülasyonlar", "Simulations"))}</a> / <span class="meta">{b(SUB[s['sub']])}</span> · {b(lv)}</div><h1>{b(s['t'])}</h1><p>{b(s['d'])}</p></div>
+<div class="head"><div class="crumb"><a href="../">{b(("Simülasyonlar", "Simulations"))}</a> / <a class="meta" href="../modules/{m['id']}/">{b(m['t'])}</a> · {b(lv)}</div><h1>{b(s['t'])}</h1><p>{b(s['d'])}</p></div>
+{strip}
 {turn}
 <div class="lab" id="lab"><div class="left"><div class="stage"><canvas id="cv" role="img" aria-label="{e(s['t'][0])} / {e(s['t'][1])}"></canvas></div>
 <div class="bar"><button class="play" id="play" type="button"></button><button id="stepb" type="button">{b(("Adım", "Step"))}</button><button id="slow" type="button" aria-pressed="false">{b(("Yavaş", "Slow"))}</button><button id="reset" type="button">{b(("Sıfırla", "Reset"))}</button><button class="full" id="full" type="button">{b(("Tam ekran", "Full screen"))}</button></div>
 <p class="say" id="say"></p></div>
 <div class="panel" id="panel"><dl class="read" id="read"></dl></div></div>
 <noscript><p>{b(("Simülasyon için JavaScript gerekir. Konu anlatımı aşağıdadır.", "The simulation needs JavaScript. The lesson is below."))}</p></noscript>
+<section class="book" id="book" hidden></section>
 </div>
 <div class="wrap band lesson"><main-col>
 <section><h2>{b(("Konu anlatımı", "The idea"))}</h2>{"".join(b(x, "p") for x in s['i'])}{formulas}</section>
@@ -176,34 +247,30 @@ def lesson(s, sims):
 <section><h2>{b(("Kendini sına", "Check yourself"))}</h2><div id="quiz">{"".join(question(q) for q in s['q'])}<p class="score" hidden role="status"></p></div></section>
 </main-col>
 <aside><section><h2>{b(("Kavramlar", "Key terms"))}</h2><dl>{terms}</dl></section>
-<section class="myth"><h3>{b(("Sık yapılan hata", "Common mistake"))}</h3><p><q>{b((m[0], m[1]))}</q></p><p><strong>{b(("Doğrusu:", "In fact:"))}</strong> {b((m[2], m[3]))}</p></section>
+<section class="myth"><h3>{b(("Sık yapılan hata", "Common mistake"))}</h3><p><q>{b((myth[0], myth[1]))}</q></p><p><strong>{b(("Doğrusu:", "In fact:"))}</strong> {b((myth[2], myth[3]))}</p></section>
 <section><h3>{b(("Günlük hayatta", "In real life"))}</h3><p>{b(s['l'])}</p></section></aside>
 </div>
-<div class="wash"><div class="wrap band"><h2>{b(("Sıradaki simülasyonlar", "Next simulations"))}</h2><div class="grid" style="margin-top:1.3rem">{"".join(card(x, "../") for x in rel)}</div></div></div></main>"""
+<div class="wash"><div class="wrap band"><h2>{b(("Sıradaki simülasyonlar", "Next simulations"))}</h2><div class="btns">{go}</div><div class="grid" style="margin-top:1.3rem">{"".join(card(x, "../") for x in rel)}</div></div></div></main>"""
     body = body.replace("<main-col>", '<div class="col">').replace("</main-col>", "</div>")
-    page(s["id"] + "/", s["t"], s["d"], body, f'<script src="../sim.js"></script>\n<script src="../sims/{s["id"]}.js"></script>\n', f' data-id="{s["id"]}"')
+    page(s["id"] + "/", s["t"], s["d"], body, f'{ENGINE}<script src="../sims/{s["id"]}.js"></script>\n', f' data-id="{s["id"]}"')
 
 
 def build():
     sims = parse()
-    by = {s["id"]: s for s in sims}
-    shown = sorted(sims, key=lambda s: ([*SUB].index(s["sub"])))
+    mods = parse_modules({s["id"]: s for s in sims})
     nq = sum(len(s["q"]) for s in sims)
     (OUT / "icon.svg").write_text(LOGO.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" '), "utf-8")
     for s in sims:
         lesson(s, sims)
+    for m in mods:
+        module_page(m, mods)
     subs = "".join(f'<button type="button" data-sub="{k}" aria-pressed="false">{b(v)}</button>' for k, v in SUB.items())
     lvs = "".join(f'<button type="button" class="lv" data-v="{k}" aria-pressed="false">{b(v)}</button>' for k, v in LEVEL.items())
-    paths = "".join(f'<div><h3>{b(t)}</h3><ol>' + "".join(f'<li><a href="{i}/"><i data-id="{i}"></i>{b(by[i]["t"])}</a></li>' for i in p) + "</ol></div>" for t, p in PATHS)
     tools = [("formulas/", ("Formüller", "Formulas"), ("Bütün formüller tek sayfada, yazdırmaya hazır.", "Every formula on one page, ready to print.")),
              ("glossary/", ("Sözlük", "Glossary"), ("Kavramların kısa ve sade açıklamaları.", "Short, plain explanations of the terms.")),
              ("periodic-table/", ("Periyodik tablo", "Periodic table"), ("118 element, Türkçe ve İngilizce.", "All 118 elements in Turkish and English.")),
              ("quiz/", ("Karışık test", "Mixed quiz"), (f"{nq} soruluk havuzdan 10 soru.", f"10 questions from a pool of {nq}."))]
-    first = dict(fizik="energy-track", kimya="ph-scale", biyoloji="cell-explorer", dunya="seasons", matematik="probability")
-    groups = ""
-    for k, v in SUB.items():
-        g = sorted((s for s in sims if s["sub"] == k), key=lambda s: s["id"] != first[k])
-        groups += f'<section class="grp" data-sub="{k}"><h3>{b(v)}<small>{b((f"{len(g)} simülasyon", f"{len(g)} simulations"))}</small></h3><div class="grid big">{"".join(card(s, "", True) for s in g)}</div></section>'
+    groups = "".join(f'<section class="grp" data-sub="{m["sub"]}"><div class="side"><small>{b(SUB[m["sub"]])}</small><h3>{b(m["t"])}</h3><p>{b(m["d"])}</p>{ticks(m)}<a href="modules/{m["id"]}/">{b(("Modülü aç", "Open module"))}</a></div><div class="grid">{"".join(card(s, "", True) for s in m["sims"])}</div></section>' for m in mods)
     spots = "".join(f'<a class="spot" href="{i}/" data-to="{i}">{b(n)}</a>' for i, n in [
         ("projectile", ("Eğik atış", "Projectiles")), ("orbits", ("Yörüngeler", "Orbits")), ("pendulum", ("Sarkaç", "Pendulum")),
         ("reaction-rate", ("Tepkimeler", "Reactions")), ("induction", ("Elektrik üretimi", "Making electricity")), ("unit-circle", ("Sinüs dalgası", "Sine wave")), ("ecosystem", ("Av ve avcı", "Predator and prey"))])
@@ -214,13 +281,16 @@ def build():
 <p>{b((f"{len(sims)} canlı simülasyon, kısa dersler ve testler. Ücretsiz, üyelik yok. Gökyüzüne dokun, topu ateşle.", f"{len(sims)} live simulations with short lessons and quizzes. Free, no account. Tap the sky to fire the cannon."))}</p>
 <form class="ask" id="ask" action="#sims"><input id="q0" type="search" data-ph-tr="Ne öğrenmek istiyorsun?" data-ph-en="What do you want to learn?"><button class="btn">{b(("Bul", "Find"))}</button></form></div>{spots}</div>
 <div class="wrap band" id="day" hidden></div><template id="days">{days}</template>
-<div class="wrap band" id="sims" style="padding-top:0"><p class="go" id="resume" hidden>{b(("Kaldığın yer:", "Where you left off:"))} <a></a></p><h2>{b(("Bütün simülasyonlar", "All simulations"))}</h2>
+<div class="wrap band" id="sims" style="padding-top:0"><p class="go" id="resume" hidden>{b(("Kaldığın yer:", "Where you left off:"))} <a></a></p><h2>{b(("Bütün simülasyonlar", "All simulations"))}</h2><p>{b((f"{len(mods)} modüle ayrıldı. Bir modülü sırayla bitirebilir ya da istediğin simülasyonu seçebilirsin.", f"Arranged in {len(mods)} modules. Work through a module in order or pick any simulation."))}</p>
 <div class="find"><input id="q" type="search" data-ph-tr="Ara: hız, asit, hücre…" data-ph-en="Search: velocity, acid, cell…"><div class="chips"><button type="button" aria-pressed="true">{b(("Tümü", "All"))}</button>{subs}</div><div class="chips">{lvs}</div></div>
 {groups}<p class="none" id="none" hidden>{b(("Sonuç yok. Başka bir kelime dene ya da filtreleri kaldır.", "Nothing found. Try another word or clear the filters."))}</p></div>
-<div class="wash"><div class="wrap band"><h2>{b(("Nereden başlamalı?", "Where to start"))}</h2><p>{b(("Sırayla ilerle. Testini çözdüğün konular işaretlenir.", "Work through them in order. Topics are ticked once you finish the quiz."))}</p><div class="paths">{paths}</div></div></div>
 <div class="wrap band"><h2>{b(("Başvuru sayfaları", "Reference"))}</h2><div class="tools">{"".join(f'<a href="{h}"><h3>{b(t)}</h3><p>{b(d)}</p></a>' for h, t, d in tools)}</div></div>
 <div class="makers"><div class="wrap band"><div><strong>Mert Yeşil</strong><strong>Miraz Bakış</strong></div><p>{b(("Bu siteyi, bilimi yalnızca okumak yerine kurcalayarak öğrenmek isteyen herkes için hazırladık.", "We made this site for everyone who would rather tinker with science than only read about it."))}</p></div></div></main>""",
-         '<script src="sim.js"></script>\n<script src="hero.js"></script>\n')
+         '<script src="engine/draw.js"></script>\n<script src="hero.js"></script>\n')
+    page("modules/", ("Öğrenme modülleri", "Learning modules"), (f"{len(sims)} simülasyon {len(mods)} modülde: hedefler, sıralı simülasyonlar, formüller ve modül testi.", ""),
+         f"""<main id="main"><div class="wrap band"><h1>{b(("Modüller", "Modules"))}</h1><p>{b(("Her modül bir konuyu baştan sona işler: simülasyonları sırayla dene, formüllere bak, sonunda testi çöz.", "Each module covers one topic from start to finish: try the simulations in order, look at the formulas, then take the quiz."))}</p>
+<p class="progress" data-progress="{" ".join(s["id"] for s in sims)}"></p>
+""" + "".join(f'<h2 class="subj" data-sub="{k}">{b(v)}</h2><div class="mods">{"".join(module_card(m, "../") for m in mods if m["sub"] == k)}</div>' for k, v in SUB.items()) + "</div></main>")
     terms = {}
     for s in sims:
         for k in s["k"]:
@@ -246,14 +316,6 @@ def build():
          f"""<main id="main"><div class="wrap band"><h1>{b(("Karışık test", "Mixed quiz"))}</h1><p>{b(("Her seferinde 10 yeni soru. Bir ders seçebilir ya da hepsini karıştırabilirsin.", "Ten new questions each time. Pick a subject or mix them all."))}</p>
 <div class="chips" id="qs"><button type="button" aria-pressed="true">{b(("Hepsi", "All"))}</button>{subs}</div><div id="mix" style="max-width:46rem"></div><button class="btn ink" id="again" type="button" style="margin-top:1.4rem">{b(("Yeni test", "New quiz"))}</button><template id="pool">{pool}</template></div></main>""",
          "")
-    p = OUT / "quiz/index.html"
-    p.write_text(p.read_text("utf-8").replace("</body>", """<script>
-{ let sub = ''; const mix = document.getElementById('mix'), pool = [...document.getElementById('pool').content.children];
-const start = () => { const a = pool.filter(q => !sub || q.dataset.sub === sub).map(q => [Math.random(), q]).sort((x, y) => x[0] - y[0]).slice(0, 10); mix.replaceChildren(...a.map(x => document.importNode(x[1], true))); mix.insertAdjacentHTML('beforeend', '<p class="score" hidden role="status"></p>'); mix.querySelectorAll('.q').forEach(q => q.addEventListener('click', () => { if (q.querySelector('button:disabled')) q.nextElementSibling.hidden = false; })); quiz(mix, () => mix.querySelector('.score').scrollIntoView({block: 'center'})); };
-document.querySelectorAll('#qs button').forEach(b => b.onclick = () => { sub = b.dataset.sub || ''; document.querySelectorAll('#qs button').forEach(o => o.setAttribute('aria-pressed', o === b)); start(); });
-document.getElementById('again').onclick = () => { start(); scrollTo(0, 0); }; start(); }
-</script>
-</body>"""), "utf-8")
     page("about/", ("Hakkında", "About"), ("Athene Bilim nedir, kim hazırladı, derste nasıl kullanılır?", ""),
          f"""<main id="main"><div class="wrap band prose"><h1>{b(("Hakkında", "About"))}</h1>
 {b(("Athene Bilim, fen ve matematik konularını deneyerek öğrenmek için hazırlanmış ücretsiz bir sitedir. İlkokuldan liseye kadar öğrenciler ve öğretmenler içindir.", "Athene Science is a free site for learning science and mathematics by experimenting. It is for students and teachers from primary to high school."), "p")}
@@ -262,15 +324,18 @@ document.getElementById('again').onclick = () => { start(); scrollTo(0, 0); }; s
 {b(("Önce tahmin et, sonra dene. Bir seferde yalnızca bir ayarı değiştirirsen neyin neye yol açtığını görürsün. Ardından konu anlatımını oku ve testi çöz.", "Predict first, then try. Change one setting at a time so you can see what causes what. Then read the lesson and take the quiz."), "p")}
 <h2>{b(("Öğretmenler için", "For teachers"))}</h2>
 {b(("Simülasyonlar akıllı tahtada tam ekran çalışır. “Bunları dene” soruları grup etkinliği olarak, “Sık yapılan hata” bölümü ise ders başında tartışma sorusu olarak kullanılabilir. Bir sayfayı İngilizce paylaşmak için adresin sonuna ?lang=en ekle.", "Simulations run full screen on smart boards. Use “Try these” as group work and “Common mistake” as a discussion starter. To share a page in English, add ?lang=en to its address."), "p")}
+<h2>{b(("Deney defteri", "Lab notebook"))}</h2>
+{b(("Simülasyonda “Deftere yaz” düğmesi o anki ayarları ve ölçümleri tabloya ekler. Ayarı değiştirip ölçümü tekrarladıkça grafik çizilir. Tabloyu CSV olarak indirip Excel’de açabilirsin. “Bağlantıyı kopyala” ise ayarları içeren bir adres verir: öğretmen aynı başlangıç durumunu bütün sınıfa gönderebilir.", "The “Save reading” button adds the current settings and readouts to a table. As you change a setting and repeat the reading, a graph appears. You can download the table as CSV and open it in a spreadsheet. “Copy link” gives an address that includes the settings, so a teacher can send the same starting point to the whole class."), "p")}
+{b(("Klavye: simülasyona tıkladıktan sonra P oynatır ya da durdurur, R sıfırlar, F tam ekran yapar, N deftere yazar.", "Keyboard: after clicking the simulation, P plays or pauses, R resets, F toggles full screen and N saves a reading."), "p")}
 <h2>{b(("Modeller hakkında", "About the models"))}</h2>
 {b(("Her simülasyon gerçeğin sadeleştirilmiş bir modelidir. Taneciklerin boyu, renkleri ve sayıları gerçek ölçekte değildir. İklim, salgın ve ekosistem modelleri temel fikri gösterir, tahmin yapmak için kullanılamaz.", "Every simulation is a simplified model of reality. The size, colour and number of particles are not to scale. The climate, epidemic and ecosystem models show the main idea and cannot be used for prediction."), "p")}
 <h2>{b(("Gizlilik", "Privacy"))}</h2>
-{b(("Üyelik ve reklam yok. Test sonuçların yalnızca kendi tarayıcında saklanır. Yazı tipleri Google Fonts üzerinden yüklenir.", "No accounts and no ads. Your quiz results are kept only in your own browser. Fonts are loaded from Google Fonts."), "p")}</div></main>""")
+{b(("Üyelik ve reklam yok. Test sonuçların ve deney defterin yalnızca kendi tarayıcında saklanır. Yazı tipleri Google Fonts üzerinden yüklenir.", "No accounts and no ads. Your quiz results and lab notebook are kept only in your own browser. Fonts are loaded from Google Fonts."), "p")}</div></main>""")
     sm = ROOT / "sitemap.xml"
     x = re.sub(r"  <url><loc>https://athenesoftworks\.com/science/.*?</url>\n", "", sm.read_text("utf-8"))
-    urls = ["", *(n for n, _ in NAV if n), *(s["id"] + "/" for s in sims)]
+    urls = ["", *(n for n, _ in NAV if n), *(f'modules/{m["id"]}/' for m in mods), *(s["id"] + "/" for s in sims)]
     sm.write_text(x.replace("</urlset>", "".join(f"  <url><loc>{URL}{u}</loc></url>\n" for u in urls) + "</urlset>"), "utf-8")
-    print(len(sims), "simulations,", nq, "questions,", len(ts), "terms")
+    print(len(sims), "simulations,", len(mods), "modules,", nq, "questions,", len(ts), "terms")
 
 
 build()
