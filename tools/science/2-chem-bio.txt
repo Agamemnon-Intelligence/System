@@ -1,0 +1,380 @@
+@build-an-atom kimya 23
+t: Atom Yap | Build an Atom
+d: Proton, nötron ve elektron ekle, elementini oluştur. | Add protons, neutrons and electrons to make your element.
+i: Atomun merkezinde proton ve nötronlardan oluşan küçük, yoğun bir çekirdek vardır. Elektronlar çekirdeğin çevresindeki katmanlarda bulunur. | At the centre of an atom is a tiny, dense nucleus of protons and neutrons. Electrons occupy shells around it.
+i: Proton sayısı elementi belirler. Nötron sayısı değişirse aynı elementin izotopu, elektron sayısı değişirse iyonu oluşur. | The number of protons decides the element. Changing the neutrons gives an isotope; changing the electrons gives an ion.
+f: A = Z + N | Kütle numarası = proton + nötron | Mass number = protons + neutrons
+e: Karbon-12 atomunu karbon-14’e dönüştür. Çekirdek kararlı mı? | Turn carbon-12 into carbon-14. Is the nucleus stable?
+e: Na⁺ iyonu yap: 11 proton, 12 nötron, 10 elektron. | Make the Na⁺ ion: 11 protons, 12 neutrons, 10 electrons.
+e: İlk katmana en çok kaç elektron sığıyor? | How many electrons fit in the first shell?
+l: Karbon-14 yavaşça bozunur. Arkeologlar kalan miktara bakarak eski eşyaların yaşını bulur. | Carbon-14 slowly decays. Archaeologists date old objects by how much is left.
+m: Elektronlar gezegenler gibi belli çemberlerde döner. | Electrons circle like planets on fixed paths. | Buradaki çizim basit bir modeldir. Gerçekte elektronların yalnızca bulunma olasılığının yüksek olduğu bölgeler (orbitaller) bilinir. | This drawing is a simple model. In reality we only know regions where electrons are likely to be found (orbitals).
+k: İzotop | Proton sayısı aynı, nötron sayısı farklı atomlar. | Isotope | Atoms with the same protons but different neutrons.
+k: İyon | Elektron almış ya da vermiş, yüklü atom. | Ion | A charged atom that has gained or lost electrons.
+q: 8 proton, 8 nötron ve 10 elektronu olan tanecik nedir? | What has 8 protons, 8 neutrons and 10 electrons?
+a: Neon atomu | A neon atom
+a*: O²⁻ iyonu | An O²⁻ ion
+a: O²⁺ iyonu | An O²⁺ ion
+x: 8 proton oksijendir; 2 fazla elektron −2 yük verir. | 8 protons is oxygen; 2 extra electrons give a −2 charge.
+q: Elementin kimliğini ne belirler? | What decides which element it is?
+a*: Proton sayısı | The number of protons
+a: Nötron sayısı | The number of neutrons
+a: Elektron sayısı | The number of electrons
+x: Proton sayısı atom numarasıdır. | The proton number is the atomic number.
+q: Kütle numarası 23, atom numarası 11 olan atomun kaç nötronu vardır? | An atom has mass number 23 and atomic number 11. How many neutrons?
+a: 11
+a*: 12
+a: 34
+x: 23 − 11 = 12. | 23 − 11 = 12.
+@states-of-matter kimya 12
+t: Maddenin Hâlleri | States of Matter
+d: Tanecikleri ısıt ve soğut: katı, sıvı, gaz. | Heat and cool particles: solid, liquid, gas.
+i: Bütün maddeler sürekli hareket eden taneciklerden oluşur. Sıcaklık, bu taneciklerin ortalama hareket enerjisinin ölçüsüdür. | All matter is made of particles that never stop moving. Temperature measures their average kinetic energy.
+i: Katıda tanecikler düzenli dizilir ve yerinde titreşir. Sıvıda birbirinin üzerinden kayar. Gazda ise birbirinden kopup bütün kabı doldurur. | In a solid, particles sit in a pattern and vibrate. In a liquid they slide past each other. In a gas they break apart and fill the container.
+f: T(K) = T(°C) + 273,15 | Mutlak sıcaklık | Absolute temperature
+e: −60 °C’den yavaşça ısıt. Düzen ne zaman bozuluyor? | Warm slowly from −60 °C. When does the pattern break?
+e: Sıvı hâldeyken yüzeyden kopan taneciklere bak. | While liquid, look for particles leaving the surface.
+e: 200 °C’den birden dondur. Tanecikler yeniden diziliyor mu? | Freeze suddenly from 200 °C. Do the particles line up again?
+l: Terleyince serinleriz, çünkü buharlaşan su vücuttan enerji alır. | Sweating cools us because evaporating water takes energy from the body.
+m: Gazın taneciklerinin arasında hava vardır. | There is air between gas particles. | Aralarında hiçbir şey yoktur, boşluk vardır. Hava da taneciklerden oluşan bir gazdır. | There is nothing between them, just empty space. Air itself is a gas of particles.
+k: Buharlaşma | Sıvının yüzeyinden, her sıcaklıkta gaza geçiş. | Evaporation | Liquid turning to gas at its surface, at any temperature.
+k: Mutlak sıfır | Mümkün olan en düşük sıcaklık, −273,15 °C. | Absolute zero | The lowest possible temperature, −273.15 °C.
+q: Isınan taneciklere ne olur? | What happens to particles when heated?
+a: Büyürler | They get bigger
+a*: Daha hızlı hareket ederler | They move faster
+a: Sayıları artar | There are more of them
+x: Tanecik aynı kalır, hareketi hızlanır. | Particles stay the same; their motion speeds up.
+q: Hangi hâlin belirli şekli vardır? | Which state has a fixed shape?
+a*: Katı | Solid
+a: Sıvı | Liquid
+a: Gaz | Gas
+x: Katıda tanecikler yer değiştirmez. | In a solid, particles do not change places.
+q: Su kaynarken çıkan kabarcıklarda ne vardır? | What is inside the bubbles of boiling water?
+a: Hava | Air
+a*: Su buharı | Water vapour
+a: Hiçbir şey | Nothing
+x: Sıvının içinde gaz hâline geçen sudur. | It is water that has turned to gas inside the liquid.
+@gas-laws kimya 3 w
+t: Gaz Yasaları | Gas Laws
+d: Pistonu it, gazı ısıt, basınca bak. | Push the piston, heat the gas, watch the pressure.
+i: Gaz basıncı, taneciklerin kabın duvarına çarpmasından doğar. Daha sık ya da daha sert çarpma, daha yüksek basınç demektir. | Gas pressure comes from particles hitting the walls. More frequent or harder hits mean higher pressure.
+i: Sıcaklık sabitken hacmi yarıya indirirsen basınç iki katına çıkar. Hacim sabitken mutlak sıcaklığı iki katına çıkarırsan basınç yine iki katına çıkar. | At constant temperature, halving the volume doubles the pressure. At constant volume, doubling the absolute temperature doubles the pressure too.
+f: P · V = n · R · T | İdeal gaz denklemi (T kelvin) | Ideal gas equation (T in kelvin)
+e: Hacmi 8 L’den 4 L’ye indir. P × V değişti mi? | Reduce the volume from 8 L to 4 L. Did P × V change?
+e: Hacmi sabit tut, sıcaklığı 300 K’den 600 K’e çıkar. | Hold the volume and go from 300 K to 600 K.
+e: Gaz miktarını artırıp basıncı sabit tutmak için ne yapmalısın? | Add gas. What must you do to keep the pressure the same?
+l: Deodorant kutuları ateşe atılmaz: hacim sabitken sıcaklık artınca basınç yükselir ve kutu patlar. | Never throw spray cans in a fire: at fixed volume, heat raises the pressure until the can bursts.
+m: Sıcaklığı 20 °C’den 40 °C’ye çıkarmak basıncı ikiye katlar. | Going from 20 °C to 40 °C doubles the pressure. | Oran kelvinle alınır: 293 K’den 313 K’e çıkış yalnızca %7 artıştır. | Ratios need kelvin: 293 K to 313 K is only a 7% rise.
+k: Basınç | Birim yüzeye dik etki eden kuvvet, birimi paskal (Pa). | Pressure | Force per unit area, in pascals (Pa).
+q: Sabit sıcaklıkta hacim 3 katına çıkarsa basınç ne olur? | At constant temperature, if volume triples, the pressure…
+a: 3 katına çıkar | triples
+a*: Üçte birine iner | falls to a third
+a: Değişmez | stays the same
+x: P·V sabittir. | P·V is constant.
+q: 27 °C kaç kelvindir? | What is 27 °C in kelvin?
+a: 246 K
+a: 273 K
+a*: 300 K
+x: 27 + 273 = 300. | 27 + 273 = 300.
+q: Gaz basıncının nedeni nedir? | What causes gas pressure?
+a*: Taneciklerin duvara çarpması | Particles hitting the walls
+a: Taneciklerin birbirini itmesi | Particles pushing each other apart
+a: Gazın ağırlığı | The weight of the gas
+x: Her çarpma duvara küçük bir kuvvet uygular. | Each hit exerts a small force on the wall.
+@ph-scale kimya 23
+t: pH: Asitler ve Bazlar | pH: Acids and Bases
+d: Limon, süt, sabun: pH’larını ölç, su ekleyip seyrelt. | Lemon, milk, soap: measure their pH and dilute them.
+i: Asitler suda H⁺, bazlar OH⁻ iyonlarını artırır. pH, H⁺ derişimini 0–14 arasında kolay bir sayıya çevirir: 7 nötr, altı asit, üstü baz. | Acids increase H⁺ ions in water, bases increase OH⁻. pH turns the H⁺ concentration into an easy number, usually 0–14: 7 is neutral, below is acid, above is base.
+i: Ölçek logaritmiktir. pH’ı 3 olan çözeltide, pH’ı 4 olana göre 10 kat, 5 olana göre 100 kat fazla H⁺ vardır. | The scale is logarithmic. A pH 3 solution has 10 times more H⁺ than pH 4 and 100 times more than pH 5.
+f: pH = −log[H⁺] | pH tanımı | Definition of pH
+f: [H⁺] · [OH⁻] = 10⁻¹⁴ | Suyun iyon çarpımı (25 °C) | Ion product of water (25 °C)
+e: Limon suyunu 10 kat suyla seyrelt. pH kaç arttı? | Dilute lemon juice with 10 parts water. How much does the pH rise?
+e: Çamaşır suyuna su ekle. pH hangi yöne gidiyor? | Add water to bleach. Which way does the pH move?
+e: Asidi seyrelterek baz yapabilir misin? | Can you turn an acid into a base by diluting it?
+l: Çamaşır suyu ile tuz ruhunu asla karıştırma: zehirli klor gazı çıkar. | Never mix bleach with acidic cleaners: they release poisonous chlorine gas.
+m: Bütün asitler tehlikelidir. | All acids are dangerous. | Limon, yoğurt ve sirke de asittir. Tehlikeyi asidin gücü ve derişimi belirler. Kuvvetli bazlar da en az asitler kadar yakıcıdır. | Lemon, yoghurt and vinegar are acids too. Strength and concentration decide the danger. Strong bases burn just as badly.
+k: Nötrleşme | Asit ile bazın tepkimeye girip tuz ve su oluşturması. | Neutralisation | An acid and a base reacting to form a salt and water.
+q: pH 2, pH 5’ten kaç kat daha asidiktir? | How many times more acidic is pH 2 than pH 5?
+a: 3
+a: 30
+a*: 1000
+x: 3 basamak fark, 10³ demektir. | 3 steps means 10³.
+q: Hangisi baziktir? | Which one is basic?
+a: Sirke | Vinegar
+a: Kahve | Coffee
+a*: Sabunlu su | Soapy water
+x: Sabunlu suyun pH’ı 7’den büyüktür. | Soapy water has a pH above 7.
+q: Saf suyun 25 °C’de pH’ı kaçtır? | What is the pH of pure water at 25 °C?
+a: 0
+a*: 7
+a: 14
+x: H⁺ ve OH⁻ eşittir. | H⁺ and OH⁻ are equal.
+@balancing-equations kimya 23
+t: Denklem Denkleştirme | Balancing Equations
+d: Katsayıları değiştir, iki tarafın atomlarını eşitle. | Change coefficients until both sides have the same atoms.
+i: Kimyasal tepkimede atomlar yok olmaz ve yoktan var olmaz, yalnızca yeniden düzenlenir. Bu yüzden denklemin iki tarafında her elementten aynı sayıda atom olmalıdır. | In a reaction atoms are not created or destroyed, only rearranged. So each element must have the same number of atoms on both sides.
+i: Denkleştirirken yalnızca katsayıları değiştirebilirsin. Formüldeki küçük sayıları değiştirmek maddeyi başka bir maddeye çevirir. | You may change only the coefficients. Changing the small numbers in a formula would turn it into a different substance.
+f: 2H₂ + O₂ → 2H₂O | Örnek: su oluşumu | Example: making water
+e: Su oluşumunu denkleştir. | Balance the formation of water.
+e: Propan yanmasında önce C, sonra H, en son O atomlarını eşitle. | For propane, balance C first, then H, and O last.
+e: Doğru katsayıların hepsini 2 ile çarp. Hâlâ denk mi? | Multiply all the correct coefficients by 2. Is it still balanced?
+l: Ocağın mavi alevi, metanın yeterli oksijenle tam yandığını gösterir. Oksijen azsa zehirli karbonmonoksit oluşur. | A blue flame shows methane burning completely with enough oxygen. With too little, poisonous carbon monoxide forms.
+m: H₂O’daki 2’yi değiştirerek denklem denkleştirilebilir. | You can balance by changing the 2 in H₂O. | O zaman madde değişir: H₂O₂ su değil, hidrojen peroksittir. | That changes the substance: H₂O₂ is hydrogen peroxide, not water.
+k: Katsayı | Formülün önüne yazılan, tanecik sayısını gösteren sayı. | Coefficient | The number in front of a formula showing how many units there are.
+q: N₂ + 3H₂ → ? NH₃ | N₂ + 3H₂ → ? NH₃
+a: 1
+a*: 2
+a: 3
+x: Solda 2 N ve 6 H var: 2 NH₃. | The left has 2 N and 6 H: 2 NH₃.
+q: 3 CO₂ içinde kaç oksijen atomu vardır? | How many oxygen atoms are in 3 CO₂?
+a: 2
+a: 3
+a*: 6
+x: 3 × 2 = 6. | 3 × 2 = 6.
+q: 4 g hidrojen 32 g oksijenle tamamen tepkimeye girerse kaç gram su oluşur? | 4 g of hydrogen reacts completely with 32 g of oxygen. How much water forms?
+a*: 36 g
+a: 32 g
+a: 28 g
+x: Kütle korunur: 4 + 32. | Mass is conserved: 4 + 32.
+@molecule-shapes kimya 3
+t: Molekül Şekilleri | Molecule Shapes
+d: Molekülleri üç boyutlu çevir, açılarını karşılaştır. | Rotate molecules in 3D and compare their angles.
+i: Merkez atomun çevresindeki elektron çiftleri birbirini iter ve olabildiğince uzaklaşır. Molekülün şeklini bu itme belirler (VSEPR modeli). | Electron pairs around the central atom repel each other and move as far apart as possible. This repulsion decides the shape (the VSEPR model).
+i: Bağ yapmayan elektron çiftleri daha çok yer kaplar ve bağları birbirine yaklaştırır. Su molekülü bu yüzden düz değil, kırıktır. | Lone pairs take up more room and squeeze the bonds together. That is why the water molecule is bent, not straight.
+e: CH₄, NH₃ ve H₂O açılarını karşılaştır. Neden küçülüyor? | Compare the angles of CH₄, NH₃ and H₂O. Why do they shrink?
+e: CO₂ doğrusal, H₂O kırık. Ortaklanmamış çiftlere bak. | CO₂ is linear but H₂O is bent. Look at the lone pairs.
+e: SF₆’yı çevir ve bütün açıların 90° olduğunu gör. | Rotate SF₆ and see that neighbouring bonds are all at 90°.
+l: Su kırık olduğu için kutupludur. Kutupluluk, suyun tuzu çözmesini sağlar. | Water is polar because it is bent. Its polarity lets it dissolve salt.
+m: Moleküller kâğıtta çizildiği gibi düzdür. | Molecules are flat, as drawn on paper. | Çoğu üç boyutludur. Metan bir artı işareti değil, dörtyüzlüdür. | Most are three-dimensional. Methane is a tetrahedron, not a plus sign.
+k: Ortaklanmamış çift | Bağa katılmayan değerlik elektronu çifti. | Lone pair | A pair of valence electrons not used in bonding.
+q: CH₄’ün bağ açısı kaçtır? | What is the bond angle in CH₄?
+a: 90°
+a*: 109,5° | 109.5°
+a: 120°
+x: Dörtyüzlü geometri. | Tetrahedral geometry.
+q: Suyun açısı neden metandan küçüktür? | Why is the angle in water smaller than in methane?
+a: Oksijen daha büyüktür | Oxygen is larger
+a*: İki ortaklanmamış çift bağları iter | Two lone pairs push the bonds
+a: Hidrojenler birbirini çeker | The hydrogens attract each other
+x: Ortaklanmamış çiftlerin itmesi daha güçlüdür. | Lone pairs repel more strongly.
+q: Hangisi doğrusaldır? | Which is linear?
+a: H₂O
+a*: CO₂
+a: NH₃
+x: Karbonun çevresinde iki elektron bölgesi vardır: 180°. | Carbon has two electron regions around it: 180°.
+@reaction-rate kimya 3 w
+t: Tepkime Hızı | Reaction Rate
+d: Sıcaklık, derişim ve katalizör tepkimeyi nasıl hızlandırır? | How do temperature, concentration and a catalyst speed up a reaction?
+i: Tepkime olması için tanecikler çarpışmalıdır; ama her çarpışma yetmez. Çarpışmanın aktivasyon enerjisini aşacak kadar enerjik ve uygun yönde olması gerekir. | Particles must collide to react, but not every collision counts. It needs the right orientation and enough energy to pass the activation energy.
+i: Sıcaklık çarpışmaları hem sıklaştırır hem güçlendirir. Derişim sıklaştırır. Katalizör ise engeli alçaltan başka bir yol açar ve harcanmadan çıkar. | Heat makes collisions both more frequent and more energetic. Concentration makes them more frequent. A catalyst opens a path with a lower barrier and is not used up.
+e: 10 °C ve 90 °C’de grafiklerin eğimini karşılaştır. | Compare the steepness of the graph at 10 °C and 90 °C.
+e: Düşük sıcaklıkta katalizörü aç. | At low temperature, switch on the catalyst.
+e: Grafik neden zamanla düzleşiyor? | Why does the graph flatten over time?
+l: Buzdolabı yiyecekleri bozan tepkimeleri yavaşlatır. Vücudundaki enzimler ise birer katalizördür. | A fridge slows the reactions that spoil food. The enzymes in your body are catalysts.
+m: Katalizör daha çok ürün elde ettirir. | A catalyst gives you more product. | Aynı miktar ürüne daha çabuk ulaştırır; miktarı değiştirmez. | It gets you to the same amount faster; it does not change the amount.
+k: Aktivasyon enerjisi | Tepkimenin başlaması için aşılması gereken en düşük enerji. | Activation energy | The minimum energy needed for a reaction to happen.
+k: Katalizör | Tepkimeyi hızlandıran, kendisi harcanmayan madde. | Catalyst | A substance that speeds up a reaction without being used up.
+q: Katalizör neyi değiştirir? | What does a catalyst change?
+a*: Aktivasyon enerjisini | The activation energy
+a: Ürün miktarını | The amount of product
+a: Tepkime ısısını | The heat of reaction
+x: Daha alçak engelli bir yol sağlar. | It offers a path with a lower barrier.
+q: Toz şeker neden küp şekerden hızlı çözünür? | Why does powdered sugar dissolve faster than a cube?
+a: Daha tatlıdır | It is sweeter
+a*: Temas yüzeyi büyüktür | It has more surface area
+a: Daha hafiftir | It is lighter
+x: Geniş yüzeyde daha çok temas olur. | A larger surface means more contact.
+q: Sıcaklık artınca tepkime neden hızlanır? | Why does heating speed up a reaction?
+a: Tanecikler büyür | Particles grow
+a: Engel yükselir | The barrier rises
+a*: Yeterli enerjili çarpışma artar | More collisions have enough energy
+x: Hızlı tanecikler engeli daha sık aşar. | Fast particles pass the barrier more often.
+@cell-explorer biyoloji 12
+t: Hücreyi Keşfet | Explore the Cell
+d: Bitki ve hayvan hücresinin organellerine dokun, görevlerini öğren. | Tap the organelles of plant and animal cells to learn what they do.
+i: Hücre, canlıların en küçük yapı ve görev birimidir. İçindeki her organelin bir işi vardır: biri enerji, biri protein üretir, biri depolar. | The cell is the smallest unit of life. Each organelle inside has a job: one releases energy, one builds proteins, one stores.
+i: Bitki hücresinde hayvan hücresinden farklı olarak hücre çeperi, kloroplast ve büyük bir koful bulunur. Çeper bitkiye destek olur, kloroplast besin üretir. | Unlike animal cells, plant cells have a cell wall, chloroplasts and a large vacuole. The wall gives support and chloroplasts make food.
+e: Bitki hücresinde olup hayvan hücresinde olmayan yapıları bul. | Find the parts that plant cells have and animal cells do not.
+e: İsimleri kapat ve organelleri tahmin et, sonra dokunup kontrol et. | Hide the names, guess the organelles, then tap to check.
+e: Kas hücresinde hangi organel çok olmalı? Neden? | Which organelle should muscle cells have many of? Why?
+l: Marulu suya koyunca dirilir: kofullar suyla dolar ve hücre çeperine bastırır. | Lettuce crisps up in water because its vacuoles fill and press on the cell walls.
+m: Bitki hücresinde mitokondri yoktur, kloroplast vardır. | Plant cells have chloroplasts instead of mitochondria. | İkisi de vardır. Kloroplast besin üretir, mitokondri o besinden enerji elde eder. | They have both. Chloroplasts make food and mitochondria release its energy.
+k: Organel | Hücre içinde belirli bir görevi olan yapı. | Organelle | A structure in a cell with a particular job.
+q: Hangi organel enerji üretir? | Which organelle releases energy?
+a: Ribozom | Ribosome
+a*: Mitokondri | Mitochondrion
+a: Koful | Vacuole
+x: Hücresel solunum mitokondride olur. | Cellular respiration takes place there.
+q: Hangisi yalnızca bitki hücresinde bulunur? | Which is found only in plant cells?
+a: Çekirdek | Nucleus
+a: Hücre zarı | Cell membrane
+a*: Hücre çeperi | Cell wall
+x: Hayvan hücresinde çeper yoktur, zar vardır. | Animal cells have a membrane but no wall.
+q: Ribozomun görevi nedir? | What does a ribosome do?
+a*: Protein üretmek | Builds proteins
+a: Atık depolamak | Stores waste
+a: Fotosentez yapmak | Does photosynthesis
+x: Amino asitleri birleştirip protein yapar. | It joins amino acids into proteins.
+@photosynthesis biyoloji 23 w
+t: Fotosentez | Photosynthesis
+d: Işık, CO₂ ve sıcaklığı ayarla, oksijen kabarcıklarını say. | Adjust light, CO₂ and temperature and count oxygen bubbles.
+i: Bitkiler ışık enerjisiyle su ve karbondioksitten şeker üretir, oksijeni dışarı verir. Bu olay kloroplastlarda gerçekleşir. | Plants use light energy to make sugar from water and carbon dioxide, releasing oxygen. It happens in chloroplasts.
+i: Hızı en az bulunan koşul belirler: buna sınırlayıcı etken denir. Işık yetersizken CO₂ eklemek işe yaramaz. | The rate is set by whatever is in shortest supply: the limiting factor. When light is short, adding CO₂ does not help.
+f: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ | Fotosentezin özet denklemi (ışık enerjisiyle) | Overall equation of photosynthesis (using light energy)
+e: Işığı artır. Hız grafiği nerede düzleşiyor? | Increase the light. Where does the rate level off?
+e: Sıcaklığı 45 °C’ye çıkar. Neden yavaşladı? | Raise the temperature to 45 °C. Why does it slow down?
+e: Kırmızı, yeşil ve mavi ışığı karşılaştır. | Compare red, green and blue light.
+l: Seralarda hava ısıtılır, CO₂ eklenir ve lamba yakılır: hepsi sınırlayıcı etkenleri ortadan kaldırmak içindir. | Greenhouses add heat, CO₂ and lamps, all to remove limiting factors.
+m: Bitkiler gündüz fotosentez, yalnızca gece solunum yapar. | Plants photosynthesise by day and respire only at night. | Bitkiler solunumu gece gündüz sürekli yapar. Gündüz fotosentez daha hızlı olduğu için oksijen verirler. | Plants respire day and night. By day photosynthesis is faster, so overall they give off oxygen.
+k: Klorofil | Işığı soğuran yeşil pigment. | Chlorophyll | The green pigment that absorbs light.
+k: Sınırlayıcı etken | Hızı o anda belirleyen, en yetersiz koşul. | Limiting factor | The condition in shortest supply that sets the rate.
+q: Fotosentezde hangi gaz kullanılır? | Which gas is used in photosynthesis?
+a: Oksijen | Oxygen
+a*: Karbondioksit | Carbon dioxide
+a: Azot | Nitrogen
+x: CO₂ alınır, O₂ verilir. | CO₂ is taken in and O₂ given off.
+q: Yapraklar neden yeşil görünür? | Why do leaves look green?
+a: Yeşil ışığı en çok soğurdukları için | They absorb green light most
+a*: Yeşil ışığın çoğunu yansıttıkları için | They reflect much of the green light
+a: Işık ürettikleri için | They make light
+x: Klorofil daha çok kırmızı ve maviyi soğurur. | Chlorophyll absorbs mostly red and blue.
+q: Işık bol, sıcaklık uygun, CO₂ az. Hızı ne artırır? | Light is plentiful, temperature is right, CO₂ is low. What raises the rate?
+a: Daha çok ışık | More light
+a*: Daha çok CO₂ | More CO₂
+a: Daha yüksek sıcaklık | More heat
+x: Sınırlayıcı etken CO₂’dir. | CO₂ is the limiting factor.
+@dna-to-protein biyoloji 3 w
+t: DNA’dan Proteine | From DNA to Protein
+d: Bir bazı değiştir, proteine ne olduğunu gör. | Change one base and see what happens to the protein.
+i: DNA’daki bilgi önce mRNA’ya kopyalanır (yazılma). Ribozom mRNA’yı üçer üçer okur (çeviri). Her üçlüye kodon denir ve bir amino asidi gösterir. | Information in DNA is first copied to mRNA (transcription). A ribosome reads the mRNA three bases at a time (translation). Each triplet, a codon, stands for one amino acid.
+i: Mutasyon, DNA dizisindeki değişikliktir. Bazıları proteini hiç değiştirmez, bazıları bir amino asidi değiştirir, bazıları proteini yarıda keser. | A mutation is a change in the DNA sequence. Some do not change the protein, some swap one amino acid, and some cut the protein short.
+f: DNA → mRNA → Protein | Genetik bilginin akışı | The flow of genetic information
+e: Bir kodonun üçüncü bazını değiştir. Protein değişti mi? | Change the third base of a codon. Does the protein change?
+e: Erken DUR oluşturan bir mutasyon bul. | Find a mutation that makes an early STOP.
+e: Baştaki Met’i boz. Gerçek hücrede bu ne demek olurdu? | Break the first Met. What would that mean in a real cell?
+l: Orak hücre anemisi, hemoglobin genindeki tek bir baz değişikliğinden kaynaklanır. | Sickle cell disease comes from a single base change in a haemoglobin gene.
+m: Bütün mutasyonlar zararlıdır. | All mutations are harmful. | Çoğunun etkisi yoktur, bazıları yararlıdır. Evrimin ham maddesi mutasyonlardır. | Most have no effect and some help. Mutations are the raw material of evolution.
+k: Kodon | mRNA’da bir amino asidi gösteren üç bazlık dizi. | Codon | Three mRNA bases that stand for one amino acid.
+k: Mutasyon | DNA dizisinde meydana gelen değişiklik. | Mutation | A change in the DNA sequence.
+q: DNA’daki A’nın karşısına mRNA’da ne gelir? | Which mRNA base pairs with A in DNA?
+a: T
+a*: U
+a: G
+x: RNA’da timin yerine urasil vardır. | RNA has uracil instead of thymine.
+q: 30 kodon (DUR hariç) en çok kaç amino asit eder? | How many amino acids do 30 codons give (without STOP)?
+a: 10
+a*: 30
+a: 90
+x: Her kodon bir amino asit. | One codon, one amino acid.
+q: mRNA’yı okuyup protein yapan yapı hangisidir? | What reads mRNA and builds the protein?
+a: Çekirdek | Nucleus
+a*: Ribozom | Ribosome
+a: Lizozom | Lysosome
+x: Çeviri ribozomda gerçekleşir. | Translation happens at the ribosome.
+@heredity biyoloji 23
+t: Kalıtım ve Bezelyeler | Heredity and Peas
+d: İki bezelyeyi çaprazla, yavruların rengini tahmin et. | Cross two peas and predict the colour of their offspring.
+i: Her özellik için bir gen anneden, bir gen babadan gelir. Baskın gen tek başına bile özelliği gösterir; çekinik genin görünmesi için iki tane olması gerekir. | For each trait one gene comes from the mother and one from the father. A dominant gene shows even alone; a recessive gene shows only when there are two.
+i: Punnett karesi olası bütün eşleşmeleri gösterir. Bunlar kesin sonuç değil, olasılıktır. Yavru sayısı arttıkça gerçek oranlar tahmine yaklaşır. | A Punnett square shows every possible pairing. These are probabilities, not certainties. The more offspring, the closer the real ratios get.
+e: Ss × Ss çaprazla ve 100 yavru üret. Oran kaç? | Cross Ss × Ss and make 100 offspring. What is the ratio?
+e: Hiç yeşil yavru çıkmayan çaprazları bul. | Find crosses that never give green offspring.
+e: Sarı bir bezelyenin SS mi Ss mi olduğunu hangi çaprazla anlarsın? | Which cross tells you whether a yellow pea is SS or Ss?
+l: Gregor Mendel bu kuralları 1860’larda, yaklaşık 28.000 bezelye bitkisiyle çalışarak buldu. | Gregor Mendel found these rules in the 1860s, working with about 28,000 pea plants.
+m: Oran 3:1 ise dört yavrudan biri mutlaka yeşildir. | A 3:1 ratio means exactly one in four offspring is green. | Her yavru için olasılık ayrı ayrı %25’tir. Dördü de sarı olabilir. | Each offspring has its own 25% chance. All four may be yellow.
+k: Genotip | Canlının gen yapısı, örneğin Ss. | Genotype | The genes an organism has, such as Ss.
+k: Fenotip | Genlerin (ve çevrenin) dışa yansıyan sonucu, örneğin sarı renk. | Phenotype | The visible result of genes (and environment), such as yellow.
+q: Ss × ss çaprazında yeşil (ss) yavru olasılığı nedir? | In Ss × ss, what is the chance of green (ss)?
+a: %25 | 25%
+a*: %50 | 50%
+a: %75 | 75%
+x: Karenin dört kutusundan ikisi ss’dir. | Two of the four boxes are ss.
+q: Hangi genotip çekinik özelliği gösterir? | Which genotype shows the recessive trait?
+a: SS
+a: Ss
+a*: ss
+x: Çekinik özellik için iki çekinik gen gerekir. | Two recessive genes are needed.
+q: İki yeşil (ss) bezelyenin sarı yavrusu olabilir mi? | Can two green (ss) peas have yellow offspring?
+a: Evet, %25 | Yes, 25%
+a*: Hayır (mutasyon dışında) | No (apart from mutation)
+a: Evet, %50 | Yes, 50%
+x: İkisinde de S geni yoktur. | Neither has an S gene.
+@natural-selection biyoloji 23
+t: Doğal Seçilim | Natural Selection
+d: Kuş, göze çarpan böcekleri yakalar. Popülasyon nasıl değişir? | A bird catches the beetles that stand out. How does the population change?
+i: Bir popülasyondaki bireyler birbirinden farklıdır. Ortama daha uygun olanlar daha çok hayatta kalır ve daha çok yavru bırakır. Genleri de sonraki kuşaklarda yaygınlaşır. | Individuals in a population differ. Those better suited to the environment survive and reproduce more, so their genes become more common.
+i: Değişen, tek tek canlılar değil, popülasyondur. Yeni çeşitlilik mutasyonla rastgele doğar, seçilim ise rastgele değildir. | It is the population that changes, not individuals. New variety arises randomly by mutation, but selection is not random.
+e: Avcı baskısını 0 yap ve birkaç kuşak bekle. | Set predator pressure to 0 and wait a few generations.
+e: Popülasyon uyum sağlayınca zemin rengini birden değiştir. | When the population has adapted, suddenly change the ground.
+e: Mutasyonu 0 yap. Popülasyon yeni ortama uyabiliyor mu? | Set mutation to 0. Can the population adapt to a new ground?
+l: Antibiyotik bakterilerin çoğunu öldürür, dirençli olanlar çoğalır. İlacı doktorun söylediği gibi kullanmak bu yüzden önemlidir. | Antibiotics kill most bacteria, but resistant ones multiply. That is why taking them as prescribed matters.
+m: Canlılar ihtiyaç duydukları için değişir. | Living things change because they need to. | Böcekler gizlenmek için renk değiştirmez. Zaten iyi gizlenenler hayatta kalır. | Beetles do not change colour in order to hide. Those that already blend in survive.
+k: Adaptasyon | Canlının ortamında yaşama ve üreme şansını artıran kalıtsal özellik. | Adaptation | An inherited trait that raises the chance of surviving and reproducing.
+q: Doğal seçilimde ne değişir? | What changes in natural selection?
+a: Tek bir bireyin genleri | One individual’s genes
+a*: Popülasyondaki özelliklerin sıklığı | How common traits are in the population
+a: Yalnızca hava durumu | Only the weather
+x: Özelliklerin görülme sıklığı kuşaktan kuşağa değişir. | The frequency of traits changes over generations.
+q: Yeni özelliklerin kaynağı nedir? | Where do new traits come from?
+a*: Mutasyon | Mutation
+a: İstek | Wanting them
+a: Avcılar | Predators
+x: Mutasyonlar yeni gen çeşitleri oluşturur. | Mutations create new gene variants.
+q: Zemin aniden koyulaşırsa hangi böcekler avantajlı olur? | If the ground turns dark, which beetles gain an advantage?
+a: Açık renkliler | Light ones
+a*: Koyu renkliler | Dark ones
+a: Hepsi eşit | All equally
+x: Koyu zeminde koyu böcek zor görülür. | Dark beetles are hard to see on dark ground.
+@ecosystem biyoloji 23
+t: Av ve Avcı | Predator and Prey
+d: Tavşan ve tilki sayılarının birbirini izleyişini gör. | See rabbit and fox numbers follow each other.
+i: Tavşanlar otla, tilkiler tavşanla beslenir. Tavşan çoğalınca tilkilere yiyecek bollaşır ve tilki artar. Tilki artınca tavşan azalır, ardından tilkiler de azalır. | Rabbits eat grass and foxes eat rabbits. More rabbits mean more food, so foxes increase. More foxes mean fewer rabbits, and then foxes decline too.
+i: Otlak sınırlıdır; bir ortamın besleyebileceği en çok birey sayısına taşıma kapasitesi denir. | Grass is limited; the greatest number of individuals an environment can support is its carrying capacity.
+e: Tilkileri 0 yap. Tavşan sayısı nerede duruyor? | Set foxes to 0. Where does the rabbit number settle?
+e: Av başarısını en yükseğe çıkar. Ekosistem dayanıyor mu? | Set hunting success to maximum. Does the ecosystem survive?
+e: Grafikte hangi tepe önce geliyor: tavşan mı, tilki mi? | Which peak comes first on the graph: rabbits or foxes?
+l: Yellowstone’a 1995’te kurtlar geri getirildi. Geyik sayısı ve davranışı değişti, bazı bölgelerde söğütler yeniden büyüdü. Etkinin boyutu hâlâ araştırılıyor. | Wolves returned to Yellowstone in 1995. Elk numbers and behaviour changed and willows regrew in places. Scientists still study how large the effect was.
+m: Avcılar yok olursa av türü için her şey iyi olur. | Without predators everything is better for the prey. | Aşırı çoğalan av, besinini tüketir; açlık ve hastalık artar. | Prey that multiply too much run out of food; hunger and disease rise.
+k: Taşıma kapasitesi | Ortamın uzun süre besleyebileceği en büyük popülasyon. | Carrying capacity | The largest population an environment can support for long.
+k: Besin zinciri | Enerjinin beslenme yoluyla canlıdan canlıya geçişi. | Food chain | The path of energy from one living thing to the next by feeding.
+q: Ot → tavşan → tilki zincirinde üretici hangisidir? | In grass → rabbit → fox, which is the producer?
+a*: Ot | Grass
+a: Tavşan | Rabbit
+a: Tilki | Fox
+x: Besinini kendi yapan ottur. | Grass makes its own food.
+q: Tilki sayısı genellikle ne zaman artar? | When do foxes usually increase?
+a: Tavşanlardan önce | Before the rabbits
+a*: Tavşanlar çoğaldıktan sonra | After the rabbits increase
+a: Hiçbir zaman | Never
+x: Önce yiyecek, sonra avcı artar. | Food rises first, then predators.
+q: Besin zincirinde üst basamağa enerjinin yaklaşık ne kadarı geçer? | About how much energy passes to the next level of a food chain?
+a: %100 | 100%
+a: %50 | 50%
+a*: %10 | 10%
+x: Kalanın çoğu yaşam faaliyetlerinde ve ısı olarak harcanır. | Most of the rest is used for living or lost as heat.
+@epidemic biyoloji 23
+t: Salgın ve Aşı | Epidemics and Vaccines
+d: Hastalık nasıl yayılır, aşı zinciri nasıl kırar? | How does a disease spread, and how do vaccines break the chain?
+i: Bulaşıcı hastalık temasla kişiden kişiye geçer. Bir hastanın ortalama kaç kişiye bulaştırdığına üreme sayısı (R) denir. R birden büyükse salgın büyür, küçükse söner. | An infectious disease passes from person to person. The average number each ill person infects is the reproduction number (R). Above one the outbreak grows; below one it fades.
+i: Yeterince kişi bağışıksa hastalık bulaşacak kimse bulamaz. Böylece aşı olamayanlar da korunur: toplum bağışıklığı. | If enough people are immune, the disease runs out of people to infect. Those who cannot be vaccinated are protected too: herd immunity.
+f: 1 − 1/R₀ | Toplum bağışıklığı için yaklaşık eşik oran | Approximate threshold for herd immunity
+e: Aşı oranını %0, %40 ve %80 yapıp toplam hasta sayılarını not et. | Note total infections with 0%, 40% and 80% vaccinated.
+e: Hareketliliği azalt. Tepe noktası nasıl değişti? | Reduce movement. How does the peak change?
+e: Aynı ayarla üç kez çalıştır. Sonuçlar neden farklı? | Run the same settings three times. Why do results differ?
+l: Çiçek hastalığı aşı sayesinde 1980’de dünyadan tamamen silindi. | Thanks to vaccination, smallpox was declared eradicated in 1980.
+m: Kimse hasta değilse aşıya gerek yoktur. | If nobody is ill, vaccines are not needed. | Hastalık çoğu zaman aşı sayesinde görülmez. Oran düşünce geri gelebilir. | Often the disease is rare because of vaccination. When rates fall, it can return.
+k: Toplum bağışıklığı | Yeterli kişinin bağışık olmasıyla hastalığın yayılamaması. | Herd immunity | When enough people are immune that a disease cannot spread.
+q: R = 0,8 ise salgın ne yapar? | If R = 0.8, the outbreak…
+a: Büyür | grows
+a*: Söner | fades
+a: Aynı kalır | stays the same
+x: Her hasta birden az kişiye bulaştırır. | Each case infects fewer than one person.
+q: R₀ = 4 olan hastalıkta eşik yaklaşık yüzde kaçtır? | For R₀ = 4, what is the approximate threshold?
+a: %25 | 25%
+a: %50 | 50%
+a*: %75 | 75%
+x: 1 − 1/4 = %75. | 1 − 1/4 = 75%.
+q: “Eğriyi düzleştirmek” ne demektir? | What does “flattening the curve” mean?
+a*: Aynı andaki hasta sayısını azaltmak | Fewer people ill at the same time
+a: Hastalığı bir günde bitirmek | Ending the disease in a day
+a: Test yapmamak | Not testing
+x: Hastanelerin kapasitesi aşılmaz. | Hospitals are not overwhelmed.

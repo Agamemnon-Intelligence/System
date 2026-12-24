@@ -1,0 +1,13 @@
+{ const o = document.createElement('canvas'); let im, w, h;
+const src = () => { const cy = H / 2, d = p.d * 25; return p.two ? [[90, cy - d / 2], [90, cy + d / 2]] : [[90, cy]]; };
+sim({ bg: '#0c2a6b',
+  c: { l: ['r', 'Dalga boyu', 'Wavelength', 1.5, 6, 3, .1, 'cm'], d: ['r', 'Kaynaklar arası', 'Source spacing', 2, 14, 8, .5, 'cm'], two: ['t', 'İkinci kaynak', 'Second source', true], ph: ['r', 'Faz farkı', 'Phase difference', 0, 360, 0, 15, '°'], scr: ['t', 'Şiddeti göster', 'Show intensity', true] },
+  hide(k) { return !p.two && (k === 'd' || k === 'ph'); },
+  draw() { const nw = Math.round(W / 4), nh = Math.round(H / 4); if (nw !== w || nh !== h) { w = o.width = nw; h = o.height = nh; im = o.getContext('2d').createImageData(w, h); } const k = TAU / (p.l * 25), s = src(), f = p.ph * Math.PI / 180, D = im.data, om = t * 6; let q = 0;
+    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { let a = 0; for (let n = 0; n < s.length; n++) { const r = Math.hypot(i * 4 - s[n][0], j * 4 - s[n][1]); a += Math.sin(k * r - om + n * f) * 9 / Math.sqrt(r + 60); } a = clamp(a * .75, -1, 1); const z = a > 0 ? a : 0, y = a < 0 ? -a : 0; D[q++] = 40 + 205 * z - 28 * y; D[q++] = 100 + 150 * z - 64 * y; D[q++] = 215 + 38 * z - 120 * y; D[q++] = 255; }
+    o.getContext('2d').putImageData(im, 0, 0); g.imageSmoothingEnabled = true; g.drawImage(o, 0, 0, W, H); s.forEach(e => { cir(...e, 13, C.y, C.n, 4); });
+    if (p.scr) { const X = W - 96, pts = [[W, 0]]; box(X, 0, 96, H, 'rgba(18,32,74,.82)'); for (let y = 0; y <= H; y += 3) { let re = 0, ie = 0; s.forEach((e, n) => { const r = Math.hypot(X - e[0], y - e[1]); re += Math.cos(k * r + n * f); ie += Math.sin(k * r + n * f); }); const I = (re * re + ie * ie) / 4; pts.push([W - 6 - I * 80, y]); box(X - 8, y, 8, 3.5, `rgba(255,226,140,${I})`); } pts.push([W, H]); poly(pts, C.y); } },
+  down(x, y) { if (!p.two || x > 170) return false; this.move(x, y); }, move(x, y) { setP('d', clamp(Math.round(Math.abs(y - H / 2) * 2 / 25 * 2) / 2, 2, 14)); },
+  read() { return [['Dalga boyu', 'Wavelength', nf(p.l) + ' cm'], ...(p.two ? [['Kaynak aralığı / λ', 'Spacing / λ', nf(p.d / p.l, 2)]] : [])]; },
+  say() { return !p.two ? T('Tek kaynak: dalgalar her yöne eşit yayılıyor. İkinci kaynağı aç.', 'One source: waves spread evenly in every direction. Switch on the second source.') : p.ph === 180 ? T('Kaynaklar zıt fazda: tam ortada tepeler çukurlarla buluşuyor ve birbirini yok ediyor.', 'The sources are in opposite phase: along the middle, crests meet troughs and cancel.') : T('Parlak yollar: tepe tepeyle buluşuyor (yapıcı girişim). Durgun yollar: tepe çukurla buluşuyor (yıkıcı girişim).', 'Bright paths: crest meets crest (constructive). Still paths: crest meets trough (destructive).'); }
+}); }

@@ -1,0 +1,14 @@
+{ let x = 0, v = 0, hist = [];
+const S = () => (H - 210) / 1.6, eq = () => p.m * p.G / p.k, sx = () => W * .28, y0 = 50, L0 = .35, bot = () => y0 + (L0 + x) * S() * 1.05;
+sim({ bg: '#eef3ff',
+  c: { k: ['r', 'Yay sabiti (k)', 'Spring constant (k)', 20, 200, 60, 5, 'N/m'], m: ['r', 'Kütle', 'Mass', .5, 5, 2, .1, 'kg'], f: ['r', 'Sönüm', 'Damping', 0, 3, .3, .1], G: ['s', 'Nerede?', 'Where?', [['Uzay', 'Space', 0], ['Ay', 'Moon', 1.62], ['Dünya', 'Earth', 9.81]], 9.81], go: ['b', 'Çek ve bırak', 'Pull and release', () => { x = Math.min(eq() + .3, 1.6); v = 0; playing(true); }] },
+  init() { x = eq() + .3; v = 0; hist = []; },
+  step(dt) { for (let i = 0; i < 8; i++) { v += (p.G - p.k * x / p.m - p.f * v / p.m) * dt / 8; x += v * dt / 8; } hist.push(x - eq()); if (hist.length > 400) hist.shift(); },
+  down(mx, my) { if (dist(mx, my, sx(), bot() + 35) > 75) return false; playing(false); this.move(mx, my); }, move(mx, my) { x = clamp((my - 35 - y0) / S() / 1.05 - L0, -.25, 1.6); v = 0; }, up() { playing(true); },
+  draw() { const X = sx(), b = bot(), s = 40 + p.m * 9; box(X - 80, y0 - 18, 160, 18, C.n, 4); const n = 12, pts = [[X, y0], [X, y0 + 8]]; for (let i = 0; i < n; i++) pts.push([X + (i % 2 ? 24 : -24), y0 + 12 + (b - y0 - 24) * (i + .5) / n]); pts.push([X, b - 8], [X, b]); ln(pts, '#6b7ba6', 5);
+    const e = y0 + (L0 + eq()) * S() * 1.05; ln([[X - 110, e], [X + 110, e]], C.g, 2, [7, 6]); txt(T('denge', 'balance'), X + 62, e - 11, 14, C.g); const nl = y0 + L0 * S() * 1.05; ln([[X - 110, nl], [X - 40, nl]], C.k, 2, [4, 5]); txt(T('uzamamış', 'unstretched'), X - 122, nl - 11, 13, '#51608a');
+    box(X - s / 2, b, s, s * .85, C.r, 8); txt(nf(p.m) + ' kg', X, b + s * .42, 15, C.w, 'center', 700); arr(X + s / 2 + 16, b + s * .4, 0, -p.k * x * 1.5, C.b, 6); arr(X + s / 2 + 34, b + s * .4, 0, p.m * p.G * 1.5, C.r, 6);
+    const w = W * .44; plot(W - w - 16, 40, w, H * .42, [{ d: hist, c: C.b }], { min: -.45, max: .45, n: 400, t: T('Konum – zaman', 'Position – time') }); txt(T('Mavi ok: yay kuvveti', 'Blue arrow: spring force'), W - w - 10, H * .42 + 66, 14, C.b); txt(T('Kırmızı ok: ağırlık', 'Red arrow: weight'), W - w - 10, H * .42 + 88, 14, C.r); },
+  read() { return [['Uzama', 'Stretch', nf(x * 100, 0) + ' cm'], ['Yay kuvveti (kx)', 'Spring force (kx)', nf(p.k * x) + ' N'], ['Ağırlık', 'Weight', nf(p.m * p.G) + ' N'], ['Periyot', 'Period', nf(TAU * Math.sqrt(p.m / p.k), 2) + ' s']]; },
+  say() { return p.G === 0 ? T('Uzayda ağırlık yok ama yay yine titreşiyor, hem de aynı periyotla!', 'No weight in space, yet the spring still oscillates with the same period!') : Math.abs(x - eq()) < .02 && Math.abs(v) < .05 ? T('Denge: yay kuvveti ağırlığa eşit. Kütleyi tutup çek ve bırak.', 'Balanced: the spring force equals the weight. Pull the mass and let go.') : T('Yay ne kadar çok uzarsa o kadar güçlü geri çeker: F = k·x.', 'The more the spring stretches, the harder it pulls back: F = k·x.'); }
+}); }

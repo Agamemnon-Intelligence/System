@@ -1,0 +1,502 @@
+@sound fizik 23
+t: Ses ve Notalar | Sound and Notes
+d: Kendi sesini üret: incelik, şiddet ve tınıyı değiştir. | Make your own sound: change its pitch, loudness and timbre.
+i: Ses, titreşen bir cismin havayı sıkıştırıp genleştirmesiyle yayılır. Hava tanecikleri kulağına kadar gelmez; yerlerinde ileri geri titreşip enerjiyi birbirine aktarır. | Sound spreads when a vibrating object squeezes and stretches the air. Air particles do not travel to your ear; they vibrate back and forth and pass the energy on.
+i: Frekans sesin inceliğini, genlik şiddetini belirler. Bir çalgının sesinde ana frekansın katları (harmonikler) da vardır; bunların karışımı tınıyı oluşturur. | Frequency sets the pitch and amplitude the loudness. An instrument also produces multiples of its main frequency (harmonics); their mix makes its timbre.
+f: v = λ · f | Ses hızı havada (20 °C) yaklaşık 343 m/s | The speed of sound in air (20 °C) is about 343 m/s
+e: Frekansı 220, 440 ve 880 Hz yap. Hepsi aynı nota mı? | Try 220, 440 and 880 Hz. Are they all the same note?
+e: Kırmızı taneciği izle. Yerinden uzaklaşıyor mu? | Watch the red particle. Does it travel away?
+e: Harmonikleri artır ve dalganın şeklindeki değişimi gör. | Raise the harmonics and see the wave change shape.
+l: Yarasalar insanın duyamadığı kadar tiz sesler çıkarır ve yankısından avının yerini bulur. | Bats make sounds too high for humans to hear and locate prey by the echo.
+m: Uzayda patlamalar duyulur. | Explosions can be heard in space. | Ses yayılmak için maddeye ihtiyaç duyar. Boşlukta ses yoktur. | Sound needs matter to travel through. There is no sound in a vacuum.
+k: Tını | Aynı notayı çalan iki çalgıyı ayırt etmemizi sağlayan özellik. | Timbre | The quality that lets us tell two instruments apart on the same note.
+k: Harmonik | Ana frekansın tam katı olan titreşim. | Harmonic | A vibration at a whole multiple of the main frequency.
+q: Sesin inceliğini ne belirler? | What determines pitch?
+a*: Frekans | Frequency
+a: Genlik | Amplitude
+a: Ses hızı | The speed of sound
+x: Frekans büyüdükçe ses incelir. | Higher frequency means higher pitch.
+q: Şimşeği gördükten 3 s sonra gök gürültüsü duyulursa şimşek yaklaşık ne kadar uzaktadır? | Thunder arrives 3 s after the lightning. About how far away was it?
+a: 100 m
+a*: 1 km
+a: 3 km
+x: 343 × 3 ≈ 1000 m. | 343 × 3 ≈ 1000 m.
+q: Ses hangisinde genellikle en hızlı yayılır? | In which does sound usually travel fastest?
+a: Hava | Air
+a: Su | Water
+a*: Çelik | Steel
+x: Sıkı bağlı tanecikler titreşimi daha çabuk iletir. | Tightly bound particles pass vibrations on faster.
+@hydraulics fizik 23
+t: Sıvı Basıncı ve Kaldırma | Hydraulic Lift
+d: Tek elinle araba kaldır: basınç kuvveti nasıl büyütür? | Lift a car with one hand: how does pressure multiply force?
+i: Basınç, birim yüzeye düşen kuvvettir. Kapalı bir sıvıya uygulanan basınç her yöne eşit iletilir. Buna Pascal ilkesi denir. | Pressure is force per unit area. Pressure applied to an enclosed liquid is passed on equally in all directions. This is Pascal’s principle.
+i: Büyük pistonun yüzeyi 40 kat genişse aynı basınç 40 kat büyük kuvvet doğurur. Karşılığında küçük pistonu 40 kat fazla yol itmen gerekir; yapılan iş artmaz. | If the large piston has 40 times the area, the same pressure gives 40 times the force. In return you must push the small piston 40 times farther; the work does not increase.
+f: P = F / A | Basınç | Pressure
+f: F₁ / A₁ = F₂ / A₂ | Pascal ilkesi | Pascal’s principle
+e: Arabayı kaldıran en küçük kuvveti bul. | Find the smallest force that lifts the car.
+e: İki pistonun alanını birbirine yaklaştır. Kazanç ne oluyor? | Make the two piston areas similar. What happens to the gain?
+e: 1 cm kaldırmak için ne kadar itmek gerektiğine bak. | Check how far you must push for a 1 cm lift.
+l: Araba frenleri, iş makineleri ve berber koltukları hidrolik sistemle çalışır. | Car brakes, excavators and barber chairs are hydraulic.
+m: Hidrolik sistem enerji üretir. | A hydraulic system creates energy. | Kuvveti artırır ama yolu kısaltır. Kuvvet × yol aynı kalır (sürtünme yoksa). | It increases force but shortens distance. Force × distance stays the same (without friction).
+k: Pascal ilkesi | Kapalı sıvıya uygulanan basıncın her noktaya eşit iletilmesi. | Pascal’s principle | Pressure on an enclosed liquid is transmitted equally everywhere.
+q: 100 N, 10 cm² üzerine uygulanıyor. 200 cm²’lik pistonda kuvvet kaç olur? | 100 N acts on 10 cm². What is the force on a 200 cm² piston?
+a: 100 N
+a: 200 N
+a*: 2000 N
+x: Alan 20 kat, kuvvet de 20 kat. | 20 times the area, 20 times the force.
+q: Raptiyenin ucu neden sivridir? | Why is a drawing pin sharp?
+a*: Küçük yüzey basıncı artırır | A small area raises the pressure
+a: Kuvveti artırır | It raises the force
+a: Ağırlığı azaltır | It lowers the weight
+x: P = F/A: alan küçülünce basınç büyür. | P = F/A: smaller area, greater pressure.
+q: Hidrolik sistemde neden gaz değil sıvı kullanılır? | Why use a liquid and not a gas in hydraulics?
+a: Sıvı daha hafiftir | Liquid is lighter
+a*: Sıvı neredeyse sıkışmaz | Liquid is almost incompressible
+a: Sıvı daha ucuzdur | Liquid is cheaper
+x: Gaz sıkışırsa hareket iletilmez. | If gas compresses, the motion is not passed on.
+@heat-transfer fizik 23
+t: Isı ve Sıcaklık | Heat and Temperature
+d: Sıcak demiri suya değdir, denge sıcaklığını tahmin et. | Touch hot iron to water and predict the final temperature.
+i: Sıcaklık, taneciklerin ortalama hareket enerjisidir. Isı ise sıcak cisimden soğuğa akan enerjidir. Akış sıcaklıklar eşitlenince durur. | Temperature reflects the average kinetic energy of particles. Heat is energy flowing from a hot object to a cold one. The flow stops when temperatures are equal.
+i: Her maddenin öz ısısı farklıdır: 1 gramını 1 °C ısıtmak için gereken enerji. Suyunki çok büyüktür, bu yüzden su yavaş ısınır ve yavaş soğur. | Each material has its own specific heat: the energy needed to warm 1 gram by 1 °C. Water’s is very high, so it warms and cools slowly.
+f: Q = m · c · ΔT | Alınan ya da verilen ısı | Heat gained or lost
+e: 1 kg demir 90 °C, 1 kg su 20 °C. Denge neden 55 °C değil? | 1 kg iron at 90 °C, 1 kg water at 20 °C. Why is the result not 55 °C?
+e: İki tarafa da su koy ve kütleleri eşitle. | Put water on both sides with equal masses.
+e: Yalıtımı ekle. Denge sıcaklığı mı, süre mi değişti? | Add insulation. Does the final temperature change, or the time?
+l: Deniz kıyıları bu yüzden yazın daha serin, kışın daha ılıktır: su ısıyı depolar. | This is why coasts are cooler in summer and milder in winter: water stores heat.
+m: Metal, tahtadan daha soğuktur. | Metal is colder than wood. | Aynı odadaysalar sıcaklıkları aynıdır. Metal elinin ısısını daha hızlı aldığı için soğuk hissedilir. | In the same room they have the same temperature. Metal feels colder because it carries heat away from your hand faster.
+k: Öz ısı | 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısı. | Specific heat | Heat needed to raise 1 g of a material by 1 °C.
+k: Isıl denge | Temas eden cisimlerin aynı sıcaklığa gelmesi. | Thermal equilibrium | When touching objects reach the same temperature.
+q: Isı kendiliğinden hangi yönde akar? | Which way does heat flow on its own?
+a*: Sıcaktan soğuğa | From hot to cold
+a: Soğuktan sıcağa | From cold to hot
+a: Ağırdan hafife | From heavy to light
+x: Buzdolabı bunu tersine çevirmek için enerji harcar. | A fridge uses energy to reverse this.
+q: 2 kg suyu 10 °C ısıtmak için kaç kJ gerekir (c = 4,2 J/g·°C)? | How many kJ warm 2 kg of water by 10 °C (c = 4.2 J/g·°C)?
+a: 8,4 | 8.4
+a*: 84
+a: 840
+x: 2000 × 4,2 × 10 = 84.000 J. | 2000 × 4.2 × 10 = 84,000 J.
+q: Eşit kütleli demir ve suya aynı ısı verilirse hangisi daha çok ısınır? | The same heat goes into equal masses of iron and water. Which warms more?
+a*: Demir | Iron
+a: Su | Water
+a: Eşit ısınırlar | Equally
+x: Demirin öz ısısı küçüktür. | Iron has a low specific heat.
+@photoelectric fizik 3 w
+t: Fotoelektrik Olay | Photoelectric Effect
+d: Işıkla metalden elektron kopar. Parlaklık mı önemli, renk mi? | Knock electrons out of metal with light. Is it brightness or colour that matters?
+i: Işık, foton denen enerji paketleriyle gelir. Metaldeki bir elektron tek bir fotonu soğurur. Fotonun enerjisi bağlanma enerjisini aşarsa elektron kopar. | Light arrives in packets of energy called photons. One electron in the metal absorbs one photon. If the photon’s energy exceeds the work function, the electron escapes.
+i: Dalga boyu kısaldıkça fotonun enerjisi artar. Bu yüzden zayıf morötesi ışık elektron koparabilirken çok parlak kırmızı ışık koparamaz. | The shorter the wavelength, the more energy per photon. So faint ultraviolet can free electrons while very bright red light cannot.
+f: E = h·c / λ | Foton enerjisi (eV cinsinden ≈ 1240 / λ, λ nm) | Photon energy (in eV ≈ 1240 / λ, λ in nm)
+f: Eₖ = h·f − φ | Elektronun en büyük kinetik enerjisi | Maximum kinetic energy of the electron
+e: Sodyumda elektronların çıkmaya başladığı dalga boyunu bul. | For sodium, find the wavelength at which electrons start to leave.
+e: Kırmızı ışıkta şiddeti sonuna kadar aç. | With red light, turn the intensity all the way up.
+e: Çinkoyu görünür ışıkla dene. | Try zinc with visible light.
+l: Güneş panelleri ve kamera algılayıcıları akrabası olan bir olaydan yararlanır: foton, elektronu malzemenin içinde serbest bırakır. | Solar panels and camera sensors use a related effect: a photon frees an electron inside the material.
+m: Işık yeterince parlaksa her renk elektron koparır. | Any colour works if the light is bright enough. | Parlaklık foton sayısını artırır, tek fotonun enerjisini değil. | Brightness adds more photons, not more energy per photon.
+k: Foton | Işığın enerji paketi. | Photon | A packet of light energy.
+k: Bağlanma enerjisi | Elektronu metalden koparmak için gereken en küçük enerji (φ). | Work function | The least energy needed to free an electron from a metal (φ).
+q: Işık şiddeti artarsa (dalga boyu yeterliyse) ne değişir? | With a short enough wavelength, what does more intensity change?
+a: Elektronların hızı | The electrons’ speed
+a*: Elektronların sayısı | The number of electrons
+a: Bağlanma enerjisi | The work function
+x: Daha çok foton, daha çok elektron. | More photons, more electrons.
+q: 620 nm’lik fotonun enerjisi yaklaşık kaç eV’tur? | What is the energy of a 620 nm photon?
+a: 1 eV
+a*: 2 eV
+a: 6 eV
+x: 1240 / 620 = 2. | 1240 / 620 = 2.
+q: Bu olay ışığın hangi yönünü gösterir? | Which side of light does this effect show?
+a*: Tanecik | Particle
+a: Yalnızca dalga | Only wave
+a: Ses | Sound
+x: Einstein 1905’te olayı fotonlarla açıkladı. | Einstein explained it with photons in 1905.
+@solutions kimya 23
+t: Çözeltiler ve Derişim | Solutions and Concentration
+d: Madde ekle, su ekle, buharlaştır: çözelti ne zaman doyar? | Add solute, add water, evaporate: when does a solution saturate?
+i: Çözelti, bir maddenin (çözünen) başka bir maddede (çözücü) taneciklerine kadar dağılmasıdır. Derişim, belirli hacimde ne kadar çözünen olduğunu söyler. | A solution forms when one substance (the solute) spreads through another (the solvent) as separate particles. Concentration says how much solute there is in a given volume.
+i: Her sıcaklıkta suyun çözebileceği bir üst sınır vardır. Sınıra ulaşan çözeltiye doymuş denir; fazlası dibe çöker. | At each temperature there is a limit to what water can dissolve. A solution at that limit is saturated, and any extra settles at the bottom.
+f: M = n / V | Molarite (mol/L) | Molarity (mol/L)
+f: M₁ · V₁ = M₂ · V₂ | Seyreltme | Dilution
+e: 0,4 mol ve 0,5 L ile derişim kaç? Hacmi iki katına çıkar. | What is the concentration of 0.4 mol in 0.5 L? Double the volume.
+e: Bakır sülfatı doyur, sonra yalnızca su ekleyerek dibi temizle. | Saturate copper sulfate, then clear the bottom by adding only water.
+e: Suyu buharlaştır ve kristalleri oluştur. | Evaporate water to grow crystals.
+l: Tuz Gölü gibi yerlerde güneş suyu buharlaştırır, çözelti doyar ve tuz çöker. | At salt lakes the Sun evaporates water, the solution saturates and salt settles out.
+m: Şeker suda yok olur. | Sugar disappears in water. | Tanecikleri suyun içine dağılır. Suyu buharlaştırırsan şekeri geri alırsın; toplam kütle değişmez. | Its particles spread through the water. Evaporate the water and you get it back; the total mass does not change.
+k: Molarite | Bir litre çözeltideki çözünen mol sayısı. | Molarity | Moles of solute per litre of solution.
+k: Doymuş çözelti | O sıcaklıkta daha fazla madde çözemeyen çözelti. | Saturated solution | A solution that can dissolve no more at that temperature.
+q: 2 mol tuz 4 L çözeltide. Molarite kaçtır? | 2 mol of salt in 4 L of solution. What is the molarity?
+a*: 0,5 | 0.5
+a: 2
+a: 8
+x: 2 ÷ 4 = 0,5 mol/L. | 2 ÷ 4 = 0.5 mol/L.
+q: Çözeltiye su eklenince ne değişmez? | What stays the same when water is added?
+a: Derişim | Concentration
+a: Hacim | Volume
+a*: Çözünenin mol sayısı | Moles of solute
+x: Yalnızca su eklendi. | Only water was added.
+q: 1 L 3 M çözelti 3 L’ye seyreltilirse derişim kaç olur? | 1 L of 3 M solution is diluted to 3 L. The new concentration is…
+a: 9 M
+a: 3 M
+a*: 1 M
+x: 3 × 1 = M₂ × 3. | 3 × 1 = M₂ × 3.
+@chemical-bonds kimya 23
+t: Kimyasal Bağlar | Chemical Bonds
+d: Atomları yaklaştır: elektron verecekler mi, paylaşacaklar mı? | Bring atoms together: will they give electrons or share them?
+i: Atomlar en dış katmanlarını doldurunca daha kararlı olur (çoğu için 8, hidrojen için 2 elektron). Bunun iki yolu vardır: elektron alıp vermek ya da ortak kullanmak. | Atoms become more stable when their outer shell is full (8 electrons for most, 2 for hydrogen). There are two ways: transferring electrons or sharing them.
+i: Elektronu çekme isteği (elektronegatiflik) çok farklıysa elektron geçer ve iyonik bağ oluşur. Fark küçükse paylaşılır: kovalent bağ. | If their pull on electrons (electronegativity) is very different, electrons transfer and an ionic bond forms. If the difference is small they share: a covalent bond.
+e: Na ve Cl’yi yaklaştır. Hangi atom elektron veriyor? | Bring Na and Cl together. Which atom gives an electron?
+e: O + O ve N + N’de kaç çift elektron paylaşılıyor? | How many pairs are shared in O + O and N + N?
+e: H + Cl’de ortak elektronlar kime daha yakın? | In H + Cl, which atom are the shared electrons closer to?
+l: Sofra tuzu iyonik kristaldir. Suda iyonlarına ayrılır, bu yüzden tuzlu su elektriği iletir. | Table salt is an ionic crystal. It splits into ions in water, which is why salt water conducts electricity.
+m: Bağ ya tamamen iyonik ya tamamen kovalenttir. | A bond is either fully ionic or fully covalent. | Arada kesin bir çizgi yoktur. 1,7 sınırı yalnızca kullanışlı bir kuraldır. | There is no sharp line. The 1.7 limit is only a useful rule of thumb.
+k: İyonik bağ | Zıt yüklü iyonların birbirini çekmesiyle oluşan bağ. | Ionic bond | The attraction between oppositely charged ions.
+k: Kovalent bağ | Elektronların ortak kullanılmasıyla oluşan bağ. | Covalent bond | A bond formed by sharing electrons.
+k: Elektronegatiflik | Atomun bağ elektronlarını kendine çekme gücü. | Electronegativity | How strongly an atom pulls bonding electrons.
+q: N₂ molekülünde kaç bağ vardır? | How many bonds are in N₂?
+a: 1
+a: 2
+a*: 3
+x: Her azot 3 elektrona ihtiyaç duyar. | Each nitrogen needs 3 electrons.
+q: MgO’da magnezyumun yükü nedir? | What is the charge of magnesium in MgO?
+a: 1+
+a*: 2+
+a: 2−
+x: Magnezyum iki elektron verir. | Magnesium gives two electrons.
+q: Hangisi apolar kovalent bağlıdır? | Which has a nonpolar covalent bond?
+a: HCl
+a: NaCl
+a*: O₂
+x: Aynı atomlar elektronu eşit çeker. | Identical atoms pull equally.
+@diffusion kimya 123
+t: Difüzyon | Diffusion
+d: Duvarı kaldır, taneciklerin yayılmasını izle. | Remove the wall and watch particles spread.
+i: Tanecikler sürekli ve rastgele hareket eder. Bir yerde çok, başka yerde azlarsa zamanla kendiliğinden dağılırlar. Bu olaya difüzyon denir. | Particles move constantly and randomly. If there are many in one place and few in another, they spread out on their own. This is diffusion.
+i: Eşit dağılınca hareket durmaz. İki yöne geçen tanecik sayısı eşitlenir; buna dinamik denge denir. | Movement does not stop once they are evenly spread. Equal numbers cross each way; this is dynamic equilibrium.
+e: Duvarı kaldır ve grafiğin yarıya inmesini izle. | Remove the wall and watch the graph fall to one half.
+e: Sıcaklığı artır ve süreyi karşılaştır. | Raise the temperature and compare the time.
+e: Mavi tanecik ekle. İki tür birbirinin yayılmasını engelliyor mu? | Add blue particles. Do the two kinds stop each other from spreading?
+l: Mutfaktaki yemek kokusu odana difüzyonla ve hava akımıyla ulaşır. | The smell of cooking reaches your room by diffusion and air currents.
+m: Tanecikler boş yere gitmek ister. | Particles want to go where there is space. | Hiçbir isteği yoktur, rastgele gider. Kalabalık taraftan ayrılan daha çok olduğu için net akış oluşur. | They want nothing and move at random. More leave the crowded side simply because more are there.
+k: Difüzyon | Taneciklerin çok oldukları yerden az oldukları yere yayılması. | Diffusion | The spreading of particles from where there are many to where there are few.
+q: Sıcaklık artınca difüzyon… | When temperature rises, diffusion…
+a*: hızlanır | speeds up
+a: yavaşlar | slows down
+a: durur | stops
+x: Tanecikler daha hızlı hareket eder. | Particles move faster.
+q: Denge kurulunca tanecikler ne yapar? | What do particles do at equilibrium?
+a: Durur | Stop
+a*: Hareket etmeyi sürdürür | Keep moving
+a: Geri döner | Go back
+x: Yalnızca net geçiş sıfırdır. | Only the net flow is zero.
+q: Difüzyon en hızlı hangisinde olur? | Where is diffusion fastest?
+a: Katıda | In solids
+a: Sıvıda | In liquids
+a*: Gazda | In gases
+x: Gaz tanecikleri hızlı ve birbirinden uzaktır. | Gas particles are fast and far apart.
+@half-life kimya 3 w
+t: Yarı Ömür | Half-Life
+d: 400 kararsız çekirdeğin bozunmasını izle, yaş tayinini öğren. | Watch 400 unstable nuclei decay and learn how dating works.
+i: Kararsız çekirdekler kendiliğinden başka çekirdeklere dönüşür ve ışıma yayar. Tek bir çekirdeğin ne zaman bozunacağı bilinemez, ama çok sayıda çekirdeğin yarısının ne kadar sürede bozunacağı bilinir: yarı ömür. | Unstable nuclei turn into other nuclei on their own and give off radiation. No one can say when a single nucleus will decay, but we know how long half of a large number takes: the half-life.
+i: Her yarı ömürde kalan miktar yarıya iner: 1, 1/2, 1/4, 1/8… Sıcaklık ya da basınç bu süreyi neredeyse hiç değiştirmez. | Each half-life the amount left halves: 1, 1/2, 1/4, 1/8… Temperature and pressure hardly affect it.
+f: N = N₀ · (1/2)^(t/T) | t süre sonra kalan (T: yarı ömür) | Amount left after time t (T: half-life)
+e: Üç yarı ömür sonra kaç çekirdek kaldı? Beklenenle karşılaştır. | How many are left after three half-lives? Compare with the prediction.
+e: Aynı deneyi iki kez yap. Grafikler neden tam aynı değil? | Run it twice. Why are the graphs not identical?
+e: Kemikteki C-14’ün 1/4’ü kalmışsa kemik kaç yıllık? | If 1/4 of the C-14 in a bone is left, how old is it?
+l: İyot-131 tiroit tedavisinde kullanılır; kısa yarı ömrü sayesinde birkaç haftada vücutta neredeyse kalmaz. | Iodine-131 treats thyroid disease; its short half-life means little remains after a few weeks.
+m: İki yarı ömür sonra hiç çekirdek kalmaz. | After two half-lives nothing is left. | Dörtte biri kalır. Her seferinde kalanın yarısı bozunur. | A quarter is left. Each time, half of what remains decays.
+k: Yarı ömür | Çekirdeklerin yarısının bozunması için geçen süre. | Half-life | The time for half of the nuclei to decay.
+k: Radyoaktiflik | Kararsız çekirdeklerin ışıma yayarak dönüşmesi. | Radioactivity | Unstable nuclei changing while giving off radiation.
+q: 80 g maddeden 3 yarı ömür sonra kaç gram kalır? | How much of 80 g is left after 3 half-lives?
+a: 0 g
+a*: 10 g
+a: 27 g
+x: 80 → 40 → 20 → 10. | 80 → 40 → 20 → 10.
+q: C-14’ün yarı ömrü yaklaşık 5730 yıldır. Yarısı kalan örnek kaç yıllıktır? | C-14 has a half-life of about 5730 years. A sample with half left is…
+a: 2865
+a*: 5730
+a: 11.460 | 11,460
+x: Bir yarı ömür geçmiştir. | One half-life has passed.
+q: Dinozor fosillerinin yaşı neden C-14 ile ölçülmez? | Why is C-14 not used to date dinosaurs?
+a: Kemikte karbon yoktur | Bones contain no carbon
+a*: Çoktan bitmiştir | It is long gone
+a: C-14 kararlıdır | C-14 is stable
+x: Yöntem yaklaşık 50.000 yıla kadar işe yarar. | The method works up to about 50,000 years.
+@osmosis biyoloji 23
+t: Osmoz | Osmosis
+d: Hücreyi saf suya ya da tuzlu suya koy: şişer mi, büzülür mü? | Put a cell in pure or salty water: will it swell or shrink?
+i: Hücre zarından su kolayca geçer, tuz ve şeker ise kolay geçemez. Su, çözünenin az olduğu taraftan çok olduğu tarafa doğru akar. Buna osmoz denir. | Water passes easily through a cell membrane, but salt and sugar do not. Water flows from the side with less solute to the side with more. This is osmosis.
+i: Hayvan hücresi saf suda şişip patlayabilir. Bitki hücresini sert çeperi korur; içerideki su basıncı bitkiyi dik tutar. | An animal cell in pure water can swell and burst. A plant cell is protected by its stiff wall, and the water pressure inside keeps the plant upright.
+e: Alyuvarı saf suya koy. | Put the red blood cell in pure water.
+e: Aynısını bitki hücresiyle yap. Neden farklı? | Do the same with the plant cell. Why is it different?
+e: Hücrenin hiç değişmediği tuz oranını bul. | Find the salt level at which the cell does not change.
+l: Turşu kurarken salatalık suyunu tuzlu suya verir ve büzülür. Serumlar da bu yüzden %0,9 tuz içerir. | Cucumbers lose water to brine and shrivel into pickles. It is also why medical saline has 0.9% salt.
+m: Susayınca deniz suyu içmek işe yarar. | Drinking sea water helps when you are thirsty. | Tam tersine: fazla tuzu atmak için vücut içtiğinden çok su kaybeder. | The opposite: to get rid of the salt, the body loses more water than you drank.
+k: Osmoz | Suyun yarı geçirgen zardan çözünenin çok olduğu tarafa geçmesi. | Osmosis | Water crossing a semipermeable membrane towards more solute.
+k: Turgor basıncı | Suyla dolan bitki hücresinin çepere yaptığı basınç. | Turgor pressure | The pressure of a water-filled plant cell on its wall.
+q: Tuzlu suya konan hücre ne yapar? | What does a cell do in salty water?
+a*: Büzülür | Shrinks
+a: Şişer | Swells
+a: Değişmez | Does not change
+x: Su dışarı çıkar. | Water moves out.
+q: Bitki hücresi saf suda neden patlamaz? | Why does a plant cell not burst in pure water?
+a: Su giremez | Water cannot enter
+a*: Çeperi vardır | It has a cell wall
+a: Zarı yoktur | It has no membrane
+x: Sert çeper basınca dayanır. | The stiff wall withstands the pressure.
+q: Osmozda zardan geçen madde nedir? | What crosses the membrane in osmosis?
+a: Tuz | Salt
+a: Protein | Protein
+a*: Su | Water
+x: Osmoz, suyun hareketidir. | Osmosis is the movement of water.
+@neuron biyoloji 23 w
+t: Sinir Hücresi | The Nerve Cell
+d: Nöronu uyar, elektrik sinyalinin aksonda koşmasını izle. | Stimulate a neuron and watch the signal race down its axon.
+i: Dinlenen nöronun içi dışına göre yaklaşık −70 mV’tur. Yeterli uyarı gelince sodyum iyonları içeri dolar, gerilim birden yükselir; ardından potasyum çıkar ve eski hâline döner. | Inside a resting neuron the voltage is about −70 mV compared with outside. A strong enough stimulus lets sodium ions rush in and the voltage jumps; then potassium leaves and it returns to rest.
+i: Eşik değer (yaklaşık −55 mV) aşılmazsa sinyal doğmaz. Aşılırsa her zaman aynı boyda sinyal oluşur. Miyelin kılıf sinyalin boğumdan boğuma atlamasını sağlar ve onu çok hızlandırır. | Below the threshold (about −55 mV) no signal starts. Above it the signal is always the same size. A myelin sheath lets it jump from gap to gap, making it much faster.
+e: Uyarıyı 10 mV, sonra 20 mV yap. | Try a 10 mV stimulus, then 20 mV.
+e: Uyarıyı 40 yap. Sinyalin tepesi yükseldi mi? | Set it to 40. Is the peak any higher?
+e: Miyelini kapat ve hızı karşılaştır. | Remove the myelin and compare the speed.
+l: MS hastalığında bağışıklık sistemi miyeline zarar verir, sinyaller yavaşlar ya da kesilir. | In multiple sclerosis the immune system damages myelin, so signals slow down or stop.
+m: Güçlü acı, daha büyük sinyaller demektir. | Stronger pain means bigger signals. | Sinyallerin boyu aynıdır. Güçlü uyarı saniyedeki sinyal sayısını artırır. | Signals are all the same size. A stronger stimulus sends more of them per second.
+k: Aksiyon potansiyeli | Nöron boyunca ilerleyen kısa elektrik sinyali. | Action potential | The brief electrical signal that travels along a neuron.
+k: Miyelin | Aksonu saran, sinyali hızlandıran yağlı kılıf. | Myelin | The fatty sheath around an axon that speeds up signals.
+q: Eşiğin altındaki uyarı ne yapar? | What does a stimulus below threshold do?
+a: Küçük bir sinyal gönderir | Sends a small signal
+a*: Sinyal başlatmaz | Starts no signal
+a: Nöronu öldürür | Kills the neuron
+x: Hep ya da hiç kuralı. | The all-or-nothing rule.
+q: Gerilimin hızla yükselmesini hangi iyon sağlar? | Which ion causes the rapid rise?
+a*: Sodyum | Sodium
+a: Potasyum | Potassium
+a: Demir | Iron
+x: Sodyum hücrenin içine akar. | Sodium flows into the cell.
+q: Nöronlar birbirine genellikle nasıl haber verir? | How do neurons usually pass a message on?
+a: Işıkla | With light
+a: Kanla | Through blood
+a*: Kimyasal maddelerle | With chemicals
+x: Sinapsta nörotransmitter salınır. | Neurotransmitters are released at the synapse.
+@heart biyoloji 23 w
+t: Kalp ve Dolaşım | Heart and Circulation
+d: Kalbin dört odacığını çalışırken gör, nabzı değiştir. | See the four chambers of the heart at work and change the pulse.
+i: Kalp iki pompadır. Sağ taraf oksijeni azalmış kanı akciğere, sol taraf oksijeni bol kanı bütün vücuda gönderir. Kapakçıklar kanın geri dönmesini önler. | The heart is two pumps. The right side sends oxygen-poor blood to the lungs, and the left sends oxygen-rich blood to the whole body. Valves stop it flowing back.
+i: Önce kulakçıklar, sonra karıncıklar kasılır, ardından kalp gevşer. Spor yaparken kaslar daha çok oksijen istediği için nabız ve atım hacmi artar. | First the atria contract, then the ventricles, then the heart relaxes. During exercise muscles need more oxygen, so heart rate and stroke volume rise.
+f: Q = f · V | Dakikadaki kan miktarı = nabız × atım hacmi | Cardiac output = heart rate × stroke volume
+e: “Yavaş” düğmesine bas ve kasılma sırasını izle. | Press “Slow” and follow the order of contractions.
+e: Uyku ile koşuyu karşılaştır: dakikada kaç litre? | Compare sleeping and running: how many litres per minute?
+e: Nabzını 15 saniye say, 4 ile çarp ve ayarla. | Count your pulse for 15 seconds, multiply by 4 and set it.
+l: Şiddetli göğüs ağrısı ve nefes darlığı acil durumdur. Türkiye’de acil numarası 112’dir. | Severe chest pain with breathlessness is an emergency. Call your local emergency number (112 in Turkey and the EU).
+m: Oksijeni az kan mavidir. | Oxygen-poor blood is blue. | Koyu kırmızıdır. Çizimlerde ayırt etmek için mavi kullanılır. | It is dark red. Drawings use blue only to tell them apart.
+k: Karıncık | Kanı kalpten dışarı pompalayan alt odacık. | Ventricle | A lower chamber that pumps blood out of the heart.
+k: Atardamar | Kanı kalpten uzaklaştıran damar. | Artery | A vessel carrying blood away from the heart.
+q: Hangi odacığın duvarı en kalındır? | Which chamber has the thickest wall?
+a: Sağ kulakçık | Right atrium
+a: Sağ karıncık | Right ventricle
+a*: Sol karıncık | Left ventricle
+x: Kanı bütün vücuda pompalar. | It pumps blood to the whole body.
+q: Akciğerden dönen kan önce nereye gelir? | Where does blood from the lungs arrive first?
+a*: Sol kulakçık | Left atrium
+a: Sağ kulakçık | Right atrium
+a: Sol karıncık | Left ventricle
+x: Oradan sol karıncığa geçer. | From there it moves to the left ventricle.
+q: Nabız 70, atım hacmi 70 mL. Dakikada yaklaşık kaç litre? | Heart rate 70, stroke volume 70 mL. About how many litres per minute?
+a: 1
+a*: 5
+a: 14
+x: 70 × 70 = 4900 mL. | 70 × 70 = 4900 mL.
+@eclipses dunya 23 w
+t: Güneş ve Ay Tutulması | Solar and Lunar Eclipses
+d: Ay’ı hizala, gölgenin nereye düştüğünü gör. | Line up the Moon and see where the shadow falls.
+i: Güneş tutulmasında Ay, Güneş ile Dünya’nın arasına girer ve gölgesi Dünya’ya düşer. Ay tutulmasında Dünya araya girer ve gölgesi Ay’ı karartır. | In a solar eclipse the Moon passes between the Sun and Earth and its shadow falls on us. In a lunar eclipse Earth is in between and its shadow darkens the Moon.
+i: Ay’ın yörüngesi yaklaşık 5° eğiktir. Bu yüzden her yeni ayda ve dolunayda tutulma olmaz. | The Moon’s orbit is tilted by about 5°, so there is not an eclipse at every new and full moon.
+e: Tam Güneş tutulması oluştur, sonra Ay’ı uzaklaştır. | Make a total solar eclipse, then move the Moon farther away.
+e: Ay tutulmasında Ay’ın rengi neye dönüyor? | What colour does the Moon turn in a lunar eclipse?
+e: Sapmayı en büyük yap. Tutulma oluyor mu? | Set the height to maximum. Is there still an eclipse?
+l: Güneş tutulmasını yalnızca sertifikalı tutulma gözlüğüyle izle. Sıradan güneş gözlüğü gözünü korumaz. | Watch a solar eclipse only with certified eclipse glasses. Ordinary sunglasses do not protect your eyes.
+m: Ay, Güneş kadar büyüktür. | The Moon is as big as the Sun. | Güneş yaklaşık 400 kat büyük ama yaklaşık 400 kat da uzaktır; bu yüzden aynı boyda görünürler. | The Sun is about 400 times larger but also about 400 times farther, so they look the same size.
+k: Tam gölge | Işığın hiç ulaşmadığı en karanlık bölge. | Umbra | The darkest part of a shadow, where no direct light arrives.
+k: Yarı gölge | Işığın bir kısmının ulaştığı bölge. | Penumbra | The part of a shadow that still gets some light.
+q: Güneş tutulması hangi evrede olur? | At which phase can a solar eclipse happen?
+a*: Yeni ay | New moon
+a: Dolunay | Full moon
+a: İlk dördün | First quarter
+x: Ay o sırada Güneş ile Dünya arasındadır. | The Moon is then between the Sun and Earth.
+q: Halkalı tutulma neden olur? | Why do annular eclipses happen?
+a: Güneş küçülür | The Sun shrinks
+a*: Ay Dünya’ya uzaktır | The Moon is far from Earth
+a: Hava bulutludur | It is cloudy
+x: Uzaktaki Ay Güneş’i tam örtemez. | A distant Moon cannot cover the whole Sun.
+q: Hangi tutulmaya çıplak gözle bakmak güvenlidir? | Which eclipse is safe to watch with the naked eye?
+a: Güneş | Solar
+a*: Ay | Lunar
+a: Hiçbiri | Neither
+x: Ay’a bakmak zararsızdır. | Looking at the Moon is harmless.
+@plate-tectonics dunya 23 w
+t: Levha Hareketleri | Plate Tectonics
+d: Milyonlarca yılı saniyelere sığdır: dağlar, hendekler, faylar. | Fit millions of years into seconds: mountains, trenches and faults.
+i: Dünya’nın dış kabuğu büyük parçalara, yani levhalara ayrılmıştır. Levhalar sıcak ve yavaşça akan manto üzerinde yılda birkaç santimetre hareket eder; tırnağın da bu hızla uzar. | Earth’s outer shell is broken into large plates. They move a few centimetres a year over the hot, slowly flowing mantle, about as fast as your nails grow.
+i: Levhalar uzaklaşınca yeni kabuk oluşur, yaklaşınca biri dalar ya da dağlar yükselir, yan yana kayınca faylar ve depremler oluşur. | Where plates separate, new crust forms. Where they collide, one dives or mountains rise. Where they slide past each other there are faults and earthquakes.
+e: Dört sınır türünü de çalıştır. Hangisinde yanardağ var? | Run all four boundary types. Which has volcanoes?
+e: Levha hızını 10 cm/yıl yap. 1 milyon yılda kaç km? | Set the speed to 10 cm/year. How many km in a million years?
+e: Kıta–kıta çarpışmasında neden yanardağ yok? Dalan levhaya bak. | Why are there no volcanoes when two continents collide? Think about the diving plate.
+l: Türkiye, Avrasya, Arap ve Afrika levhalarının sıkıştırdığı Anadolu levhası üzerindedir. Kuzey ve Doğu Anadolu fayları bu hareketin sonucudur. | Turkey sits on the Anatolian plate, squeezed by the Eurasian, Arabian and African plates. The North and East Anatolian faults result from this.
+m: Kıtalar okyanusun üzerinde yüzer. | Continents float on the ocean. | Okyanusun tabanı da kabuktur. Levhalar mantonun üzerinde birlikte hareket eder. | The ocean floor is crust too. Plates move together over the mantle.
+k: Levha | Yer kabuğu ve üst mantonun tek parça hareket eden bölümü. | Plate | A piece of crust and upper mantle that moves as one.
+k: Dalma-batma | Bir levhanın ötekinin altına girmesi. | Subduction | One plate sinking beneath another.
+q: Himalayalar nasıl oluştu? | How did the Himalayas form?
+a*: İki kıta çarpıştı | Two continents collided
+a: Levhalar ayrıldı | Plates separated
+a: Göktaşı düştü | A meteorite hit
+x: Hindistan, Avrasya ile çarpıştı. | India collided with Eurasia.
+q: Yılda 4 cm giden levha 1 milyon yılda ne kadar yol alır? | How far does a plate moving 4 cm a year go in a million years?
+a: 4 km
+a*: 40 km
+a: 400 km
+x: 4.000.000 cm = 40 km. | 4,000,000 cm = 40 km.
+q: Kuzey Anadolu Fayı hangi türdür? | What type is the North Anatolian Fault?
+a: Uzaklaşan | Diverging
+a: Yaklaşan | Converging
+a*: Yanal kayan | Sliding past
+x: Bloklar yatay olarak yan yana kayar. | The blocks slide past each other horizontally.
+@water-cycle dunya 12
+t: Su Döngüsü | The Water Cycle
+d: Güneşi, rüzgârı ve sıcaklığı ayarla, yağmur ya da kar yağdır. | Set the Sun, wind and temperature to make rain or snow.
+i: Güneş suyu buharlaştırır. Yükselen su buharı soğuyunca minik damlacıklara dönüşür ve bulut oluşur. Damlacıklar büyüyüp ağırlaşınca yağmur ya da kar yağar. | The Sun evaporates water. Rising vapour cools into tiny droplets and forms clouds. When droplets grow heavy, rain or snow falls.
+i: Yere düşen su ırmaklarla denize döner, bir kısmı toprağa sızar, bir kısmını bitkiler alıp yapraklarından geri verir. Aynı su milyonlarca yıldır dolaşır. | Water on the ground flows back to the sea, soaks into the soil, or is taken up by plants and released from their leaves. The same water has circulated for millions of years.
+e: Güneşi 0 yap. Ne duruyor? | Set the Sun to 0. What stops?
+e: Yukarıdaki havayı −10 °C yap. | Set the air up high to −10 °C.
+e: Bitkileri kaldır. Buharlaşmada ne değişti? | Remove the plants. What changes?
+l: Soğuk su bardağının dışında oluşan damlalar da yoğuşmadır: havadaki su buharı soğuk camda sıvılaşır. | Drops on the outside of a cold glass are condensation too: water vapour in the air turns liquid on the cold surface.
+m: Bulutlar su buharından oluşur. | Clouds are made of water vapour. | Su buharı görünmez. Bulut, havada asılı minik su damlaları ya da buz kristalleridir. | Water vapour is invisible. Clouds are tiny water drops or ice crystals hanging in the air.
+k: Yoğuşma | Gazın soğuyup sıvıya dönüşmesi. | Condensation | A gas cooling into a liquid.
+k: Yağış | Suyun yağmur, kar ya da dolu olarak düşmesi. | Precipitation | Water falling as rain, snow or hail.
+q: Su döngüsünün enerji kaynağı nedir? | What powers the water cycle?
+a: Rüzgâr | Wind
+a*: Güneş | The Sun
+a: Ay | The Moon
+x: Buharlaşma için ısı gerekir. | Evaporation needs heat.
+q: Bulut oluşurken hangi olay gerçekleşir? | What happens when a cloud forms?
+a: Buharlaşma | Evaporation
+a*: Yoğuşma | Condensation
+a: Erime | Melting
+x: Buhar soğuyup damlacığa dönüşür. | Vapour cools into droplets.
+q: Dünya’daki suyun yaklaşık yüzde kaçı tuzludur? | About what percentage of Earth’s water is salty?
+a: %50 | 50%
+a: %70 | 70%
+a*: %97 | 97%
+x: Tatlı su çok azdır ve çoğu buzullardadır. | Fresh water is scarce, and most of it is ice.
+@solar-system dunya 12 w
+t: Güneş Sistemi | The Solar System
+d: Gezegenleri karşılaştır, Jüpiter’de ağırlığını öğren. | Compare the planets and find your weight on Jupiter.
+i: Güneş’in çevresinde sekiz gezegen dolanır. İçteki dördü (Merkür, Venüs, Dünya, Mars) küçük ve kayalıktır. Dıştaki dördü çok büyüktür ve kalın gaz katmanları vardır. | Eight planets orbit the Sun. The inner four (Mercury, Venus, Earth, Mars) are small and rocky. The outer four are giants with deep layers of gas.
+i: Güneş’ten uzaklaştıkça gezegenler yavaşlar ve yılları uzar. Neptün bir turunu yaklaşık 165 yılda tamamlar. | Farther from the Sun, planets move more slowly and their years are longer. Neptune takes about 165 years for one orbit.
+f: G = m · g | Ağırlık = kütle × çekim ivmesi | Weight = mass × gravity
+e: Kendi kütleni gir ve Mars’taki ağırlığını bul. | Enter your mass and find your weight on Mars.
+e: Hızı 10 yıl/s yap. Neptün kıpırdıyor mu? | Set the speed to 10 years/s. Does Neptune move?
+e: Yılı gününden kısa olan gezegeni bul. | Find the planet whose year is shorter than its day.
+l: Güneş ışığı Dünya’ya yaklaşık 8 dakika, Neptün’e yaklaşık 4 saatte ulaşır. | Sunlight takes about 8 minutes to reach Earth and about 4 hours to reach Neptune.
+m: Güneş’e en yakın gezegen en sıcağıdır. | The planet closest to the Sun is the hottest. | Venüs daha sıcaktır, çünkü kalın atmosferi ısıyı tutar. | Venus is hotter because its thick atmosphere traps heat.
+k: Gezegen | Yıldızın çevresinde dolanan, yuvarlak ve yörüngesinde baskın gök cismi. | Planet | A round body that orbits a star and dominates its orbit.
+k: Ağırlık | Kütleye etki eden çekim kuvveti; yere göre değişir. | Weight | The pull of gravity on a mass; it depends on where you are.
+q: En büyük gezegen hangisidir? | Which planet is the largest?
+a: Satürn | Saturn
+a*: Jüpiter | Jupiter
+a: Dünya | Earth
+x: Çapı Dünya’nınkinin yaklaşık 11 katıdır. | Its diameter is about 11 times Earth’s.
+q: Mars’a gidersen ne değişir? | What changes if you go to Mars?
+a: Kütlen | Your mass
+a*: Ağırlığın | Your weight
+a: İkisi de | Both
+x: Kütle her yerde aynıdır. | Mass is the same everywhere.
+q: Hangisi kayalık gezegendir? | Which is a rocky planet?
+a*: Mars | Mars
+a: Uranüs | Uranus
+a: Satürn | Saturn
+x: Diğer ikisi dev gezegendir. | The other two are giants.
+@area-perimeter matematik 12
+t: Alan ve Çevre | Area and Perimeter
+d: Şekli köşesinden çek, kareleri say. | Drag the corner and count the squares.
+i: Çevre, şeklin etrafını dolaşan çizginin uzunluğudur. Alan ise şeklin içini kaplayan birim karelerin sayısıdır. İkisi farklı şeylerdir. | Perimeter is the length of the line around a shape. Area is the number of unit squares that cover it. They are different things.
+i: Dik üçgen, dikdörtgenin yarısıdır. Paralelkenarın bir ucundan kestiğin üçgeni öteki uca taşırsan dikdörtgen olur. | A right triangle is half a rectangle. Cut a triangle from one end of a parallelogram, move it to the other end, and it becomes a rectangle.
+f: A = a · b | Dikdörtgen ve paralelkenar (b: yükseklik) | Rectangle and parallelogram (b: height)
+f: A = a · b / 2 | Üçgen | Triangle
+e: Alanı 24 olan üç farklı dikdörtgen yap. Çevreleri aynı mı? | Make three different rectangles of area 24. Do they have equal perimeters?
+e: Çevreyi 24’te sabitle ve en büyük alanı bul. | Fix the perimeter at 24 and find the largest area.
+e: Paralelkenarı eğdikçe alan değişiyor mu, çevre değişiyor mu? | As you slant the parallelogram, does the area change? The perimeter?
+l: Bahçeye çit alırken çevreyi, çim alırken alanı hesaplarsın. | You need the perimeter to buy a fence and the area to buy grass.
+m: Çevresi büyük olan şeklin alanı da büyüktür. | A larger perimeter means a larger area. | 11 × 1’in çevresi 24, alanı 11’dir; 5 × 5’in çevresi 20, alanı 25’tir. | An 11 × 1 rectangle has perimeter 24 and area 11; a 5 × 5 has perimeter 20 and area 25.
+k: Çevre | Şeklin dış sınırının toplam uzunluğu. | Perimeter | The total length around a shape.
+k: Alan | Şeklin kapladığı yüzeyin büyüklüğü. | Area | The size of the surface a shape covers.
+q: 6 × 4 dikdörtgenin alanı kaçtır? | What is the area of a 6 × 4 rectangle?
+a: 10
+a: 20
+a*: 24
+x: 6 × 4 = 24. Çevresi 20’dir. | 6 × 4 = 24. Its perimeter is 20.
+q: Tabanı 10, yüksekliği 6 olan üçgenin alanı kaçtır? | What is the area of a triangle with base 10 and height 6?
+a*: 30
+a: 60
+a: 16
+x: 10 × 6 ÷ 2. | 10 × 6 ÷ 2.
+q: Karenin kenarı 2 katına çıkarsa alanı kaç katına çıkar? | If a square’s side doubles, its area becomes…
+a: 2 kat | 2 times
+a*: 4 kat | 4 times
+a: 8 kat | 8 times
+x: 2 × 2 = 4. | 2 × 2 = 4.
+@statistics matematik 23
+t: Veri ve Ortalama | Data and Averages
+d: Topları sürükle: ortalama mı daha çok oynar, ortanca mı? | Drag the balls: which moves more, the mean or the median?
+i: Ortalama, bütün değerlerin toplamının sayıya bölümüdür ve verinin denge noktasıdır. Ortanca, sıralanmış verinin tam ortasıdır. Tepe değer en çok tekrar edendir. | The mean is the sum of all values divided by how many there are, the balance point of the data. The median is the middle of the sorted data. The mode is the most frequent value.
+i: Uçtaki tek bir değer ortalamayı çok, ortancayı az etkiler. Standart sapma ise verinin ortalama çevresinde ne kadar yayıldığını gösterir. | A single extreme value moves the mean a lot but the median little. Standard deviation shows how widely the data spreads around the mean.
+f: x̄ = (x₁ + x₂ + … + xₙ) / n | Aritmetik ortalama | Arithmetic mean
+f: σ = √(Σ(x − x̄)² / n) | Standart sapma | Standard deviation
+e: Üç tane aykırı değer ekle. Ortalama ve ortanca nasıl değişti? | Add three outliers. How do the mean and median change?
+e: Ortalaması 10 ama hiçbir değeri 10 olmayan veri yap. | Make data with mean 10 in which no value is 10.
+e: Standart sapmayı olabildiğince küçült. | Make the standard deviation as small as you can.
+l: Gelir haberlerinde çoğunlukla ortanca kullanılır, çünkü birkaç çok zengin kişi ortalamayı yukarı çeker. | News about income often uses the median, because a few very rich people pull the mean up.
+m: İnsanların yarısı her zaman ortalamanın altındadır. | Half of all people are always below average. | Bu ortanca için doğrudur. Çarpık veride çoğunluk ortalamanın altında ya da üstünde olabilir. | That is true of the median. In skewed data most values can be below, or above, the mean.
+k: Ortanca (medyan) | Sıralı verinin ortasındaki değer. | Median | The middle value of sorted data.
+k: Aykırı değer | Diğerlerinden çok uzakta kalan veri. | Outlier | A value far away from the rest.
+k: Standart sapma | Verinin ortalama çevresindeki yayılma ölçüsü. | Standard deviation | A measure of spread around the mean.
+q: 2, 3, 3, 4, 13 verisinin ortalaması kaçtır? | What is the mean of 2, 3, 3, 4, 13?
+a: 3
+a*: 5
+a: 13
+x: 25 ÷ 5 = 5. | 25 ÷ 5 = 5.
+q: Aynı verinin ortancası kaçtır? | What is the median of the same data?
+a*: 3
+a: 4
+a: 5
+x: Sıralı beş değerin üçüncüsü. | The third of five sorted values.
+q: Bütün değerler aynıysa standart sapma kaçtır? | If all values are equal, the standard deviation is…
+a*: 0
+a: 1
+a: Ortalamaya eşit | Equal to the mean
+x: Hiç yayılma yoktur. | There is no spread at all.
+@integral matematik 3 w
+t: İntegral: Eğrinin Altındaki Alan | The Integral: Area Under a Curve
+d: Alanı dilimlere böl, dilimleri inceltip gerçeğe yaklaş. | Cut the area into slices and make them thinner to approach the truth.
+i: Eğri kenarlı bir alanı doğrudan hesaplamak zordur. Ama ince dikdörtgenlere bölüp toplarsan yaklaşık sonucu bulursun (Riemann toplamı). | An area with a curved edge is hard to find directly. But cut it into thin rectangles and add them up, and you get close (a Riemann sum).
+i: Dilimleri inceltince hata küçülür. Dilim genişliği sıfıra giderken toplamın ulaştığı değere integral denir. | Thinner slices mean a smaller error. The value the sum reaches as the width goes to zero is the integral.
+f: ∫ₐᵇ f(x) dx = F(b) − F(a) | Analizin temel teoremi (F′ = f) | Fundamental theorem of calculus (F′ = f)
+f: ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C | n ≠ −1 için | For n ≠ −1
+e: 6 dilimle dört yöntemi karşılaştır. En az hata hangisinde? | With 6 slices, compare the four methods. Which has the least error?
+e: Hatayı %1’in altına indirmek için sol yöntemde kaç dilim gerekiyor? | How many slices does the left method need for an error under 1%?
+e: Doğruda yamuk yöntemi neden hatasız? | Why is the trapezoid method exact for a line?
+l: Hız grafiğinin altındaki alan alınan yoldur. Bilgisayarlar uydu yörüngelerini de benzer küçük adımlarla hesaplar. | The area under a speed graph is the distance travelled. Computers calculate satellite orbits with similar small steps.
+m: İntegral her zaman pozitiftir. | An integral is always positive. | x ekseninin altında kalan bölgeler negatif sayılır. | Regions below the x-axis count as negative.
+k: İntegral | Sonsuz sayıda ince dilimin toplamı; eğrinin altındaki işaretli alan. | Integral | The sum of infinitely many thin slices; the signed area under a curve.
+q: ∫₀² 3x² dx kaçtır? | What is ∫₀² 3x² dx?
+a: 6
+a*: 8
+a: 12
+x: F(x) = x³, 8 − 0 = 8. | F(x) = x³, 8 − 0 = 8.
+q: Dilim sayısı artınca hata ne olur? | As the number of slices grows, the error…
+a*: Küçülür | shrinks
+a: Büyür | grows
+a: Değişmez | stays the same
+x: Dilimler eğriye daha iyi uyar. | Slices fit the curve better.
+q: Hız–zaman grafiğinin integrali neyi verir? | What does the integral of velocity over time give?
+a: İvmeyi | Acceleration
+a*: Yer değiştirmeyi | Displacement
+a: Kuvveti | Force
+x: Hız × zaman dilimlerinin toplamıdır. | It adds up slices of velocity × time.

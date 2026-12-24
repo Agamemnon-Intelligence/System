@@ -1,0 +1,278 @@
+@orbits dunya 3
+t: Yörüngeler | Orbits
+d: Gezegeni fırlat: daire, elips ya da kaçış. | Launch a planet: circle, ellipse or escape.
+i: Kütle çekimi gezegeni yıldıza doğru çeker. Gezegenin yana doğru hızı ise onu ileri taşır. İkisi birleşince gezegen sürekli düşer ama yıldızı hep ıskalar: yörünge budur. | Gravity pulls a planet towards its star while its sideways speed carries it on. Together, the planet keeps falling but always misses the star: that is an orbit.
+i: Yörüngeler elipstir. Gezegen yıldıza yakınken hızlı, uzakken yavaştır; yıldızla arasındaki çizgi eşit sürede eşit alan tarar. | Orbits are ellipses. A planet is fast near the star and slow far away; the line joining them sweeps equal areas in equal times.
+f: F = G · M · m / r² | Newton’un kütle çekim yasası | Newton’s law of gravitation
+f: T² ∝ a³ | Kepler’in üçüncü yasası | Kepler’s third law
+e: Hızı 0,7 yap ve gezegenin nerede hızlandığını izle. | Set the speed to 0.7 and watch where the planet speeds up.
+e: Gezegenin geri dönmediği en küçük hızı bul. | Find the smallest speed at which the planet never returns.
+e: Taranan alanları aç: dilimler neden farklı biçimde? | Turn on swept areas: why do the slices have different shapes?
+l: Uluslararası Uzay İstasyonu Dünya’nın çevresinde saatte yaklaşık 28.000 km hızla döner. Astronotlar sürekli düştükleri için ağırlıksız hisseder. | The International Space Station orbits at about 28,000 km/h. Astronauts feel weightless because they are constantly falling.
+m: Uzayda yer çekimi yoktur. | There is no gravity in space. | İstasyonun yüksekliğinde yer çekimi yerdekinin yaklaşık %90’ıdır. | At the station’s height gravity is about 90% as strong as on the ground.
+k: Elips | Gezegen yörüngelerinin basık çember biçimi. | Ellipse | The stretched-circle shape of planetary orbits.
+k: Astronomik birim | Dünya–Güneş ortalama uzaklığı, yaklaşık 150 milyon km. | Astronomical unit | The average Earth–Sun distance, about 150 million km.
+q: Gezegen yörüngesinin neresinde en hızlıdır? | Where on its orbit is a planet fastest?
+a*: Yıldıza en yakınken | Closest to the star
+a: Yıldıza en uzakken | Farthest from the star
+a: Hızı hep aynıdır | Its speed never changes
+x: Yakında potansiyel enerji azalır, kinetik enerji artar. | Close in, potential energy is lower and kinetic energy higher.
+q: Uzaklık 2 katına çıkarsa çekim kuvveti ne olur? | If the distance doubles, the gravitational force…
+a: Yarıya iner | halves
+a*: Dörtte birine iner | falls to a quarter
+a: Değişmez | does not change
+x: Uzaklığın karesiyle ters orantılı. | Inversely proportional to distance squared.
+q: Güneş bir anda yok olsaydı Dünya ne yapardı? | If the Sun suddenly vanished, the Earth would…
+a: Durur | stop
+a: Aynı çemberde dönmeye devam eder | keep circling
+a*: Teğet boyunca düz gider | move off in a straight line
+x: Çeken kuvvet kalmazsa hareket düz sürer (etki yaklaşık 8 dakika sonra ulaşır). | With no pull, motion continues straight (the effect arrives after about 8 minutes).
+@seasons dunya 23 w
+t: Mevsimler | The Seasons
+d: Eksen eğikliğini değiştir, gündüzün uzayıp kısalmasını izle. | Change Earth’s tilt and watch days grow and shrink.
+i: Dünya’nın dönme ekseni yaklaşık 23,5° eğiktir ve yıl boyunca hep aynı yöne bakar. Bu yüzden yılın bir yarısında kuzey, öteki yarısında güney yarım küre Güneş’e dönüktür. | Earth’s axis is tilted about 23.5° and points the same way all year. So for half the year the north leans towards the Sun, and for the other half the south does.
+i: Güneş’e dönük yarım kürede ışık daha dik gelir ve gündüzler uzar: yaz. Diğerinde ışık eğik gelir, aynı enerji geniş alana yayılır: kış. | In the hemisphere leaning towards the Sun, light arrives more directly and days are longer: summer. In the other, slanted light spreads over a larger area: winter.
+e: Türkiye’nin enlemi yaklaşık 39°. En uzun ve en kısa gündüzü bul. | Turkey lies near latitude 39°. Find its longest and shortest day.
+e: Eğikliği 0 yap. Yılın günleri arasında fark kaldı mı? | Set the tilt to 0. Is any day different from another?
+e: Enlemi 70° yap ve haziranla aralığı karşılaştır. | Set latitude to 70° and compare June with December.
+l: Güneş panelleri bu yüzden bulunulan enleme göre eğimli yerleştirilir. | This is why solar panels are tilted to suit the latitude.
+m: Yazın Dünya Güneş’e daha yakındır. | Earth is closer to the Sun in summer. | Dünya Güneş’e en çok ocak başında yaklaşır; o sırada kuzeyde kıştır. | Earth is closest in early January, when it is winter in the north.
+k: Ekinoks | Gece ile gündüzün neredeyse eşit olduğu gün (21 Mart, 23 Eylül dolayı). | Equinox | A day when day and night are almost equal (around 21 March and 23 September).
+k: Gündönümü | Gündüzün en uzun ya da en kısa olduğu gün (21 Haziran, 21 Aralık dolayı). | Solstice | The day with the longest or shortest daylight (around 21 June and 21 December).
+q: Mevsimlerin nedeni nedir? | What causes the seasons?
+a: Güneş’e uzaklık | Distance from the Sun
+a*: Eksen eğikliği ve Güneş çevresindeki dolanma | Axial tilt and the orbit around the Sun
+a: Ay’ın hareketi | The Moon’s motion
+x: Eğiklik ışığın geliş açısını değiştirir. | Tilt changes the angle of sunlight.
+q: Kuzeyde yaz iken güneyde hangi mevsimdir? | When it is summer in the north, what is it in the south?
+a*: Kış | Winter
+a: Yaz | Summer
+a: İlkbahar | Spring
+x: Yarım kürelerin durumu terstir. | The hemispheres are opposite.
+q: Güneş ışınları 21 Haziran’da nereye dik gelir? | Where is the Sun overhead on 21 June?
+a: Ekvator’a | The Equator
+a*: Yengeç Dönencesi’ne | The Tropic of Cancer
+a: Oğlak Dönencesi’ne | The Tropic of Capricorn
+x: 23,5° kuzey enlemi. | Latitude 23.5° north.
+@moon-phases dunya 12
+t: Ay’ın Evreleri | Phases of the Moon
+d: Ay’ı yörüngesinde sürükle, gökyüzündeki görünüşünü izle. | Drag the Moon around its orbit and see how it looks from Earth.
+i: Ay kendi ışığını üretmez, Güneş ışığını yansıtır. Ay’ın bir yarısı neredeyse her zaman aydınlıktır. Dünya çevresinde dolandıkça bu aydınlık yarının farklı bölümlerini görürüz. | The Moon makes no light of its own; it reflects sunlight. Half of it is almost always lit. As it orbits, we see different amounts of that lit half.
+i: İki yeni ay arasında yaklaşık 29,5 gün geçer. Kuzey yarım kürede büyüyen ayın sağ tarafı, küçülen ayın sol tarafı aydınlıktır. | There are about 29.5 days between new moons. Seen from the northern hemisphere, a waxing Moon is lit on the right and a waning Moon on the left.
+e: Dolunayda Güneş, Dünya ve Ay nasıl sıralanıyor? | How are the Sun, Earth and Moon lined up at full moon?
+e: İlk dördünü bul. Aydınlık oran yüzde kaç? | Find the first quarter. What percentage is lit?
+e: Bu gece Ay’a bak ve aynı evreyi burada oluştur. | Look at the Moon tonight and recreate its phase here.
+l: Dolunay ve yeni ayda Güneş ile Ay’ın çekimi birleşir, gelgitler büyür. | At full and new moon the pulls of the Sun and Moon combine and tides are larger.
+m: Evreler Dünya’nın gölgesinden oluşur. | Phases are caused by Earth’s shadow. | Dünya’nın gölgesi Ay’a yalnızca Ay tutulmasında düşer. | Earth’s shadow falls on the Moon only during a lunar eclipse.
+k: Dolunay | Ay’ın aydınlık yüzünün tamamının göründüğü evre. | Full moon | The phase when the whole lit side is visible.
+q: Yeni ayda Ay nerededir? | Where is the Moon at new moon?
+a*: Güneş ile Dünya arasında | Between the Sun and Earth
+a: Dünya’nın arkasında | Behind the Earth
+a: Güneş’in arkasında | Behind the Sun
+x: Aydınlık yüzü bize dönük değildir. | Its lit side faces away from us.
+q: Dolunaydan yaklaşık kaç gün sonra yeni ay olur? | About how many days after full moon is new moon?
+a: 7
+a*: 15
+a: 30
+x: Tam döngünün yarısı: 29,5 ÷ 2. | Half the cycle: 29.5 ÷ 2.
+q: Ay neden parlar? | Why does the Moon shine?
+a: İçi yandığı için | It burns inside
+a*: Güneş ışığını yansıttığı için | It reflects sunlight
+a: Dünya’dan ışık aldığı için | Light from Earth
+x: Ay bir ışık kaynağı değildir. | The Moon is not a light source.
+@greenhouse dunya 23
+t: Sera Etkisi | The Greenhouse Effect
+d: CO₂ miktarını değiştir, Dünya’nın sıcaklığını izle. | Change the CO₂ and watch Earth’s temperature.
+i: Güneş ışığı atmosferden geçip yeri ısıtır. Isınan yer kızılötesi ışınım yayar. Sera gazları bunun bir bölümünü soğurup her yöne, dolayısıyla yere de geri yayar. | Sunlight passes through the air and warms the ground. The warm ground gives off infrared. Greenhouse gases absorb part of it and re-emit it in all directions, including back down.
+i: Bu doğal etki olmasaydı Dünya donardı. Sorun, fosil yakıtlarla atmosfere eklenen CO₂’nin etkiyi güçlendirmesidir. Bu model basittir: CO₂ her ikiye katlandığında yaklaşık 3 °C ısınma kabul eder. | Without this natural effect Earth would freeze. The problem is that CO₂ from fossil fuels strengthens it. This model is simple: it assumes about 3 °C of warming for each doubling of CO₂.
+e: Sera gazlarını kaldır. Sıcaklık kaça düşüyor? | Remove the greenhouse gases. How low does it go?
+e: 280 ppm’den 560 ppm’e çık. Sıcaklık ne kadar arttı? | Go from 280 to 560 ppm. How much does it warm?
+e: Buzullar erirse yansıma azalır. Yansımayı 30’dan 27’ye indir. | Melting ice reflects less. Lower the reflection from 30 to 27.
+l: Yaz günü camları kapalı arabanın içi hızla ısınır. Neden kısmen farklıdır: arabada asıl etken sıcak havanın dışarı çıkamamasıdır. | A closed car heats up fast in summer. The cause is partly different: there, warm air mainly cannot escape.
+m: Küresel ısınmanın nedeni ozon tabakasının delinmesidir. | Global warming is caused by the hole in the ozone layer. | İkisi ayrı sorundur. Ozon morötesi ışınları tutar; ısınmanın ana nedeni sera gazlarıdır. | They are separate problems. Ozone blocks ultraviolet; greenhouse gases are the main cause of warming.
+k: Sera gazı | Kızılötesi ışınımı soğuran gaz: su buharı, CO₂, metan gibi. | Greenhouse gas | A gas that absorbs infrared, such as water vapour, CO₂ or methane.
+k: Albedo | Bir yüzeyin gelen ışığı yansıtma oranı. | Albedo | The fraction of light a surface reflects.
+q: Sera gazları en çok hangi ışınımı soğurur? | Which radiation do greenhouse gases mostly absorb?
+a: Görünür ışık | Visible light
+a*: Kızılötesi | Infrared
+a: Radyo dalgaları | Radio waves
+x: Yerden yayılan ısı kızılötesidir. | The heat given off by the ground is infrared.
+q: Sera etkisi hiç olmasaydı Dünya’nın ortalaması yaklaşık kaç °C olurdu? | With no greenhouse effect, Earth’s average would be about…
+a*: −18 °C
+a: 0 °C
+a: 15 °C
+x: Bugünkü ortalamadan yaklaşık 33 °C soğuk. | About 33 °C colder than today.
+q: Hangisi atmosfere en çok ek CO₂ salar? | Which adds the most extra CO₂ to the air?
+a: Yanardağlar | Volcanoes
+a*: Fosil yakıtlar | Fossil fuels
+a: Ağaç dikmek | Planting trees
+x: İnsan kaynaklı salım yanardağlarınkinden çok daha büyüktür. | Human emissions are far larger than those of volcanoes.
+@earthquake dunya 23 w
+t: Depremin Merkezini Bul | Find the Epicentre
+d: Üç istasyonun kaydından depremin yerini bul. | Locate an earthquake from three station records.
+i: Fay kırılınca iki tür dalga yayılır. P dalgası hızlıdır ve istasyona önce varır. S dalgası daha yavaştır ama genellikle daha çok sarsar. | When a fault slips, two kinds of wave spread out. P waves are fast and arrive first. S waves are slower but usually shake more.
+i: İki dalga arasındaki süre uzaklığı verir. Tek istasyon yalnızca bir çember çizebilir; üç istasyonun çemberleri merkez üssünde kesişir. | The gap between them gives the distance. One station can only draw a circle; three circles cross at the epicentre.
+f: d ≈ 8,4 km/s · (tₛ − tₚ) | Bu modelde uzaklık (P 6 km/s, S 3,5 km/s) | Distance in this model (P 6 km/s, S 3.5 km/s)
+e: Hangi istasyon depreme en yakın? Kayıtlardan anla. | Which station is nearest? Tell from the records.
+e: Çemberleri açmadan merkezi tahmin et, sonra kontrol et. | Guess the epicentre without circles, then check.
+e: Çemberleri aç ve hatanı 5 km’nin altına indir. | Turn on the circles and get your error below 5 km.
+l: Erken uyarı sistemleri hızlı P dalgasını algılar ve S dalgası gelmeden birkaç saniye kazandırır. Sarsıntı sırasında: çök, kapan, tutun. | Early-warning systems detect the fast P wave and gain a few seconds before the S wave. During shaking: drop, cover, hold on.
+m: Bilim insanları depremin gününü önceden bilebilir. | Scientists can predict the day of an earthquake. | Hangi bölgede hangi büyüklükte deprem beklendiği hesaplanır ama gün ve saat bilinemez. En etkili korunma sağlam binadır. | They can estimate how likely earthquakes are in a region, not the day or hour. Strong buildings are the best protection.
+k: Merkez üssü | Depremin başladığı noktanın yeryüzündeki izdüşümü. | Epicentre | The point on the surface directly above where an earthquake starts.
+k: Büyüklük | Depremde açığa çıkan enerjinin ölçüsü; şiddet ise belirli bir yerdeki etkisidir. | Magnitude | A measure of the energy released; intensity is the effect at a place.
+q: İstasyona önce hangi dalga ulaşır? | Which wave arrives first?
+a*: P
+a: S
+a: Aynı anda | Both together
+x: P dalgası daha hızlıdır. | P waves are faster.
+q: Merkez üssünü bulmak için en az kaç istasyon gerekir? | How many stations are needed at least to find the epicentre?
+a: 1
+a: 2
+a*: 3
+x: İki çember iki noktada kesişebilir, üçüncüsü doğru olanı seçer. | Two circles can cross at two points; the third picks the right one.
+q: S−P süresi uzunsa deprem… | A long S−P gap means the earthquake is…
+a: yakındır | near
+a*: uzaktır | far away
+a: küçüktür | small
+x: Yol uzadıkça hızlı dalga arayı açar. | Over a longer path the faster wave gets further ahead.
+@fractions matematik 12
+t: Kesirler | Fractions
+d: Kesirleri gör, karşılaştır, topla, çarp. | See, compare, add and multiply fractions.
+i: Kesir, bir bütünün eş parçalarını anlatır. Alttaki sayı (payda) bütünün kaç parçaya bölündüğünü, üstteki (pay) kaç parça alındığını söyler. | A fraction describes equal parts of a whole. The bottom number (denominator) says how many parts there are, the top (numerator) how many are taken.
+i: Toplamak için parçalar aynı boyda olmalıdır, bu yüzden paydalar eşitlenir. Çarpmada buna gerek yoktur: pay ile pay, payda ile payda çarpılır. | To add, the parts must be the same size, so we make the denominators equal. Multiplying does not need that: multiply top by top and bottom by bottom.
+f: a/b + c/d = (a·d + c·b) / (b·d) | Toplama | Addition
+f: a/b × c/d = (a·c) / (b·d) | Çarpma | Multiplication
+e: 1/2’ye eşit dört farklı kesir bul. | Find four different fractions equal to 1/2.
+e: 3/8 mi büyük, 2/5 mi? Önce tahmin et. | Which is larger, 3/8 or 2/5? Guess first.
+e: 1/2 × 1/2 neden 1/2’den küçük? Resme bak. | Why is 1/2 × 1/2 smaller than 1/2? Look at the picture.
+l: Tarifi iki kişi yerine üç kişiye göre yaparken her malzemeyi 3/2 ile çarparsın. | To change a recipe from two people to three, multiply every ingredient by 3/2.
+m: Payda büyükse kesir büyüktür. | A bigger denominator means a bigger fraction. | Payları eşit kesirlerde tam tersidir: 1/8, 1/4’ten küçüktür. | With equal numerators it is the opposite: 1/8 is smaller than 1/4.
+k: Pay | Kesrin üstündeki, alınan parça sayısı. | Numerator | The top number: how many parts are taken.
+k: Payda | Kesrin altındaki, toplam eş parça sayısı. | Denominator | The bottom number: how many equal parts there are.
+q: 1/3 + 1/6 = ? | 1/3 + 1/6 = ?
+a: 2/9
+a*: 1/2
+a: 1/9
+x: 2/6 + 1/6 = 3/6 = 1/2. | 2/6 + 1/6 = 3/6 = 1/2.
+q: Hangisi en büyüktür? | Which is largest?
+a: 1/4
+a*: 2/3
+a: 3/8
+x: 24’lük paydayla 6, 16 ve 9. | Over 24: 6, 16 and 9.
+q: 12’nin 3/4’ü kaçtır? | What is 3/4 of 12?
+a*: 9
+a: 8
+a: 16
+x: 12 ÷ 4 × 3 = 9. | 12 ÷ 4 × 3 = 9.
+@pythagoras matematik 23
+t: Pisagor Teoremi | Pythagorean Theorem
+d: Kareleri karşılaştır, sonra parçaları oynatarak ispatı gör. | Compare the squares, then watch the pieces prove it.
+i: Dik üçgende dik açının karşısındaki en uzun kenara hipotenüs denir. Dik kenarların üzerine çizilen iki karenin alanları toplamı, hipotenüsün üzerindeki karenin alanına eşittir. | In a right triangle the longest side, opposite the right angle, is the hypotenuse. The squares on the two short sides together have the same area as the square on the hypotenuse.
+i: İspatta dört eş üçgen büyük bir karenin içinde yer değiştirir. Boş kalan alan önce c², sonra a² + b² olur. Üçgenler ve büyük kare değişmediği için iki boşluk eşittir. | In the proof, four equal triangles move inside a big square. The empty space is first c², then a² + b². The triangles and big square do not change, so the two are equal.
+f: a² + b² = c² | Yalnızca dik üçgenlerde | Right triangles only
+e: 3 ve 4’ü seç. Hipotenüs tam sayı mı? | Choose 3 and 4. Is the hypotenuse a whole number?
+e: a = b yap. c, a’nın kaç katı? | Make a = b. How many times a is c?
+e: “Parçalarla ispat”ı izle ve kendi cümlenle anlat. | Watch “Proof with pieces” and explain it in your own words.
+l: Ustalar köşenin dik olduğunu 3-4-5 kuralıyla kontrol eder: 3 m ve 4 m ölçülür, çapraz 5 m olmalıdır. | Builders check right angles with the 3-4-5 rule: measure 3 m and 4 m, and the diagonal must be 5 m.
+m: Teorem bütün üçgenlerde geçerlidir. | The theorem works for every triangle. | Yalnızca dik üçgenlerde geçerlidir. Diğerleri için kosinüs teoremi kullanılır. | It works only for right triangles. Others need the law of cosines.
+k: Hipotenüs | Dik açının karşısındaki kenar. | Hypotenuse | The side opposite the right angle.
+q: Dik kenarları 5 ve 12 olan üçgenin hipotenüsü kaçtır? | A right triangle has legs 5 and 12. The hypotenuse is…
+a: 17
+a*: 13
+a: 15
+x: 25 + 144 = 169 = 13². | 25 + 144 = 169 = 13².
+q: Hangisi dik üçgenin kenarları olabilir? | Which could be the sides of a right triangle?
+a: 4, 5, 6
+a: 5, 5, 5
+a*: 6, 8, 10
+x: 36 + 64 = 100. | 36 + 64 = 100.
+q: Hipotenüs 10, bir dik kenar 6 ise öteki kaçtır? | The hypotenuse is 10 and one leg is 6. The other leg is…
+a: 4
+a*: 8
+a: 16
+x: 100 − 36 = 64 = 8². | 100 − 36 = 64 = 8².
+@functions matematik 23
+t: Fonksiyon Grafikleri | Graphing Functions
+d: a, b ve c’yi değiştir, grafiğin nasıl oynadığını gör. | Change a, b and c and see how the graph moves.
+i: Fonksiyon, her x değerine tek bir y değeri eşleyen kuraldır. Bütün (x; y) noktalarını işaretlersen grafiği elde edersin. | A function is a rule that gives exactly one y for each x. Plot all the (x; y) points and you get its graph.
+i: Doğrunun eğimi her yerde aynıdır, parabolün eğimi ise noktadan noktaya değişir. Bir noktadaki eğim, o noktadaki teğetin eğimidir: türevin temel fikri budur. | A line has the same slope everywhere, while a parabola’s slope changes from point to point. The slope at a point is that of its tangent: the basic idea of the derivative.
+f: y = ax² + bx + c | Parabol; tepe noktası x = −b / 2a | Parabola; vertex at x = −b / 2a
+f: x = (−b ± √(b² − 4ac)) / 2a | İkinci derece denklemin kökleri | Roots of a quadratic equation
+e: Parabolün hiç kökü olmayacak şekilde c’yi ayarla. | Set c so that the parabola has no roots.
+e: Teğeti aç ve eğimin 0 olduğu noktayı bul. | Turn on the tangent and find where the slope is 0.
+e: Sinüste b’yi 2 yap. Periyot ne oldu? | For sine, set b to 2. What happens to the period?
+l: Çanak antenler parabol biçimindedir: gelen bütün sinyaller tek noktada, odakta toplanır. | Satellite dishes are parabolic: all incoming signals meet at one point, the focus.
+m: a büyüdükçe parabolün kolları açılır. | A larger a makes the parabola wider. | Tersine daralır. a sıfıra yaklaştıkça kollar açılır. | It gets narrower. The arms open as a approaches zero.
+k: Kök | Fonksiyonun sıfır olduğu x değeri. | Root | A value of x where the function is zero.
+k: Eğim | y’deki değişimin x’teki değişime oranı. | Slope | The change in y divided by the change in x.
+q: y = 2x + 3 doğrusunun eğimi kaçtır? | What is the slope of y = 2x + 3?
+a*: 2
+a: 3
+a: 5
+x: Eğim x’in katsayısıdır. | The slope is the coefficient of x.
+q: b² − 4ac < 0 ise parabolün kaç gerçek kökü vardır? | If b² − 4ac < 0, how many real roots are there?
+a: 2
+a: 1
+a*: 0
+x: Negatif sayının gerçek karekökü yoktur. | A negative number has no real square root.
+q: y = x² − 4x + 1 parabolünün tepe noktası hangi x’tedir? | At which x is the vertex of y = x² − 4x + 1?
+a: −4
+a*: 2
+a: 4
+x: −b/2a = 4/2 = 2. | −b/2a = 4/2 = 2.
+@unit-circle matematik 3 w
+t: Birim Çember | The Unit Circle
+d: Açıyı çevir, sinüs ve kosinüsün nereden geldiğini gör. | Turn the angle and see where sine and cosine come from.
+i: Birim çemberin yarıçapı 1’dir. Üzerindeki noktanın yatay koordinatı açının kosinüsü, düşey koordinatı sinüsüdür. | The unit circle has radius 1. The horizontal coordinate of a point on it is the cosine of the angle, and the vertical one is the sine.
+i: Nokta çember üzerinde döndükçe yüksekliği dalga gibi değişir. Sinüs grafiği bu dönüşün açılmış hâlidir ve her 360°’de tekrarlanır. | As the point goes round, its height changes like a wave. The sine graph is that rotation unrolled, repeating every 360°.
+f: sin²θ + cos²θ = 1 | Pisagor teoreminin sonucu | From the Pythagorean theorem
+f: tanθ = sinθ / cosθ | cosθ ≠ 0 iken | When cosθ ≠ 0
+e: Sinüs ve kosinüsün eşit olduğu iki açıyı bul. | Find two angles where sine and cosine are equal.
+e: Tanjantı seç ve 90° yakınında ne olduğuna bak. | Choose tangent and look near 90°.
+e: sin(30°) ile sin(150°)’yi karşılaştır. | Compare sin(30°) and sin(150°).
+l: Prizdeki elektrik sinüs dalgası biçimindedir ve Türkiye’de saniyede 50 kez tekrarlanır. | Mains electricity is a sine wave, repeating 50 times a second in Turkey and much of the world.
+m: Sinüs yalnızca dik üçgenlerde anlamlıdır. | Sine only makes sense in right triangles. | Birim çember sayesinde 90°’den büyük ve negatif açıların da sinüsü vardır. | The unit circle gives a sine to angles above 90° and to negative ones too.
+k: Radyan | Yarıçap uzunluğundaki yayı gören açı; 180° = π radyan. | Radian | The angle whose arc is as long as the radius; 180° = π radians.
+q: cos(180°) kaçtır? | What is cos(180°)?
+a: 0
+a: 1
+a*: −1
+x: Nokta (−1; 0) konumundadır. | The point is at (−1; 0).
+q: Hangi bölgede sinüs pozitif, kosinüs negatiftir? | In which quadrant is sine positive and cosine negative?
+a: 1
+a*: 2
+a: 4
+x: 90° ile 180° arası. | Between 90° and 180°.
+q: 90° kaç radyandır? | What is 90° in radians?
+a*: π/2
+a: π
+a: 2π
+x: 180° = π. | 180° = π.
+@probability matematik 23
+t: Olasılık: Galton Tahtası | Probability: Galton Board
+d: Bilyeleri düşür, rastgelelikten düzen çıkışını izle. | Drop balls and watch order emerge from chance.
+i: Her top her çivide sağa ya da sola gider. Tek bir topun nereye düşeceğini bilemeyiz. Ama çok sayıda top hep aynı çan biçimini oluşturur. | At each peg a ball goes left or right. We cannot know where one ball will land, yet many balls always form the same bell shape.
+i: Ortadaki kutulara ulaşmanın çok sayıda yolu, kenardakilere ulaşmanın ise tek yolu vardır. Bu yüzden orta daha çok dolar. | There are many paths to the middle bins but only one to each edge. That is why the middle fills up most.
+f: P(k) = C(n, k) · pᵏ · (1 − p)ⁿ⁻ᵏ | Binom olasılığı | Binomial probability
+e: 20 topla ve 5000 topla oluşan şekilleri karşılaştır. | Compare the shape after 20 balls and after 5000.
+e: Sağa gitme olasılığını %70 yap. Tepe nereye kaydı? | Set the chance of going right to 70%. Where does the peak move?
+e: 2 sıra çivi seç. Oran 1:2:1 oluyor mu? | Choose 2 rows. Do you get a 1:2:1 ratio?
+l: Boy uzunlukları ve ölçüm hataları da benzer bir çan eğrisi verir; çünkü birçok küçük, rastgele etki üst üste binmiştir. | Heights and measurement errors give a similar bell curve, because many small random effects add up.
+m: Art arda beş kez yazı geldiyse sıradaki tura olmalıdır. | After five heads in a row, tails is due. | Paranın hafızası yoktur; olasılık yine %50’dir. | A coin has no memory; the chance is still 50%.
+k: Büyük sayılar yasası | Deneme arttıkça oranın beklenen değere yaklaşması. | Law of large numbers | With more trials, results approach the expected value.
+k: Normal dağılım | Ortalama çevresinde toplanan çan biçimli dağılım. | Normal distribution | A bell-shaped distribution centred on the average.
+q: İki zar atınca en olası toplam kaçtır? | What is the most likely total of two dice?
+a: 6
+a*: 7
+a: 12
+x: 7’yi veren 6 farklı durum vardır. | Six combinations give 7.
+q: Bir para 3 kez atılınca hepsinin yazı gelme olasılığı nedir? | What is the chance of three heads in three tosses?
+a: 1/3
+a: 1/6
+a*: 1/8
+x: ½ × ½ × ½ = 1/8. | ½ × ½ × ½ = 1/8.
+q: Deneme sayısı artınca ne olur? | What happens as you do more trials?
+a*: Oranlar beklenen değere yaklaşır | Ratios approach the expected value
+a: Her sonuç eşit çıkar | Every result comes out equal
+a: Olasılık değişir | The probability changes
+x: Büyük sayılar yasası. | The law of large numbers.

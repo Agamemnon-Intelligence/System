@@ -1,0 +1,668 @@
+@motion-graphs fizik 23 w
+t: Hareket Grafikleri | Motion Graphs
+d: Bir arabayı hareket ettir, konum, hız ve ivme grafiklerini aynı anda izle. | Move a car and watch its position, velocity and acceleration graphs together.
+i: Konum bir cismin nerede olduğunu, hız konumun ne kadar çabuk değiştiğini, ivme ise hızın ne kadar çabuk değiştiğini söyler. Üçü de yönlüdür: eksi hız, geriye doğru hareket demektir. | Position tells where an object is, velocity how quickly its position changes, and acceleration how quickly its velocity changes. All three have direction: a negative velocity means moving backwards.
+i: Grafikler birbirine bağlıdır. Konum grafiğinin eğimi hızı, hız grafiğinin eğimi ivmeyi verir. Hız grafiğinin altında kalan alan ise yer değiştirmedir. | The graphs are linked. The slope of the position graph is velocity, and the slope of the velocity graph is acceleration. The area under the velocity graph is displacement.
+f: x = x₀ + v₀t + ½at² | Sabit ivmeli harekette konum | Position under constant acceleration
+f: v = v₀ + at | Sabit ivmeli harekette hız | Velocity under constant acceleration
+e: “Sabit hızla git” düğmesine bas. Konum grafiği neden düz bir doğru? | Press “Constant velocity”. Why is the position graph a straight line?
+e: “Fren yap”ı dene ve arabanın hangi anda durup geri döndüğünü hız grafiğinden bul. | Try “Brake” and use the velocity graph to find when the car stops and turns back.
+e: İlk hızı −10, ivmeyi +2 yap. Araba başladığı yere kaç saniyede döner? | Set the velocity to −10 and the acceleration to +2. How long until the car returns to its start?
+l: Telefonundaki ivmeölçer, ivmeyi ölçerek adımlarını sayar ve ekranı çevirir. | The accelerometer in your phone measures acceleration to count steps and rotate the screen.
+m: Hız sıfırsa ivme de sıfırdır. | If velocity is zero, acceleration is zero too. | Yukarı atılan top en tepede bir an durur ama ivmesi hâlâ 9,81 m/s²’dir. Yoksa havada asılı kalırdı. | A ball thrown upward stops for a moment at the top, yet its acceleration is still 9.81 m/s². Otherwise it would hang in the air.
+k: İvme | Hızın birim zamandaki değişimi, birimi m/s². | Acceleration | Change of velocity per unit time, in m/s².
+k: Yer değiştirme | Son konum ile ilk konum arasındaki yönlü fark. | Displacement | The directed difference between final and initial position.
+q: Konum–zaman grafiğinin eğimi neyi verir? | What does the slope of a position–time graph give?
+a*: Hızı | Velocity
+a: İvmeyi | Acceleration
+a: Alınan yolu | Distance travelled
+x: Eğim, konum değişiminin zamana oranıdır; bu da hızdır. | Slope is change in position divided by time, which is velocity.
+q: Duran bir araba 2 m/s² ivmeyle 5 s hızlanırsa hızı kaç olur? | A car at rest accelerates at 2 m/s² for 5 s. What is its velocity?
+a: 2,5 m/s | 2.5 m/s
+a*: 10 m/s
+a: 25 m/s
+x: v = v₀ + at = 0 + 2 × 5 = 10 m/s. | v = v₀ + at = 0 + 2 × 5 = 10 m/s.
+q: Hız–zaman grafiğinin altındaki alan neyi verir? | What does the area under a velocity–time graph give?
+a: İvmeyi | Acceleration
+a: Kuvveti | Force
+a*: Yer değiştirmeyi | Displacement
+x: Hız × zaman = yer değiştirme. | Velocity × time = displacement.
+@free-fall fizik 23
+t: Serbest Düşme | Free Fall
+d: Tüy mü önce düşer, bowling topu mu? Havayı kaldır ve gör. | Which lands first, a feather or a bowling ball? Remove the air and see.
+i: Yalnızca yer çekiminin etkisindeki cisme serbest düşüyor deriz. Dünya’da hızı her saniye yaklaşık 9,81 m/s artar ve bu değer kütleye bağlı değildir. | An object acted on only by gravity is in free fall. On Earth its speed grows by about 9.81 m/s every second, whatever its mass.
+i: Havada durum değişir. Hava direnci hızla büyür ve sonunda ağırlığa eşit olur. O andan sonra cisim sabit hızla, yani limit hızla düşer. Tüyün ağırlığı çok az olduğu için limit hıza hemen ulaşır. | Air changes things. Air resistance grows with speed until it equals the weight. From then on the object falls at constant speed, its terminal velocity. A feather weighs so little that it reaches this almost at once.
+f: h = ½gt² | Havasız ortamda t saniyede düşülen yükseklik | Height fallen in t seconds without air
+f: v = √(2gh) | Havasız ortamda yere çarpma hızı | Impact speed without air
+e: Bowling topu ile tüyü önce havalı, sonra havasız ortamda bırak. | Drop the bowling ball and the feather with air, then without air.
+e: Paraşütçüyü 100 m’den bırak. Hız grafiği nerede düzleşiyor? | Drop the parachutist from 100 m. Where does the speed graph flatten?
+e: Aynı deneyi Ay’da yap. Süre kaç kat uzadı? | Repeat on the Moon. How many times longer does it take?
+l: 1971’de astronot David Scott Ay’da çekiç ve tüyü aynı anda bıraktı; ikisi birlikte yere değdi. | In 1971 astronaut David Scott dropped a hammer and a feather together on the Moon; both landed at the same time.
+m: Ağır cisimler her zaman daha hızlı düşer. | Heavy objects always fall faster. | Ağır cisme daha büyük kuvvet etki eder ama onu hızlandırmak da aynı oranda zordur. Farkı kütle değil, hava direnci yaratır. | A heavier object feels a bigger force but is harder to accelerate by the same factor. Air resistance, not mass, makes the difference.
+k: Limit hız | Hava direncinin ağırlığa eşitlendiği sabit düşme hızı. | Terminal velocity | The constant falling speed reached when air resistance equals weight.
+q: Havasız ortamda 1 kg ve 10 kg’lık iki cisim aynı yükseklikten bırakılıyor. Hangisi önce düşer? | Without air, a 1 kg and a 10 kg object are dropped from the same height. Which lands first?
+a: 10 kg’lık olan | The 10 kg one
+a: 1 kg’lık olan | The 1 kg one
+a*: Aynı anda düşerler | They land together
+x: Serbest düşme ivmesi kütleye bağlı değildir. | Free-fall acceleration does not depend on mass.
+q: Limit hızla düşen bir cisme etki eden net kuvvet nedir? | What is the net force on an object falling at terminal velocity?
+a*: Sıfır | Zero
+a: Ağırlığı kadar, aşağı | Equal to its weight, downward
+a: Ağırlığının iki katı | Twice its weight
+x: Hız sabitse ivme sıfırdır, öyleyse net kuvvet de sıfırdır. | Constant velocity means zero acceleration, so the net force is zero.
+q: Dünya’da bırakılan bir cismin hızı 3 s sonra yaklaşık kaçtır (hava yok)? | About how fast is an object 3 s after being dropped on Earth (no air)?
+a: 3 m/s
+a: 10 m/s
+a*: 29 m/s
+x: v = gt = 9,81 × 3 ≈ 29 m/s. | v = gt = 9.81 × 3 ≈ 29 m/s.
+@projectile fizik 23 w
+t: Eğik Atış | Projectile Motion
+d: Açıyı ve hızı ayarla, topu fırlat, hedefi vur. | Set the angle and speed, launch the ball, hit the target.
+i: Havaya atılan top aynı anda iki hareket yapar: yatayda sabit hızla ilerler, düşeyde yer çekimiyle yavaşlar, durur ve düşer. İkisi birleşince parabol biçiminde bir yol oluşur. | A ball in the air makes two motions at once: it moves sideways at constant speed while gravity slows it, stops it and pulls it down. Together they make a parabola.
+i: Hava direnci yoksa ve atış yerle aynı seviyedeyse en uzağa 45° ile gidilir. Toplamı 90° olan iki açı (30° ve 60° gibi) aynı menzili verir. | Without air resistance and on level ground, 45° goes farthest. Two angles that add up to 90° (such as 30° and 60°) give the same range.
+f: R = v² · sin(2θ) / g | Yatay zeminde menzil | Range on level ground
+f: h = (v · sinθ)² / 2g | En yüksek nokta | Greatest height
+e: Aynı hızla 30° ve 60° atış yap. Menzilleri karşılaştır. | Launch at 30° and 60° with the same speed. Compare the ranges.
+e: Hava direncini aç ve en uzağa giden açıyı yeniden ara. | Turn on air resistance and search again for the best angle.
+e: Ay’da aynı atışı yap. Menzil kaç katına çıktı? | Make the same launch on the Moon. How many times farther does it go?
+l: Basketbolda yüksek kavisli atış, topun çembere daha dik gelmesini sağlar ve isabet şansını artırır. | In basketball a high arc makes the ball come down more steeply on the hoop, raising the chance of scoring.
+m: Top ilerlerken onu ileri iten bir kuvvet vardır. | A force keeps pushing the ball forward as it flies. | Top elden çıktıktan sonra (hava direnci dışında) tek kuvvet aşağı doğru yer çekimidir. İleri gitmesi eylemsizliktendir. | Once released, the only force (apart from air resistance) is gravity, pointing down. It keeps moving forward because of inertia.
+k: Menzil | Atış noktasıyla düşme noktası arasındaki yatay uzaklık. | Range | The horizontal distance between launch and landing.
+q: Hava direnci yoksa uçuş boyunca hangisi sabit kalır? | Without air resistance, what stays constant during the flight?
+a*: Yatay hız | Horizontal velocity
+a: Düşey hız | Vertical velocity
+a: Yükseklik | Height
+x: Yatayda kuvvet yoktur, bu yüzden yatay hız değişmez. | There is no horizontal force, so horizontal velocity does not change.
+q: 25° ile atılan topla aynı menzili hangi açı verir? | Which angle gives the same range as 25°?
+a: 45°
+a: 50°
+a*: 65°
+x: Toplamı 90° olan açıların menzilleri eşittir: 90 − 25 = 65. | Angles that add to 90° have equal ranges: 90 − 25 = 65.
+q: En yüksek noktada topun ivmesi nedir? | What is the ball’s acceleration at its highest point?
+a: Sıfır | Zero
+a*: g, aşağı doğru | g, downward
+a: g, yukarı doğru | g, upward
+x: Yer çekimi uçuşun her anında aynıdır. | Gravity acts equally at every moment of the flight.
+@braking-distance fizik 23 w
+t: Fren Mesafesi | Stopping Distance
+d: Hız, yol durumu ve dikkat bir aracın nerede duracağını nasıl değiştirir? | How do speed, road surface and attention change where a car stops?
+i: Sürücü engeli görünce hemen duramaz. Önce tepki süresi geçer ve araç bu sırada aynı hızla gider: tepki yolu. Sonra fren başlar: fren yolu. İkisinin toplamı durma mesafesidir. | A driver cannot stop at once. First comes the reaction time, during which the car travels at full speed: the reaction distance. Then the brakes act: the braking distance. Together they are the stopping distance.
+i: Hareket enerjisi hızın karesiyle arttığı için fren yolu da hızın karesiyle uzar. Islak, karlı ve buzlu yolda sürtünme azalır, yol daha da uzar. | Kinetic energy grows with the square of speed, so braking distance does too. On wet, snowy or icy roads friction is lower and the distance is longer still.
+f: d = v·t + v² / (2μg) | Tepki yolu + fren yolu (v, m/s cinsinden) | Reaction distance + braking distance (v in m/s)
+e: 50 km/sa ile 100 km/sa için fren yollarını karşılaştır. | Compare braking distances at 50 km/h and 100 km/h.
+e: 50 km/sa hızda buzlu yolda kaç metrede duruluyor? | How many metres does it take to stop from 50 km/h on ice?
+e: “Telefona bakan sürücü” düğmesine bas. Araç durabildi mi? | Press “Driver looking at a phone”. Could the car stop?
+l: Okul çevresindeki hız sınırları bu yüzden düşüktür: 30 km/sa ile giden araç çok daha kısa mesafede durur. | This is why speed limits near schools are low: a car at 30 km/h stops in a much shorter distance.
+m: Hız iki katına çıkarsa durma mesafesi de iki katına çıkar. | Double the speed and the stopping distance doubles. | Tepki yolu iki katına, fren yolu dört katına çıkar. | The reaction distance doubles, but the braking distance becomes four times longer.
+k: Tepki süresi | Tehlikeyi görmekle frene basmak arasında geçen süre. | Reaction time | The time between seeing a danger and pressing the brake.
+q: Hız 3 katına çıkarsa fren yolu kaç katına çıkar? | If speed triples, how does the braking distance change?
+a: 3 kat | 3 times
+a: 6 kat | 6 times
+a*: 9 kat | 9 times
+x: Fren yolu hızın karesiyle orantılıdır: 3² = 9. | Braking distance is proportional to speed squared: 3² = 9.
+q: 72 km/sa hızla (20 m/s) giden sürücünün tepki süresi 1 s ise tepki yolu kaç metredir? | At 72 km/h (20 m/s) with a 1 s reaction time, what is the reaction distance?
+a*: 20 m
+a: 72 m
+a: 10 m
+x: Yol = hız × zaman = 20 × 1 = 20 m. | Distance = speed × time = 20 × 1 = 20 m.
+q: Telefona bakmak hangisini doğrudan uzatır? | What does looking at a phone directly increase?
+a: Yolun sürtünmesini | Road friction
+a*: Tepki yolunu | Reaction distance
+a: Aracın kütlesini | The car’s mass
+x: Dikkat dağılınca tepki süresi uzar, araç frensiz daha çok yol gider. | Distraction lengthens reaction time, so the car travels farther before braking.
+@river-crossing fizik 3
+t: Nehirde Bağıl Hareket | River Crossing
+d: Akıntılı nehirde tekneyi tam karşı kıyıya ulaştır. | Steer a boat straight across a river with a current.
+i: Hız, kime göre ölçtüğüne bağlıdır. Teknenin suya göre bir hızı, suyun da kıyıya göre bir hızı vardır. Kıyıdan bakan biri bu iki vektörün toplamını görür. | Velocity depends on who measures it. The boat has a velocity relative to the water, and the water has one relative to the bank. Someone on the bank sees the sum of these two vectors.
+i: Birbirine dik hareketler bağımsızdır. Tekne dümdüz karşıya bakıyorsa geçiş süresini yalnızca teknenin hızı ve nehrin genişliği belirler; akıntı sadece sürükler. | Perpendicular motions are independent. If the boat points straight across, the crossing time depends only on boat speed and river width; the current only carries it sideways.
+f: v = v₁ + v₂ | Vektörel toplam: kıyıya göre hız = teknenin hızı + akıntının hızı | Vector sum: velocity over the ground = boat velocity + current velocity
+e: Yön 0° iken akıntıyı 0’dan 6’ya çıkar. Geçiş süresi değişiyor mu? | With direction 0°, raise the current from 0 to 6. Does the crossing time change?
+e: Tekne 4 m/s, akıntı 2 m/s iken tam karşıya varacak açıyı bul. | With the boat at 4 m/s and current at 2 m/s, find the angle that lands straight across.
+e: En kısa sürede geçmek ile en kısa yoldan geçmek aynı açı mı? | Is the angle for the quickest crossing the same as for the shortest path?
+l: Pilotlar yan rüzgârda uçağın burnunu rüzgâra doğru çevirir; uçak hedefe yan yan gidiyormuş gibi görünür. | Pilots point the nose into a crosswind; the plane seems to fly slightly sideways towards its target.
+m: Akıntı güçlenirse karşıya geçmek daha uzun sürer. | A stronger current makes the crossing take longer. | Tekne dik doğrultuda bakıyorsa süre aynı kalır, yalnızca varış noktası kayar. | If the boat points straight across, the time stays the same and only the landing point shifts.
+k: Bağıl hız | Bir cismin başka bir cisme (gözlemciye) göre hızı. | Relative velocity | The velocity of an object as measured from another object or observer.
+q: Tekne 3 m/s ile dik, akıntı 4 m/s. Kıyıya göre hızı kaçtır? | A boat heads straight across at 3 m/s with a 4 m/s current. What is its speed over the ground?
+a: 1 m/s
+a*: 5 m/s
+a: 7 m/s
+x: Dik vektörler: √(3² + 4²) = 5. | Perpendicular vectors: √(3² + 4²) = 5.
+q: 60 m genişliğindeki nehri suya göre 4 m/s ile dik geçen tekne kaç saniyede karşıya varır? | How long does a boat heading straight across at 4 m/s take to cross a 60 m river?
+a*: 15 s
+a: 12 s
+a: Akıntıya bağlı | Depends on the current
+x: t = 60 ÷ 4 = 15 s; akıntı süreyi değiştirmez. | t = 60 ÷ 4 = 15 s; the current does not change it.
+q: Aynı yönde 80 ve 100 km/sa ile giden iki arabanın birbirine göre hızı nedir? | Two cars move the same way at 80 and 100 km/h. What is their relative speed?
+a*: 20 km/sa | 20 km/h
+a: 90 km/sa | 90 km/h
+a: 180 km/sa | 180 km/h
+x: Aynı yönde hızlar çıkarılır: 100 − 80 = 20. | In the same direction, subtract: 100 − 80 = 20.
+@circular-motion fizik 3
+t: Dairesel Hareket | Circular Motion
+d: İpe bağlı topu döndür, sonra ipi kes. Top nereye gider? | Swing a ball on a string, then cut it. Where does the ball go?
+i: Sabit süratle dönen cismin hızının büyüklüğü değişmez ama yönü her an değişir. Yön değişimi de ivmedir. Bu ivme hep merkeze doğrudur. | An object turning at constant speed keeps the same speed, but its direction changes all the time. A change of direction is also acceleration, and here it always points to the centre.
+i: İvme varsa kuvvet de vardır. İp, sürtünme ya da kütle çekimi cismi merkeze doğru çeker. Bu kuvvet yok olursa cisim teğet boyunca düz gider. | Where there is acceleration there is force. A string, friction or gravity pulls the object to the centre. If that force disappears, the object goes straight along the tangent.
+f: a = v² / r | Merkezcil ivme | Centripetal acceleration
+f: F = m·v² / r | Merkezcil kuvvet | Centripetal force
+e: İpi topun farklı konumlarında kes. Gidiş yönü hep teğet mi? | Cut the string at different positions. Is the path always a tangent?
+e: Sürati iki katına çıkar. Kuvvet kaç katına çıktı? | Double the speed. By what factor did the force grow?
+e: Sürat aynıyken yarıçapı küçült. Kuvvet ne oldu? | Keep the speed and shrink the radius. What happens to the force?
+l: Virajda arabayı yolda tutan merkezcil kuvvet lastiklerin sürtünmesidir. Buzda bu kuvvet yetmez, araba düz kayar. | In a bend, tyre friction provides the centripetal force. On ice it is too small and the car slides straight on.
+m: Dönen cismi dışarı iten bir merkezkaç kuvveti vardır. | A centrifugal force pushes a turning object outward. | Yerde duran gözlemciye göre böyle bir kuvvet yoktur. Vücudun düz gitmek isterken araba döner; sen de dışa itildiğini sanırsın. | For an observer on the ground no such force exists. Your body tends to go straight while the car turns, so it feels like a push outward.
+k: Merkezcil kuvvet | Cismi çember üzerinde tutan, merkeze yönelik net kuvvet. | Centripetal force | The net force towards the centre that keeps an object on a circle.
+q: İp koparsa top hangi yönde gider? | If the string breaks, which way does the ball go?
+a: Dışarı, yarıçap boyunca | Outward along the radius
+a*: Teğet boyunca düz | Straight along the tangent
+a: Dönmeye devam eder | It keeps turning
+x: Kuvvet kalmayınca cisim o anki hızının yönünde düz gider. | With no force, it goes straight in the direction of its velocity.
+q: Sürat 2 katına çıkarsa merkezcil kuvvet kaç katına çıkar? | If speed doubles, the centripetal force becomes…
+a: 2 kat | 2 times
+a*: 4 kat | 4 times
+a: Yarısı | Half
+x: F = mv²/r: kuvvet hızın karesiyle artar. | F = mv²/r: force grows with speed squared.
+q: Sabit süratle dairesel hareket yapan cismin ivmesi… | The acceleration of an object in uniform circular motion is…
+a: sıfırdır | zero
+a: teğet yönündedir | along the tangent
+a*: merkeze doğrudur | towards the centre
+x: Hızın yönü merkeze doğru değişir. | The velocity changes towards the centre.
+@vectors fizik 3
+t: Vektörler | Vectors
+d: Okları sürükle, topla, çıkar ve bileşkeyi gör. | Drag arrows, add or subtract them and see the resultant.
+i: Kütle ya da sıcaklık gibi yalnızca sayıyla anlatılan büyüklükler skalerdir. Kuvvet, hız ve yer değiştirme gibi yönü de olan büyüklükler vektördür ve okla gösterilir. | Quantities described by a number alone, such as mass or temperature, are scalars. Quantities that also have direction, such as force, velocity and displacement, are vectors, drawn as arrows.
+i: Vektörleri toplamak için ikincinin başlangıcını birincinin ucuna koyarsın. Hesap için bileşenlere ayırmak kolaydır: x’leri kendi arasında, y’leri kendi arasında topla. | To add vectors, place the tail of the second at the tip of the first. For calculation, use components: add the x parts together and the y parts together.
+f: |R| = √(x² + y²) | Bileşenleri x ve y olan bileşkenin büyüklüğü | Magnitude of a resultant with components x and y
+e: A = (3; 0) ve B = (0; 4) yap. Bileşke kaç birim? | Set A = (3; 0) and B = (0; 4). How long is the resultant?
+e: Bileşkeyi sıfır yapmanın yolunu bul. | Find a way to make the resultant zero.
+e: İki vektörün boyunu değiştirmeden bileşkeyi en büyük ve en küçük yap. | Keeping both lengths, make the resultant as large and as small as possible.
+l: Bir köprüde binlerce kuvvet vardır. Mühendisler bunları vektör olarak toplar ve her noktada bileşkenin sıfır olmasını sağlar. | A bridge has thousands of forces. Engineers add them as vectors and make sure the resultant is zero at every point.
+m: 3 N ile 4 N’un toplamı her zaman 7 N’dur. | 3 N plus 4 N is always 7 N. | Yöne bağlıdır: sonuç 1 N ile 7 N arasında herhangi bir değer olabilir. | It depends on direction: the result can be anything from 1 N to 7 N.
+k: Bileşke | Birden çok vektörün yerini tek başına tutan toplam vektör. | Resultant | The single vector that has the same effect as several vectors together.
+q: Hangisi vektördür? | Which one is a vector?
+a: Sıcaklık | Temperature
+a*: Hız | Velocity
+a: Kütle | Mass
+x: Hızın büyüklüğü yanında yönü de vardır. | Velocity has a direction as well as a size.
+q: 5 N ve 8 N’luk iki kuvvetin bileşkesi hangisi olamaz? | Which cannot be the resultant of 5 N and 8 N forces?
+a: 3 N
+a: 10 N
+a*: 15 N
+x: Bileşke en az 3 N, en çok 13 N olabilir. | The resultant lies between 3 N and 13 N.
+q: Birbirine dik 6 ve 8 birimlik vektörlerin bileşkesi kaç birimdir? | What is the resultant of perpendicular vectors of 6 and 8 units?
+a: 14
+a*: 10
+a: 2
+x: √(36 + 64) = 10. | √(36 + 64) = 10.
+@forces fizik 23 w
+t: Kuvvet ve Sürtünme | Forces and Friction
+d: Kutuyu it, zemini değiştir, sürtünmeyi hisset. | Push a box, change the floor and feel the friction.
+i: Bir cisme etki eden bütün kuvvetlerin toplamına net kuvvet denir. Net kuvvet sıfırsa cisim ya durur ya da sabit hızla gider. Sıfır değilse hızı değişir. | The sum of all forces on an object is the net force. If it is zero, the object stays still or keeps a constant velocity. If not, its velocity changes.
+i: Sürtünme, yüzeyler arasında harekete karşı koyan kuvvettir. Duran kutuda sürtünme, itişine eşit olacak kadar büyür; bir sınırı vardır. Sınırı aşınca kutu kayar. | Friction opposes sliding between surfaces. For a box at rest it grows to match your push, up to a limit. Beyond that limit the box slides.
+f: F = m · a | Newton’un ikinci yasası (F: net kuvvet) | Newton’s second law (F: net force)
+f: F = μ · N | Kayan cisimde sürtünme (N: normal kuvvet) | Friction on a sliding object (N: normal force)
+e: Ahşap zeminde kutuyu harekete geçiren en küçük kuvveti bul. | Find the smallest force that gets the box moving on wood.
+e: Kutu buzda kayarken kuvveti sıfır yap. Ne kadar sürede duruyor? | While the box slides on ice, set the force to zero. How long does it take to stop?
+e: Kutuyu sabit hızla götürmek için kuvveti sürtünmeye eşitle. | Make the force equal to friction so the box moves at constant velocity.
+l: Yürüyebilmeni sağlayan şey sürtünmedir: ayağın yeri geriye iter, yer de seni ileri iter. | Friction lets you walk: your foot pushes the ground back and the ground pushes you forward.
+m: Bir cismin hareket etmesi için sürekli itilmesi gerekir. | An object must be pushed all the time to keep moving. | Sürtünme olmasa cisim itilmeden sonsuza kadar aynı hızla giderdi. Kuvvet hareketi değil, hareketteki değişimi yaratır. | Without friction it would keep going forever. Force does not cause motion; it causes changes in motion.
+k: Net kuvvet | Bir cisme etki eden kuvvetlerin vektörel toplamı. | Net force | The vector sum of all forces on an object.
+k: Sürtünme katsayısı | İki yüzeyin birbirine ne kadar tutunduğunu gösteren sayı. | Coefficient of friction | A number showing how strongly two surfaces grip each other.
+q: Sabit hızla giden kutuya etki eden net kuvvet nedir? | What is the net force on a box moving at constant velocity?
+a: Hareket yönünde | In the direction of motion
+a*: Sıfır | Zero
+a: Harekete ters | Against the motion
+x: Hız değişmiyorsa ivme ve net kuvvet sıfırdır. | If velocity does not change, acceleration and net force are zero.
+q: 10 kg’lık cisme 50 N net kuvvet uygulanırsa ivmesi kaç m/s² olur? | A 50 N net force acts on 10 kg. What is the acceleration in m/s²?
+a*: 5
+a: 500
+a: 0,2 | 0.2
+x: a = F/m = 50/10 = 5. | a = F/m = 50/10 = 5.
+q: 30 N ile itilen kutu hareket etmiyorsa sürtünme kaç N’dur? | A box pushed with 30 N does not move. How big is the friction?
+a: 0 N
+a*: 30 N
+a: 30 N’dan büyük | More than 30 N
+x: Kutu dengede olduğuna göre sürtünme itişe tam eşittir. | The box is balanced, so friction exactly equals the push.
+@inclined-plane fizik 3 w
+t: Eğik Düzlem | Inclined Plane
+d: Eğimi artır, kutunun ne zaman kaymaya başladığını bul. | Raise the slope and find when the box starts to slide.
+i: Eğik düzlemdeki cismin ağırlığı ikiye ayrılabilir: yüzeye dik bileşen cismi yüzeye bastırır, yüzeye paralel bileşen aşağı kaydırmaya çalışır. | On a slope, weight can be split in two: the part perpendicular to the surface presses the object down, and the part along the surface tries to slide it.
+i: Eğim arttıkça paralel bileşen büyür, yüzeye bastıran bileşen ve onunla birlikte sürtünme küçülür. Belli bir açıdan sonra cisim kayar. | As the slope steepens, the part along the surface grows while the pressing part, and friction with it, shrinks. Past a certain angle the object slides.
+f: a = g · (sinθ − μ·cosθ) | Kayan cismin ivmesi | Acceleration of a sliding object
+f: tanθ = μ | Kaymanın başladığı açı (bu modelde) | Angle at which sliding begins (in this model)
+e: Sürtünme 0,5 iken kaymanın başladığı açıyı bul. | With friction 0.5, find the angle at which sliding begins.
+e: Kütleyi değiştir. İvme değişiyor mu? | Change the mass. Does the acceleration change?
+e: Sürtünmeyi 0 yap ve ivmeyi 9,81 × sin(açı) ile karşılaştır. | Set friction to 0 and compare the acceleration with 9.81 × sin(angle).
+l: Tekerlekli sandalye rampaları uzun ve az eğimlidir: gereken kuvvet azalır, yol uzar, yapılan iş yaklaşık aynı kalır. | Wheelchair ramps are long and gentle: less force over a longer distance, for about the same work.
+m: Ağır kutu eğimden daha hızlı kayar. | A heavier box slides down faster. | Kütle ivme formülünde yoktur; hem ağırlık hem sürtünme kütleyle aynı oranda artar. | Mass is not in the formula; weight and friction both grow with mass by the same factor.
+k: Normal kuvvet | Yüzeyin cisme dik olarak uyguladığı tepki kuvveti. | Normal force | The support force a surface exerts at right angles to itself.
+q: Eğim açısı artınca normal kuvvet ne olur? | What happens to the normal force as the slope gets steeper?
+a: Artar | It increases
+a*: Azalır | It decreases
+a: Değişmez | It stays the same
+x: N = mg·cosθ; açı büyüdükçe cosθ küçülür. | N = mg·cosθ, and cosθ shrinks as the angle grows.
+q: Sürtünmesiz 30°’lik eğimde ivme kaçtır (g = 10)? | What is the acceleration on a frictionless 30° slope (g = 10)?
+a: 10 m/s²
+a*: 5 m/s²
+a: 8,7 m/s² | 8.7 m/s²
+x: a = g·sin30° = 10 × 0,5 = 5. | a = g·sin30° = 10 × 0.5 = 5.
+q: Kütleyi iki katına çıkarmak ivmeyi nasıl etkiler? | How does doubling the mass affect the acceleration?
+a*: Etkilemez | No effect
+a: İki katına çıkarır | Doubles it
+a: Yarıya indirir | Halves it
+x: Kütle sadeleşir. | Mass cancels out.
+@energy-track fizik 123 w
+t: Enerji Pisti | Energy Track
+d: Kaykaycı için pist çiz ve enerjinin biçim değiştirmesini izle. | Shape a track for a skater and watch energy change form.
+i: Yüksekteki kaykaycının çekim potansiyel enerjisi vardır. Aşağı inerken bu enerji kinetik enerjiye dönüşür, çıkarken geri döner. Sürtünme yoksa toplam hiç değişmez. | A skater up high has gravitational potential energy. Going down, it becomes kinetic energy; going up, it changes back. Without friction the total never changes.
+i: Sürtünme varsa enerjinin bir kısmı ısıya dönüşür. Enerji kaybolmaz ama kaykaycı artık onu kullanamaz ve her seferinde daha alçağa çıkar. | With friction, some energy turns into heat. It is not lost, but the skater can no longer use it and climbs lower each time.
+f: Eₚ = m·g·h | Çekim potansiyel enerjisi | Gravitational potential energy
+f: Eₖ = ½·m·v² | Kinetik enerji | Kinetic energy
+e: Kaykaycıyı bırak. En hızlı olduğu yer neresi? | Let the skater go. Where are they fastest?
+e: Ortaya başlangıçtan yüksek bir tepe yap. Aşabiliyor mu? | Build a hill higher than the start. Can they get over it?
+e: Sürtünmeyi aç ve çubuklarda toplamın değişip değişmediğine bak. | Turn on friction and check whether the total of the bars changes.
+l: Hız trenlerinde ilk tepe her zaman en yüksektir. Sonraki tepelerin hepsi ilk tepenin enerjisiyle çıkılır. | On a classic roller coaster the first hill is the highest. Every later hill is climbed with its energy.
+m: Ağır kaykaycı aşağıda daha hızlı olur. | A heavier skater is faster at the bottom. | Sürtünme yoksa hız yalnızca yüksekliğe bağlıdır; kütle sadeleşir. | Without friction, speed depends only on height; mass cancels out.
+k: Enerjinin korunumu | Enerjinin yoktan var, vardan yok olmaması; yalnızca biçim değiştirmesi. | Conservation of energy | Energy is never created or destroyed; it only changes form.
+q: Sürtünmesiz pistte en alçak noktada hangi enerji en büyüktür? | On a frictionless track, which energy is greatest at the lowest point?
+a*: Kinetik | Kinetic
+a: Potansiyel | Potential
+a: Isı | Heat
+x: Potansiyel enerji en azdır, kalan hepsi kinetiktir. | Potential energy is lowest there, so the rest is kinetic.
+q: Yükseklik iki katına çıkarsa potansiyel enerji ne olur? | If height doubles, potential energy…
+a: Değişmez | stays the same
+a*: İki katına çıkar | doubles
+a: Dört katına çıkar | becomes four times larger
+x: Eₚ = mgh, yükseklikle doğru orantılıdır. | Eₚ = mgh is proportional to height.
+q: Hız iki katına çıkarsa kinetik enerji ne olur? | If speed doubles, kinetic energy…
+a: İki katına çıkar | doubles
+a*: Dört katına çıkar | becomes four times larger
+a: Yarıya iner | halves
+x: Kinetik enerji hızın karesiyle artar. | Kinetic energy grows with the square of speed.
+@collisions fizik 3 w
+t: Çarpışma ve Momentum | Collisions and Momentum
+d: Arabaları çarpıştır, momentumun korunup korunmadığını kontrol et. | Crash two carts and check whether momentum is conserved.
+i: Momentum kütle ile hızın çarpımıdır ve yönlüdür. Dışarıdan net kuvvet yoksa çarpışan cisimlerin toplam momentumu öncesinde ve sonrasında aynıdır. | Momentum is mass times velocity, and it has direction. With no net outside force, the total momentum of colliding objects is the same before and after.
+i: Tam esnek çarpışmada kinetik enerji de korunur. Cisimler birbirine yapışırsa kinetik enerjinin bir bölümü ısıya, sese ve şekil değişikliğine gider. | In a perfectly elastic collision kinetic energy is conserved too. If the objects stick together, some kinetic energy goes into heat, sound and deformation.
+f: m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′ | Momentumun korunumu | Conservation of momentum
+e: Eşit kütleler, esneklik %100, mavi duruyor. Ne oluyor? | Equal masses, 100% bounciness, blue at rest. What happens?
+e: Esnekliği 0 yap. Toplam momentum değişti mi, enerji değişti mi? | Set bounciness to 0. Did the momentum change? Did the energy?
+e: Öyle hızlar seç ki yapışan arabalar tamamen dursun. | Choose velocities so that the carts stick and stop completely.
+l: Hava yastığı çarpışma süresini uzatır. Momentum değişimi aynı kalır ama yüze etki eden kuvvet çok azalır. | An airbag makes the collision last longer. The change in momentum is the same, but the force on your face is much smaller.
+m: Araçlar yapışınca momentum kaybolur. | Momentum is lost when objects stick together. | Momentum her iki durumda da korunur; azalan şey kinetik enerjidir. | Momentum is conserved either way; what decreases is kinetic energy.
+k: Momentum | Kütle ile hızın çarpımı, birimi kg·m/s. | Momentum | Mass times velocity, in kg·m/s.
+q: 2 kg’lık cisim 3 m/s ile gidiyor. Momentumu kaçtır? | A 2 kg object moves at 3 m/s. What is its momentum?
+a: 1,5 kg·m/s | 1.5 kg·m/s
+a*: 6 kg·m/s
+a: 9 kg·m/s
+x: p = mv = 2 × 3. | p = mv = 2 × 3.
+q: Esnek olmayan çarpışmada hangisi korunur? | What is conserved in an inelastic collision?
+a*: Momentum | Momentum
+a: Kinetik enerji | Kinetic energy
+a: İkisi de değil | Neither
+x: Dış kuvvet yoksa momentum her çarpışmada korunur. | Without outside forces momentum is conserved in every collision.
+q: 4 m/s ile giden 1 kg’lık araba duran 3 kg’lık arabaya yapışıyor. Ortak hız kaçtır? | A 1 kg cart at 4 m/s sticks to a 3 kg cart at rest. What is their common velocity?
+a: 4 m/s
+a: 2 m/s
+a*: 1 m/s
+x: 1 × 4 = (1 + 3) × v, v = 1 m/s. | 1 × 4 = (1 + 3) × v, so v = 1 m/s.
+@lever fizik 12
+t: Kaldıraç ve Denge | Lever and Balance
+d: Küçük bir kütleyle büyük bir kütleyi dengele. | Balance a big mass with a small one.
+i: Tahterevallide yalnızca ağırlık değil, desteğe olan uzaklık da önemlidir. Döndürme etkisine moment (tork) denir ve kuvvet ile uzaklığın çarpımıdır. | On a seesaw, not only weight matters but also distance from the pivot. The turning effect is called torque: force times distance.
+i: İki tarafın momentleri eşitse çubuk dengede kalır. Bu yüzden hafif bir çocuk uzağa oturarak ağır bir yetişkini dengeleyebilir. | If the torques on both sides are equal, the beam balances. That is how a light child sitting far out can balance a heavy adult.
+f: m₁ · d₁ = m₂ · d₂ | Denge koşulu | Condition for balance
+e: 10 kg’ı 2 m’ye koy. 4 kg ile dengele. | Put 10 kg at 2 m. Balance it with 4 kg.
+e: “Yeni bulmaca”ya bas, yalnızca sağ kütleyi değiştirerek dengele. | Press “New puzzle” and balance it by changing only the right mass.
+e: Aynı kütleler farklı uzaklıklarda dengede olabilir mi? | Can equal masses balance at different distances?
+l: Makas, el arabası, ceviz kıracağı ve kapı kolu birer kaldıraçtır. | Scissors, wheelbarrows, nutcrackers and door handles are all levers.
+m: Ağır olan taraf her zaman aşağı iner. | The heavier side always goes down. | Momenti büyük olan taraf iner. Uzaktaki hafif cisim, yakındaki ağır cismi kaldırabilir. | The side with more torque goes down. A light object far away can lift a heavy one nearby.
+k: Moment (tork) | Bir kuvvetin döndürme etkisi, birimi N·m. | Torque | The turning effect of a force, in N·m.
+q: Destekten 1 m uzaktaki 6 kg’ı 3 m uzakta kaç kg dengeler? | How many kg at 3 m balance 6 kg at 1 m?
+a*: 2 kg
+a: 6 kg
+a: 18 kg
+x: 6 × 1 = m × 3, m = 2. | 6 × 1 = m × 3, so m = 2.
+q: Kapı kolu neden menteşeden uzaktadır? | Why is a door handle far from the hinge?
+a: Daha güzel görünsün diye | To look nicer
+a*: Az kuvvetle büyük moment için | More torque with less force
+a: Kapı hafiflesin diye | To make the door lighter
+x: Uzaklık arttıkça aynı kuvvetin döndürme etkisi artar. | The farther out you push, the greater the turning effect.
+q: Momenti artırmanın yolu hangisidir? | How can you increase torque?
+a: Uzaklığı azaltmak | Reduce the distance
+a*: Uzaklığı artırmak | Increase the distance
+a: Desteği boyamak | Paint the pivot
+x: Moment = kuvvet × uzaklık. | Torque = force × distance.
+@buoyancy fizik 123
+t: Yüzme ve Batma | Floating and Sinking
+d: Tahta, buz, demir, altın: hangisi hangi sıvıda yüzer? | Wood, ice, iron, gold: which floats in which liquid?
+i: Sıvıya giren cisim, sıvının bir kısmının yerini alır. Sıvı da cismi, yerini aldığı sıvının ağırlığı kadar bir kuvvetle yukarı iter. Bu, kaldırma kuvvetidir. | An object in a liquid pushes some liquid aside. The liquid pushes back up with a force equal to the weight of the liquid moved. This is buoyancy.
+i: Cismin yoğunluğu sıvınınkinden azsa yüzer, çoksa batar, eşitse askıda kalır. | If the object is less dense than the liquid it floats; if denser it sinks; if equal it stays suspended.
+f: F = V · d · g | Kaldırma kuvveti (V: batan hacim, d: sıvının yoğunluğu) | Buoyant force (V: submerged volume, d: liquid density)
+f: d = m / V | Yoğunluk | Density
+e: Yumurtayı suda ve tuzlu suda dene. | Try the egg in water and in salt water.
+e: Demirin yüzdüğü bir sıvı bul. | Find a liquid in which iron floats.
+e: Buzun suda yüzde kaçı batıyor? Buzdağlarını düşün. | What percentage of ice is under water? Think of icebergs.
+l: Çelik gemi yüzer, çünkü içi hava doludur ve geminin ortalama yoğunluğu sudan azdır. | A steel ship floats because it is full of air, so its average density is less than water’s.
+m: Ağır cisimler batar, hafifler yüzer. | Heavy things sink and light things float. | Belirleyici olan ağırlık değil, yoğunluktur. Koca kütük yüzer, küçük çakıl batar. | Density decides, not weight. A huge log floats while a tiny pebble sinks.
+k: Yoğunluk | Birim hacimdeki madde miktarı, g/cm³. | Density | Mass per unit volume, in g/cm³.
+q: Yoğunluğu 0,8 g/cm³ olan cisim suda ne yapar? | What does an object of density 0.8 g/cm³ do in water?
+a*: Yüzer, %80’i batar | Floats with 80% under water
+a: Batar | Sinks
+a: Yüzer, %20’si batar | Floats with 20% under water
+x: Batan oran = 0,8 ÷ 1 = %80. | Submerged part = 0.8 ÷ 1 = 80%.
+q: Yüzen cisim için hangisi doğrudur? | Which is true for a floating object?
+a: Kaldırma kuvveti ağırlıktan büyüktür | Buoyancy is greater than weight
+a*: Kaldırma kuvveti ağırlığa eşittir | Buoyancy equals weight
+a: Ağırlığı yoktur | It has no weight
+x: Cisim dengededir, kuvvetler eşittir. | It is in equilibrium, so the forces are equal.
+q: Denizde yüzmek neden havuzdan kolaydır? | Why is floating easier in the sea than in a pool?
+a: Deniz daha derindir | The sea is deeper
+a: Deniz daha soğuktur | The sea is colder
+a*: Tuzlu su daha yoğundur | Salt water is denser
+x: Yoğun sıvı daha büyük kaldırma kuvveti uygular. | A denser liquid gives more buoyancy.
+@pendulum fizik 23
+t: Sarkaç | Pendulum
+d: Periyodu ne değiştirir: kütle mi, uzunluk mu, yer çekimi mi? | What changes the period: mass, length or gravity?
+i: Sarkaç, ucunda kütle olan bir iptir. Bir tam gidiş gelişin süresine periyot denir. Küçük açılarda periyot yalnızca ipin uzunluğuna ve yer çekimine bağlıdır. | A pendulum is a mass on a string. The time for one full swing there and back is its period. For small angles it depends only on the string length and gravity.
+i: Salınırken enerji sürekli dönüşür: uçlarda tamamı potansiyel, ortada en çok kinetik enerjidir. | As it swings, energy keeps changing form: all potential at the ends, mostly kinetic in the middle.
+f: T = 2π · √(L / g) | Küçük açılarda periyot | Period for small angles
+e: Kütleyi değiştir ve periyoda bak. | Change the mass and look at the period.
+e: Periyodu tam 2 s yapan uzunluğu bul. | Find the length that gives a period of exactly 2 s.
+e: Aynı sarkacı Ay’a götür. Saatin geri mi kalır, ileri mi gider? | Take the pendulum to the Moon. Would a clock run slow or fast?
+l: Sarkaçlı saatlerde ince ayar, ağırlığı birkaç milimetre yukarı ya da aşağı alarak yapılır. | Pendulum clocks are fine-tuned by moving the bob up or down a few millimetres.
+m: Ağır sarkaç daha hızlı salınır. | A heavier pendulum swings faster. | Kütlenin periyoda etkisi yoktur; ağırlık da eylemsizlik de aynı oranda artar. | Mass has no effect on the period; weight and inertia grow by the same factor.
+k: Periyot | Bir tam tekrarın süresi, birimi saniye. | Period | The time for one full repeat, in seconds.
+q: Periyodu artırmak için ne yapmalısın? | How can you increase the period?
+a: Kütleyi artırmalı | Increase the mass
+a*: İpi uzatmalı | Lengthen the string
+a: İpi kısaltmalı | Shorten the string
+x: T, √L ile orantılıdır. | T is proportional to √L.
+q: İp 4 katına uzarsa periyot kaç katına çıkar? | If the string becomes 4 times longer, the period becomes…
+a*: 2 kat | 2 times
+a: 4 kat | 4 times
+a: 16 kat | 16 times
+x: √4 = 2. | √4 = 2.
+q: Sarkacın hızı nerede en büyüktür? | Where is the pendulum fastest?
+a: Uçlarda | At the ends
+a*: En altta | At the bottom
+a: Her yerde aynı | The same everywhere
+x: En altta potansiyel enerji en az, kinetik enerji en çoktur. | At the bottom potential energy is lowest and kinetic energy highest.
+@spring fizik 23
+t: Yay ve Titreşim | Springs and Vibration
+d: Yaya kütle as, çek ve bırak. | Hang a mass on a spring, pull it and let go.
+i: Yay ne kadar uzarsa o kadar büyük kuvvetle geri çeker. Bu orantıya Hooke yasası denir. Asılı kütle, yay kuvvetinin ağırlığa eşit olduğu yerde dengede kalır. | The more a spring stretches, the harder it pulls back. This proportion is Hooke’s law. A hanging mass rests where the spring force equals its weight.
+i: Dengeden uzaklaştırılan kütle, denge çevresinde titreşir. Kütle büyükse titreşim yavaşlar, yay sertse hızlanır. | Pulled away from balance, the mass oscillates. A bigger mass makes it slower, a stiffer spring makes it faster.
+f: F = k · x | Hooke yasası | Hooke’s law
+f: T = 2π · √(m / k) | Titreşim periyodu | Period of oscillation
+e: k = 100 N/m iken 5 kg yayı kaç cm uzatır? Önce hesapla, sonra dene. | With k = 100 N/m, how far does 5 kg stretch the spring? Calculate, then test.
+e: Kütleyi 4 katına çıkar. Periyot kaç katı oldu? | Make the mass 4 times larger. How does the period change?
+e: Uzaya git. Periyot değişti mi? | Go to space. Did the period change?
+l: Astronotlar uzayda tartılamaz. Yaylı bir koltukta titreşir, periyottan kütlelerini hesaplarlar. | Astronauts cannot use scales in space. They oscillate on a spring device and calculate their mass from the period.
+m: Yerçekimi olmadan yay titreşmez. | A spring cannot vibrate without gravity. | Yer çekimi yalnızca denge noktasını kaydırır, periyodu değiştirmez. | Gravity only shifts the balance point; it does not change the period.
+k: Yay sabiti | Yayın sertliği: 1 m uzatmak için gereken kuvvet. | Spring constant | The stiffness of a spring: force needed per metre of stretch.
+q: k = 200 N/m olan yayı 0,1 m uzatmak için kaç N gerekir? | What force stretches a 200 N/m spring by 0.1 m?
+a*: 20 N
+a: 200 N
+a: 2000 N
+x: F = kx = 200 × 0,1 = 20 N. | F = kx = 200 × 0.1 = 20 N.
+q: Daha sert yay kullanılırsa periyot ne olur? | With a stiffer spring, the period…
+a: Uzar | gets longer
+a*: Kısalır | gets shorter
+a: Değişmez | does not change
+x: k paydadadır: k büyürse T küçülür. | k is in the denominator: larger k, smaller T.
+q: Kütle asılı ve hareketsizken hangisi doğrudur? | Which is true when the mass hangs still?
+a: Yay kuvveti sıfırdır | The spring force is zero
+a*: Yay kuvveti ağırlığa eşittir | The spring force equals the weight
+a: Ağırlık sıfırdır | The weight is zero
+x: Durgun cisimde kuvvetler dengelenir. | Forces balance on an object at rest.
+@string-wave fizik 23 w
+t: İpte Dalga | Wave on a String
+d: İpi salla: frekans, genlik ve dalga boyunu keşfet. | Shake a string and explore frequency, amplitude and wavelength.
+i: Dalga, maddeyi değil enerjiyi taşır. İpin her noktası yalnızca yukarı aşağı titreşir, ama titreşim ip boyunca ilerler. | A wave carries energy, not matter. Each point of the string only moves up and down, but the vibration travels along it.
+i: Dalganın hızını ortam belirler: gergin ipte dalga hızlıdır. Hız sabitken frekansı artırırsan dalga boyu kısalır. | The medium sets the wave speed: a tighter string carries waves faster. At constant speed, raising the frequency shortens the wavelength.
+f: v = λ · f | Hız = dalga boyu × frekans | Speed = wavelength × frequency
+e: Kırmızı noktayı izle. Hiç sağa gidiyor mu? | Watch the red dot. Does it ever move to the right?
+e: Frekansı iki katına çıkar. Dalga boyu ne oldu? | Double the frequency. What happens to the wavelength?
+e: “Tek atma” seç, sabit ve serbest uçta yansımayı karşılaştır. | Choose “Single pulse” and compare reflection at a fixed and a loose end.
+l: Gitaristler teli gererek dalga hızını, dolayısıyla notanın inceliğini artırır. | Guitarists tighten a string to raise the wave speed, and with it the pitch.
+m: Elini daha hızlı sallarsan dalga daha hızlı gider. | Shaking faster makes the wave travel faster. | Dalganın hızını ip belirler. Hızlı sallamak yalnızca dalga boyunu kısaltır. | The string sets the speed. Shaking faster only shortens the wavelength.
+k: Dalga boyu | Art arda iki tepe arasındaki uzaklık (λ). | Wavelength | The distance between two neighbouring crests (λ).
+k: Frekans | Bir saniyedeki titreşim sayısı, birimi hertz (Hz). | Frequency | The number of vibrations per second, in hertz (Hz).
+k: Genlik | Denge konumundan en büyük uzaklık. | Amplitude | The greatest distance from the rest position.
+q: Dalga ne taşır? | What does a wave carry?
+a: Madde | Matter
+a*: Enerji | Energy
+a: Kütle | Mass
+x: Ortamın tanecikleri yerinde titreşir, enerji ilerler. | The particles vibrate in place while energy moves on.
+q: Hızı 6 m/s, frekansı 2 Hz olan dalganın boyu kaç metredir? | A wave has speed 6 m/s and frequency 2 Hz. What is its wavelength?
+a*: 3 m
+a: 12 m
+a: 8 m
+x: λ = v/f = 6/2 = 3 m. | λ = v/f = 6/2 = 3 m.
+q: Sabit uçtan yansıyan atma nasıl döner? | How does a pulse return from a fixed end?
+a: Aynı yönlü | The same way up
+a*: Ters dönmüş | Upside down
+a: Dönmez | It does not return
+x: Sabit uç, ipi ters yönde çeker ve atmayı ters çevirir. | The fixed end pulls the string the other way and flips the pulse.
+@interference fizik 3 w
+t: Dalgalarda Girişim | Wave Interference
+d: İki kaynaktan yayılan dalgalar nerede güçlenir, nerede yok olur? | Where do waves from two sources grow, and where do they cancel?
+i: İki dalga aynı yerde buluşunca yükseklikleri toplanır. Tepe tepeyle buluşursa dalga büyür (yapıcı girişim), tepe çukurla buluşursa sönümlenir (yıkıcı girişim). | When two waves meet, their heights add. Crest on crest makes a bigger wave (constructive interference); crest on trough cancels (destructive interference).
+i: Hangisinin olacağını yol farkı belirler: fark dalga boyunun tam katıysa güçlenme, buçuklu katıysa sönme olur. | The path difference decides which happens: whole wavelengths give reinforcement, half-odd ones give cancellation.
+f: |d₁ − d₂| = n · λ | Yapıcı girişim (aynı fazlı kaynaklar) | Constructive interference (sources in phase)
+e: Kaynakları birbirinden uzaklaştır. Parlak yolların sayısı nasıl değişti? | Move the sources apart. How does the number of bright paths change?
+e: Dalga boyunu uzat. Desen sıklaşıyor mu, açılıyor mu? | Increase the wavelength. Does the pattern tighten or spread?
+e: Faz farkını 180° yap ve tam ortadaki çizgiye bak. | Set the phase difference to 180° and look along the middle.
+l: Gürültü önleyici kulaklıklar dış sesin tersini üretir; iki dalga birbirini yok eder. | Noise-cancelling headphones play the opposite of the outside sound; the two waves cancel.
+m: Yıkıcı girişimde enerji yok olur. | Energy is destroyed in destructive interference. | Enerji yok olmaz, yapıcı girişimin olduğu bölgelere gider. | It is not destroyed; it ends up where interference is constructive.
+k: Girişim | Dalgaların üst üste gelerek yeni bir desen oluşturması. | Interference | Waves overlapping to form a new pattern.
+q: Tepe ile çukur buluşursa ne olur? | What happens when a crest meets a trough?
+a: Dalga büyür | The wave grows
+a*: Birbirini söndürürler | They cancel
+a: Dalga hızlanır | The wave speeds up
+x: Zıt yükseklikler toplanınca sıfıra yaklaşır. | Opposite heights add up to nearly zero.
+q: Yol farkı 2λ olan noktada (aynı fazlı kaynaklar) ne görülür? | What is seen where the path difference is 2λ (sources in phase)?
+a*: Yapıcı girişim | Constructive interference
+a: Yıkıcı girişim | Destructive interference
+a: Hiç dalga olmaz | No waves at all
+x: Yol farkı dalga boyunun tam katıdır. | The path difference is a whole number of wavelengths.
+q: Işığın girişim yapması neyi gösterir? | What does interference of light show?
+a: Işığın kütlesi olduğunu | Light has mass
+a*: Işığın dalga gibi davrandığını | Light behaves like a wave
+a: Işığın durduğunu | Light stands still
+x: Girişim dalgalara özgü bir davranıştır. | Interference is wave behaviour.
+@doppler fizik 3 w
+t: Doppler Olayı | Doppler Effect
+d: Ambulans geçerken sirenin sesi neden değişir? | Why does a siren change as an ambulance passes?
+i: Hareket eden kaynak, öne doğru yaydığı dalgaların peşinden gider. Önde dalgalar sıkışır, arkada açılır. Önündeki dinleyici daha tiz, arkadaki daha pes bir ses duyar. | A moving source chases the waves it sends ahead. In front they are squeezed, behind they are stretched. A listener ahead hears a higher pitch, one behind a lower pitch.
+i: Kaynak sesten hızlı giderse dalgaları geçer ve arkasında koni biçiminde bir şok dalgası oluşur. Uçaklarda duyulan patlama budur. | If the source moves faster than sound it outruns its waves and a cone-shaped shock wave forms. This is the sonic boom of aircraft.
+f: f′ = f · v / (v − vₖ) | Yaklaşan kaynak (v: ses hızı, vₖ: kaynağın hızı) | Approaching source (v: sound speed, vₖ: source speed)
+e: Hızı 0 yap, sonra yavaşça artır. Öndeki halkalar ne oluyor? | Set the speed to 0, then raise it slowly. What happens to the rings in front?
+e: Aracın dinleyicinin tam yanından geçtiği anda duyulan frekansa bak. | Watch the heard frequency at the moment the vehicle passes the listener.
+e: Hızı 340 m/s’nin üzerine çıkar ve koniyi bul. | Go above 340 m/s and find the cone.
+l: Radarlar, geri yansıyan dalganın frekans değişiminden aracın hızını ölçer. | Speed radars measure a car’s speed from the frequency change of the reflected wave.
+m: Ambulans yaklaşırken siren giderek tizleşir. | The siren gets higher and higher as it approaches. | Yaklaşırken ses yüksek ama neredeyse sabit incelikte kalır, geçerken aniden pesleşir. Artan şey sesin şiddetidir. | While approaching, the pitch is high but nearly constant, then drops as it passes. What increases is loudness.
+k: Doppler olayı | Kaynak ile gözlemcinin bağıl hareketinden doğan frekans değişimi. | Doppler effect | The change in frequency caused by relative motion of source and observer.
+q: Uzaklaşan sirenin sesi nasıl duyulur? | How does a siren sound as it moves away?
+a: Daha tiz | Higher
+a*: Daha pes | Lower
+a: Aynı | The same
+x: Dalgalar açılır, frekans düşer. | Waves are stretched and the frequency falls.
+q: Kaynağın gerçekte ürettiği frekans hareket edince değişir mi? | Does the frequency the source actually makes change when it moves?
+a: Evet | Yes
+a*: Hayır | No
+a: Yalnızca yaklaşırken | Only when approaching
+x: Yalnızca dinleyiciye ulaşan frekans değişir. | Only the frequency reaching the listener changes.
+q: Uzaklaşan yıldızların ışığı hangi renge kayar? | Light from stars moving away shifts towards which colour?
+a*: Kırmızı | Red
+a: Mavi | Blue
+a: Yeşil | Green
+x: Dalga boyu uzar: kırmızıya kayma. | The wavelength gets longer: redshift.
+@refraction fizik 23
+t: Işığın Kırılması | Refraction of Light
+d: Lazeri sudan, camdan ve elmastan geçir. | Send a laser through water, glass and diamond.
+i: Işık farklı ortamlarda farklı hızla gider. Bir ortamdan ötekine eğik girerken hızı değiştiği için yönü de değişir. Buna kırılma denir. | Light travels at different speeds in different materials. When it crosses at an angle, the change of speed changes its direction. This is refraction.
+i: Yoğun ortamdan az yoğun ortama geçerken açı yeterince büyükse ışık hiç çıkamaz, tamamı geri yansır: tam yansıma. | Going from a slower to a faster material, if the angle is large enough no light gets out: it is all reflected. This is total internal reflection.
+f: n₁ · sinθ₁ = n₂ · sinθ₂ | Snell yasası | Snell’s law
+f: n = c / v | Kırılma indisi | Refractive index
+e: Havadan suya 45° ile gönder. Kırılma açısı kaç? | Send light from air into water at 45°. What is the refraction angle?
+e: Sudan havaya geçişte ışığın hiç çıkamadığı ilk açıyı bul. | From water to air, find the first angle where no light escapes.
+e: Aynı deneyi elmasla yap. Elmas neden parlar? | Repeat with diamond. Why does diamond sparkle?
+l: İnternet, fiber kabloların içinde tam yansımayla ilerleyen ışıkla taşınır. | The internet travels as light bouncing by total internal reflection inside optical fibres.
+m: Havuzun dibi göründüğü derinliktedir. | A pool is as deep as it looks. | Kırılma yüzünden su olduğundan sığ görünür. Bilmediğin suya atlama. | Refraction makes water look shallower than it is. Do not dive into unknown water.
+k: Kırılma indisi | Işığın o ortamda boşluğa göre kaç kat yavaş olduğu. | Refractive index | How many times slower light is in a material than in vacuum.
+k: Sınır açısı | Üzerinde tam yansımanın başladığı gelme açısı. | Critical angle | The angle of incidence beyond which total internal reflection begins.
+q: Havadan cama eğik giren ışık ne yapar? | Light enters glass from air at an angle. What does it do?
+a*: Normale yaklaşır | Bends towards the normal
+a: Normalden uzaklaşır | Bends away from the normal
+a: Düz gider | Goes straight on
+x: Camda yavaşlar, normale yaklaşır. | It slows down in glass and bends towards the normal.
+q: Tam yansıma hangi geçişte olabilir? | When can total internal reflection happen?
+a: Havadan suya | From air to water
+a*: Camdan havaya | From glass to air
+a: Havadan elmasa | From air to diamond
+x: Yalnızca indisi büyük ortamdan küçüğe geçerken olur. | Only when going from a higher to a lower index.
+q: Kırılma indisi 1,5 olan camda ışık boşluğa göre kaç kat yavaştır? | In glass of index 1.5, light is how many times slower than in vacuum?
+a: 0,5 | 0.5
+a*: 1,5 | 1.5
+a: 3
+x: n = c/v. | n = c/v.
+@lens fizik 23 w
+t: Mercekler | Lenses
+d: Cismi hareket ettir, görüntünün nerede oluştuğunu bul. | Move the object and find where the image forms.
+i: İnce kenarlı mercek paralel ışınları odak noktasında toplar. Kalın kenarlı mercek dağıtır. Görüntünün yeri, özel ışınların kesiştiği yerdir. | A converging lens gathers parallel rays at its focus. A diverging lens spreads them. The image forms where the special rays meet.
+i: Cisim odaktan uzaktaysa ince kenarlı mercek gerçek ve ters görüntü verir; bu görüntü perdeye düşürülebilir. Cisim odaktan yakınsa görüntü sanal, düz ve büyüktür. | With the object beyond the focus, a converging lens gives a real, inverted image that can be shown on a screen. Inside the focus the image is virtual, upright and enlarged.
+f: 1/f = 1/dₒ + 1/dᵢ | İnce mercek denklemi | Thin lens equation
+f: M = −dᵢ / dₒ | Büyütme | Magnification
+e: Cismi 2F’ye koy. Görüntünün boyu ne oldu? | Put the object at 2F. How tall is the image?
+e: Cismi yavaşça odağa yaklaştır. Görüntü nereye gidiyor? | Move the object slowly towards the focus. Where does the image go?
+e: Kalın kenarlı mercekle gerçek görüntü elde etmeyi dene. | Try to get a real image with a diverging lens.
+l: Miyop gözlüğü kalın kenarlı, hipermetrop gözlüğü ince kenarlı mercekle yapılır. | Glasses for short sight use diverging lenses; for long sight, converging lenses.
+m: Merceğin yarısını kapatırsan görüntünün yarısı kaybolur. | Covering half the lens removes half the image. | Görüntünün tamamı kalır, yalnızca daha soluk olur; her noktadan çıkan ışık merceğin her yerinden geçer. | The whole image stays, only dimmer; light from every point passes through all parts of the lens.
+k: Odak noktası | Asal eksene paralel ışınların toplandığı nokta. | Focal point | The point where rays parallel to the axis meet.
+k: Gerçek görüntü | Işınların gerçekten kesiştiği yerde oluşan, perdeye düşen görüntü. | Real image | An image formed where rays actually meet; it can be shown on a screen.
+q: Büyüteç kullanırken cisim nerede olmalıdır? | Where must the object be when using a magnifying glass?
+a*: Odak ile mercek arasında | Between the focus and the lens
+a: 2F’de | At 2F
+a: Sonsuzda | At infinity
+x: Ancak o zaman büyük, düz ve sanal görüntü oluşur. | Only then is the image large, upright and virtual.
+q: f = 10 cm, cisim 20 cm’de. Görüntü nerede? | f = 10 cm and the object is at 20 cm. Where is the image?
+a: 10 cm
+a*: 20 cm
+a: 30 cm
+x: 1/10 − 1/20 = 1/20. | 1/10 − 1/20 = 1/20.
+q: Kalın kenarlı mercekte (gerçek cisim için) görüntü nasıldır? | What is the image like in a diverging lens (real object)?
+a: Gerçek ve ters | Real and inverted
+a*: Sanal, düz ve küçük | Virtual, upright and smaller
+a: Sanal ve büyük | Virtual and larger
+x: Işınlar dağıldığı için gerçekten kesişmez. | The rays spread out and never actually meet.
+@color-mixing fizik 12
+t: Renk Karıştırma | Mixing Colours
+d: Işıkları ve boyaları karıştır. Sonuç neden farklı? | Mix lights and inks. Why do they give different results?
+i: Gözümüzde kırmızı, yeşil ve maviye duyarlı üç tür koni hücresi vardır. Bu üç ışığı farklı oranlarda karıştırarak neredeyse bütün renkleri elde ederiz. Işıkta karıştırmak eklemektir. | Our eyes have three kinds of cone cells, sensitive to red, green and blue. Mixing these lights in different amounts gives almost every colour. Mixing light means adding.
+i: Boya ise ışık üretmez, üzerine düşen ışığın bir kısmını yutar. Boyaları karıştırdıkça daha çok ışık yutulur ve renk koyulaşır. | Ink makes no light; it absorbs part of the light that falls on it. The more inks you mix, the more light is absorbed and the darker it gets.
+e: Işıkta sarıyı yalnızca iki renkle elde et. | Make yellow light from just two colours.
+e: Boyada kırmızıyı elde et. Hangi iki boya gerekti? | Make red with inks. Which two did you need?
+e: Işıkta turuncu yapmayı dene. | Try to make orange light.
+l: Telefon ekranına su damlası düşünce kırmızı, yeşil ve mavi noktaları görebilirsin. Yazıcı kartuşları ise camgöbeği, macenta ve sarıdır. | A water drop on a phone screen reveals red, green and blue dots. Printer cartridges are cyan, magenta and yellow.
+m: Ana renkler her zaman kırmızı, sarı ve mavidir. | The primary colours are always red, yellow and blue. | Işıkta kırmızı, yeşil, mavi; baskıda camgöbeği, macenta, sarıdır. | For light they are red, green and blue; for printing cyan, magenta and yellow.
+k: Toplamsal karışım | Işıkların üst üste eklenmesiyle renk elde etme. | Additive mixing | Making colours by adding lights together.
+q: Kırmızı ve yeşil ışık birleşince hangi renk görülür? | What colour do red and green light make?
+a: Kahverengi | Brown
+a*: Sarı | Yellow
+a: Mavi | Blue
+x: Göz bu iki ışığı birlikte sarı olarak algılar. | The eye sees these two lights together as yellow.
+q: Beyaz ışıkta kırmızı görünen elma hangi ışığı yansıtır? | An apple that looks red in white light reflects which light?
+a*: Kırmızıyı | Red
+a: Yeşili | Green
+a: Hiçbirini | None
+x: Diğer renkleri yutar, kırmızıyı yansıtır. | It absorbs the others and reflects red.
+q: Üç ana ışık tam güçle birleşirse ne olur? | What do all three primary lights at full power make?
+a: Siyah | Black
+a: Gri | Grey
+a*: Beyaz | White
+x: Üç tür koni eşit uyarılır, beyaz görürüz. | All three cone types respond equally, so we see white.
+@circuits fizik 23 w
+t: Elektrik Devresi | Electric Circuits
+d: Ampulleri seri ve paralel bağla, parlaklıklarını karşılaştır. | Connect bulbs in series and parallel and compare brightness.
+i: Pil, elektronları devrede iten gerilimi sağlar. Akım, bir saniyede geçen yük miktarıdır. Direnç, akımın geçişini zorlaştırır. Üçünü Ohm yasası bağlar. | A battery provides the voltage that pushes charge around. Current is how much charge passes each second. Resistance makes it harder. Ohm’s law links all three.
+i: Seri bağlamada tek yol vardır: akım aynıdır, gerilim paylaşılır. Paralelde her ampulün kendi yolu vardır: gerilim aynıdır, akım kollara ayrılır. | In series there is one path: the current is the same and the voltage is shared. In parallel each bulb has its own path: the voltage is the same and the current splits.
+f: V = I · R | Ohm yasası | Ohm’s law
+f: P = V · I | Elektriksel güç | Electric power
+e: Aynı ampulleri önce seri, sonra paralel bağla. Hangisi daha parlak? | Connect the same bulbs in series, then in parallel. Which is brighter?
+e: Seri bağlamada bir ampulün direncini artır. İkisine de ne oldu? | In series, raise one bulb’s resistance. What happens to both?
+e: Aynı şeyi paralelde dene. | Try the same in parallel.
+l: Evdeki lambalar paralel bağlıdır. Bu yüzden birini kapatınca diğerleri sönmez. | Lights at home are in parallel, so switching one off does not turn off the rest.
+m: Akım birinci ampulde harcanır, ikinciye azı kalır. | Current is used up in the first bulb, leaving less for the second. | Seri devrede akım her yerde aynıdır. Harcanan akım değil, enerjidir. | Current is the same everywhere in a series circuit. What is used is energy, not current.
+k: Akım | Birim zamanda geçen yük, birimi amper (A). | Current | Charge passing per unit time, in amperes (A).
+k: Gerilim | Birim yük başına enerji farkı, birimi volt (V). | Voltage | Energy difference per unit charge, in volts (V).
+k: Direnç | Akıma karşı gösterilen zorluk, birimi ohm (Ω). | Resistance | Opposition to current, in ohms (Ω).
+q: 12 V’luk pile 4 Ω bağlanırsa akım kaç amperdir? | A 4 Ω resistor is connected to 12 V. What is the current?
+a*: 3 A
+a: 48 A
+a: 8 A
+x: I = V/R = 12/4. | I = V/R = 12/4.
+q: İki tane 6 Ω paralel bağlanırsa eşdeğer direnç kaç olur? | What is the total resistance of two 6 Ω resistors in parallel?
+a: 12 Ω
+a: 6 Ω
+a*: 3 Ω
+x: Eşit dirençlerde R/2 = 3 Ω. | For equal resistors, R/2 = 3 Ω.
+q: Seri devrede bir ampul patlarsa ne olur? | What happens in a series circuit if one bulb burns out?
+a*: Hepsi söner | All go out
+a: Diğerleri daha parlak yanar | The others get brighter
+a: Hiçbir şey değişmez | Nothing changes
+x: Tek yol kopar, akım durur. | The only path is broken and the current stops.
+@electric-field fizik 3
+t: Elektrik Alanı | Electric Field
+d: Yükleri sürükle, görünmeyen alanı gör. | Drag charges and see the invisible field.
+i: Her elektrik yükü çevresinde bir alan oluşturur. Başka bir yük bu alana girince kuvvet hisseder. Aynı işaretli yükler iter, zıt işaretliler çeker. | Every electric charge creates a field around it. Another charge in that field feels a force. Like charges repel, opposite charges attract.
+i: Alan çizgileri artı yükten çıkıp eksi yüke girer ve asla kesişmez. Çizgilerin sık olduğu yerde alan güçlüdür. | Field lines leave positive charges, enter negative ones and never cross. Where they crowd together the field is strong.
+f: F = k · q₁ · q₂ / r² | Coulomb yasası | Coulomb’s law
+f: E = F / q | Elektrik alan şiddeti | Electric field strength
+e: İki artı yük koy. Tam ortalarında alan nasıl? | Place two positive charges. What is the field exactly between them?
+e: Bir artı ve bir eksi yükü birbirine yaklaştır. | Bring a positive and a negative charge close together.
+e: Dört yükle simetrik bir desen yap. | Make a symmetric pattern with four charges.
+l: Şimşek, bulutla yer arasındaki elektrik alanı havayı iletken hâle getirecek kadar güçlenince çakar. | Lightning strikes when the field between cloud and ground becomes strong enough to make air conduct.
+m: Alan çizgileri gerçek teller gibi uzayda durur. | Field lines are real strings in space. | Çizgiler yalnızca bizim çizimimizdir. Alan ise çizgilerin arasında da vardır. | Lines are only our drawing. The field exists between them too.
+k: Elektrik alanı | Birim artı yüke etki eden kuvvet, birimi N/C. | Electric field | Force per unit positive charge, in N/C.
+q: İki yük arasındaki uzaklık 2 katına çıkarsa kuvvet ne olur? | If the distance between two charges doubles, the force…
+a: Yarıya iner | halves
+a*: Dörtte birine iner | falls to a quarter
+a: İki katına çıkar | doubles
+x: Kuvvet uzaklığın karesiyle ters orantılıdır. | Force is inversely proportional to distance squared.
+q: Alan çizgilerinin yönü nedir? | Which way do field lines point?
+a*: Artıdan eksiye | From positive to negative
+a: Eksiden artıya | From negative to positive
+a: Yönleri yoktur | They have no direction
+x: Artı deneme yükünün gideceği yöndür. | It is the way a positive test charge would be pushed.
+q: Eşit iki artı yükün tam ortasında alan nedir? | What is the field midway between two equal positive charges?
+a: En büyük | At its largest
+a*: Sıfır | Zero
+a: Sonsuz | Infinite
+x: Eşit ve zıt iki alan birbirini yok eder. | Two equal and opposite fields cancel.
+@induction fizik 23 w
+t: Mıknatıstan Elektrik | Electricity from Magnets
+d: Mıknatısı bobinden geçir, ampulü yak. | Move a magnet through a coil and light a bulb.
+i: Bobinin içinden geçen manyetik alan değişirse telde gerilim oluşur. Buna elektromanyetik indüksiyon denir. Mıknatıs duruyorsa, ne kadar güçlü olursa olsun gerilim oluşmaz. | When the magnetic field through a coil changes, a voltage appears in the wire. This is electromagnetic induction. A magnet at rest makes no voltage, however strong it is.
+i: Daha hızlı hareket, daha çok sarım ve daha güçlü mıknatıs gerilimi artırır. Mıknatıs girerken ve çıkarken akımın yönü terstir. | Faster motion, more turns and a stronger magnet all raise the voltage. The current reverses between the magnet entering and leaving.
+f: ε = −N · ΔΦ / Δt | Faraday yasası | Faraday’s law
+e: Mıknatısı bobinin içinde hareketsiz tut. Ampul yanıyor mu? | Hold the magnet still inside the coil. Does the bulb light?
+e: Sarım sayısını iki katına çıkar ve gerilimi karşılaştır. | Double the turns and compare the voltage.
+e: Kutupları ters çevir. İbre nasıl değişti? | Flip the poles. How does the needle change?
+l: Rüzgâr türbini, baraj ve bisiklet dinamosu aynı ilkeyle çalışır: bir şey mıknatısla bobini birbirine göre döndürür. | Wind turbines, dams and bicycle dynamos share this idea: something turns a magnet and a coil relative to each other.
+m: Güçlü bir mıknatıs bobinin yanında dururken de elektrik üretir. | A strong magnet makes electricity just by sitting near a coil. | Gerilim için alanın değişmesi gerekir. | The field must be changing to produce a voltage.
+k: İndüksiyon | Değişen manyetik akının iletkende gerilim oluşturması. | Induction | A changing magnetic flux producing a voltage in a conductor.
+q: Hangi durumda ampul yanar? | When does the bulb light?
+a: Mıknatıs bobinin içinde dururken | When the magnet rests inside the coil
+a*: Mıknatıs bobine doğru hareket ederken | When the magnet moves towards the coil
+a: Mıknatıs ve bobin birlikte aynı hızla giderken | When magnet and coil move together
+x: Yalnızca bağıl hareket akıyı değiştirir. | Only relative motion changes the flux.
+q: Mıknatıs daha hızlı hareket ederse gerilim… | If the magnet moves faster, the voltage…
+a*: artar | increases
+a: azalır | decreases
+a: değişmez | does not change
+x: Akı daha kısa sürede değişir. | The flux changes in less time.
+q: Hangi araç indüksiyonla elektrik üretir? | Which device makes electricity by induction?
+a: Pil | A battery
+a: Güneş paneli | A solar panel
+a*: Rüzgâr türbini | A wind turbine
+x: Türbin, jeneratördeki mıknatısı ya da bobini döndürür. | The turbine turns a magnet or coil in its generator.
