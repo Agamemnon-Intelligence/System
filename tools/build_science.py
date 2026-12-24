@@ -9,7 +9,7 @@ the Türkiye Yüzyılı Maarif Modeli (outcome codes and texts from tymm.meb.gov
 science/engine/. Also adds the /science pages to sitemap.xml,
 so run it after build_blog.py, which rewrites that file.
 """
-import html, re, unicodedata
+import hashlib, html, re, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -108,6 +108,14 @@ NAV = [("", ("Simülasyonlar", "Simulations")), ("grades/", ("Sınıflar", "Grad
 HEAD_JS = "(function(){var d=document.documentElement,q=/[?&]lang=(tr|en)/.exec(location.search),l=q&&q[1];try{if(l)localStorage.setItem('athene-lang',l);else l=localStorage.getItem('athene-lang')}catch(e){}d.lang=l==='en'?'en':'tr'})()"
 
 
+def versioned(doc, folder):
+    """Add ?v=<content hash> to local scripts and styles, so browsers never pair a new page with an old cached file."""
+    def add(m):
+        f = (folder / m[2]).resolve()
+        return f'{m[1]}="{m[2]}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:8]}"'
+    return re.sub(r'(href|src)="((?!https?:)[^"?]+\.(?:css|js))"', add, doc)
+
+
 def page(path, title, desc, body, scripts="", attrs="", img=""):
     up = "../" * path.count("/")
     tt = tuple(f"{t} | Athene Bilim" if n == 0 else f"{t} | Athene Science" for n, t in enumerate(title))
@@ -148,7 +156,7 @@ def page(path, title, desc, body, scripts="", attrs="", img=""):
 """
     d = OUT / path
     d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(doc, "utf-8")
+    (d / "index.html").write_text(versioned(doc, d), "utf-8")
 
 
 def card(s, up="", key=False):
@@ -258,6 +266,25 @@ def unit_page(u, units):
 <div class="wash"><div class="wrap band"><h2>{b(("Sıradaki üniteler", "Next units"))}</h2><div class="mods">{near}</div></div></div></main>""", attrs=f' data-module="g{u["id"]}"', img=u["sims"][0]["id"])
 
 
+def unit_row(u):
+    """One bar of the grade page: opens to show the simulations, topics and a link to the unit."""
+    done = sum(bool(x) for _, x, _ in u["o"])
+    words = fold(" ".join([*u["t"], *u["d"], *(x for k in u["k"] for x in k), *(x for s in u["sims"] for x in s["t"])]))
+    sims = "".join(f'<a href="../../{s["id"]}/"><img src="../../img/{s["id"]}.jpg" alt="" width="640" height="400" loading="lazy"><span>{b(s["t"])}</span><i data-id="{s["id"]}"></i></a>' for s in u["sims"])
+    un = UNIT[u["course"]]
+    label = ("Üniteyi aç", "Open unit") if u["course"] == "fen" else ("Temayı aç", "Open theme")
+    title = (f"{u['no']}. {un[0].replace('ü', 'Ü').replace('tema', 'Tema')} – {u['t'][0]}", f"{un[1].capitalize()} {u['no']} – {u['t'][1]}")
+    return (f'<details class="unit" data-k="{e(words)}"><summary>{b(title)}</summary><div class="in"><p>{b(u["d"])}</p>'
+            f'<div class="usims">{sims}</div><h3>{b(("Konular", "Topics"))}</h3><ul>{"".join(f"<li>{b(k)}</li>" for k in u["k"])}</ul>'
+            f'<p class="cover">{b((f"{len(u['o'])} öğrenme çıktısının {done} tanesi simülasyonlu", f"{done} of {len(u['o'])} outcomes have a simulation"))}</p>'
+            f'<div class="btns"><a class="btn" href="../{u["id"]}/">{b(label)}</a><a class="btn alt" href="../{u["id"]}/#test">{b(("Testi çöz", "Take the quiz"))}</a></div></div></details>')
+
+
+def soon_row(no, t):
+    return (f'<details class="unit soon" data-k="{e(fold(" ".join(t)))}"><summary>{b((f"{no}. Tema – {t[0]}", f"Theme {no} – {t[1]}"))}<em>{b(("Yakında", "Coming soon"))}</em></summary>'
+            f'<div class="in"><p>{b(("Bu temanın simülasyonu henüz hazır değil.", "There is no simulation for this theme yet."))}</p></div></details>')
+
+
 def grade_pages(units, missing):
     grades = sorted({u["grade"] for u in units})
     cards = ""
@@ -268,13 +295,12 @@ def grade_pages(units, missing):
         cards += f'<a class="gradecard" href="{g}/"><b>{g}</b><div><h2>{b((f"{g}. sınıf", f"Grade {g}"))}</h2><p>{b((f"{n['fen']} fen bilimleri ünitesi, {n['mat']} matematik teması", f"{n['fen']} science units, {n['mat']} mathematics theme{'s' * (n['mat'] != 1)}"))}</p></div></a>'
         body = ""
         for c in COURSE:
-            body += f'<h2 class="subj" data-sub="{"fizik" if c == "fen" else "matematik"}">{b(COURSE[c])}</h2><div class="mods">{"".join(unit_card(u, "../../") for u in us if u["course"] == c)}</div>'
-            if (g, c) in missing:
-                body += f'<p class="gap"><strong>{b(("Henüz simülasyonu olmayan temalar:", "Themes without a simulation yet:"))}</strong> {b(tuple("; ".join(f"{k}. {t[i]}" for k, _, t in missing[g, c]) + "." for i in (0, 1)))}</p>'
+            rows = [(k, soon_row(k, t)) for k, _, t in missing.get((g, c), [])] + [(u["no"], unit_row(u)) for u in us if u["course"] == c]
+            body += f'<section class="units" data-sub="{"fizik" if c == "fen" else "matematik"}"><h2 class="subj">{b(COURSE[c])}</h2>{"".join(x for _, x in sorted(rows, key=lambda x: int(x[0])))}</section>'
         tabs = "".join(f'<a href="../{x}/"{" aria-current=" + chr(34) + "page" + chr(34) if x == g else ""}>{b((f"{x}. sınıf", f"Grade {x}"))}</a>' for x in grades)
         page(f"grades/{g}/", (f"{g}. sınıf fen bilimleri ve matematik", f"Grade {g} science and mathematics"), (f"{g}. sınıf Türkiye Yüzyılı Maarif Modeli ünitelerine göre simülasyonlar, öğrenme çıktıları ve testler.", ""),
              f"""<main id="main"><div class="wrap band"><div class="crumb"><a href="../">{b(("Sınıflar", "Grades"))}</a></div><h1>{b((f"{g}. sınıf", f"Grade {g}"))}</h1><p>{b(("Türkiye Yüzyılı Maarif Modeli’ndeki ünite sırasıyla.", "In the unit order of Türkiye’s national curriculum."))}</p><nav class="tabs" aria-label="Sınıflar / Grades">{tabs}</nav>
-<p class="progress" data-progress="{ids}"></p>{body}</div></main>""", img=us[0]["sims"][0]["id"])
+<p class="progress" data-progress="{ids}"></p><input class="search" id="rq" type="search" data-ph-tr="Ünite veya konu ara…" data-ph-en="Search units or topics…">{body}<p class="none" id="none" hidden>{b(("Sonuç yok. Başka bir kelime dene.", "Nothing found. Try another word."))}</p></div></main>""", img=us[0]["sims"][0]["id"])
     page("grades/", ("Sınıflara göre simülasyonlar", "Simulations by grade"), ("5, 6 ve 7. sınıf Türkiye Yüzyılı Maarif Modeli ünitelerine göre etkileşimli simülasyonlar.", ""),
          f"""<main id="main"><div class="wrap band"><h1>{b(("Sınıfını seç", "Choose your grade"))}</h1><p>{b(("Üniteler MEB’in Türkiye Yüzyılı Maarif Modeli öğretim programına göre dizildi. Her ünitede simülasyonlar, resmî öğrenme çıktıları ve sınıf düzeyinde sorular var.", "Units follow Türkiye’s national curriculum. Each has simulations, the official learning outcomes and questions at grade level."))}</p><div class="gradecards">{cards}</div></div></main>""")
 

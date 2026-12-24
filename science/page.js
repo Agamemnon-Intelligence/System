@@ -23,7 +23,8 @@ $$('i[data-id]').forEach(i => { if (finished(i.dataset.id)) i.className = 'ok'; 
 $$('[data-progress]').forEach(el => { const a = el.dataset.progress.split(' '), n = a.filter(finished).length; el.innerHTML = `<span class="track"><b style="width:${n / a.length * 100}%"></b></span><span data-l="tr">${a.length} simülasyondan ${n} tanesi bitti</span><span data-l="en">${n} of ${a.length} simulations finished</span>`;
   const go = $('#next'), nx = a.find(i => !finished(i)); if (go && n) { go.href = nx ? '../../' + nx + '/' : '#test'; go.innerHTML = nx ? '<span data-l="tr">Devam et</span><span data-l="en">Continue</span>' : '<span data-l="tr">Modül testini çöz</span><span data-l="en">Take the module quiz</span>'; } });
 // reference search
-if ($('#rq')) $('#rq').oninput = e => { const w = fold(e.target.value); $$('[data-k]').forEach(d => d.hidden = !d.dataset.k.includes(w)); };
+if ($('#rq')) $('#rq').oninput = e => { const w = fold(e.target.value.trim()); $$('[data-k]').forEach(d => { d.hidden = !d.dataset.k.includes(w); if (d.matches('details')) d.open = !!w && !d.hidden; });
+  $$('.units').forEach(u => u.hidden = !u.querySelector('.unit:not([hidden])')); if ($('#none')) $('#none').hidden = !!$('.unit:not([hidden])'); };
 // lesson
 const id = document.body.dataset.id;
 if (id) {
