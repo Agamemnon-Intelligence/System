@@ -18,6 +18,14 @@ URL = "https://athenesoftworks.com/science/"
 SUB = {"fizik": ("Fizik", "Physics"), "kimya": ("Kimya", "Chemistry"), "biyoloji": ("Biyoloji", "Biology"),
        "dunya": ("Dünya ve Uzay", "Earth and Space"), "matematik": ("Matematik", "Mathematics")}
 LEVEL = {"1": ("İlkokul", "Primary"), "2": ("Ortaokul", "Middle school"), "3": ("Lise", "High school")}
+FEATURED = ["energy-track", "projectile", "orbits", "circuits", "molecule-shapes", "ph-scale", "solar-system", "moon-phases", "plate-tectonics",
+            "cell-explorer", "heart", "natural-selection", "pythagoras", "unit-circle", "probability"]
+# landing page menu: each subject is a planet that has something to do with it
+SKY = [("fizik", ("Jüpiter en büyük gezegen. Yer çekimi Dünya’dakinin yaklaşık 2,5 katı.", "Jupiter is the largest planet. Its gravity is about 2.5 times Earth’s.")),
+       ("kimya", ("Venüs’ün bulutları sülfürik asitten oluşur.", "The clouds of Venus are made of sulfuric acid.")),
+       ("dunya", ("Dünya, üzerinde yaşam olduğunu bildiğimiz tek yer.", "Earth is the only place we know of that has life.")),
+       ("biyoloji", ("Bilim insanları Mars’ta geçmiş yaşamın izlerini arıyor.", "Scientists are looking for signs of past life on Mars.")),
+       ("matematik", ("Neptün’ün yeri, teleskopla görülmeden önce hesapla bulundu.", "Neptune’s position was found by calculation before anyone saw it through a telescope."))]
 e = html.escape
 
 
@@ -407,28 +415,31 @@ def build():
     grade_pages(units, missing)
     subs = "".join(f'<button type="button" data-sub="{k}" aria-pressed="false">{b(v)}</button>' for k, v in SUB.items())
     lvs = "".join(f'<button type="button" class="lv" data-v="{k}" aria-pressed="false">{b(v)}</button>' for k, v in LEVEL.items())
-    tools = [("grades/", ("Sınıfına göre", "By grade"), ("5, 6 ve 7. sınıf Maarif Modeli üniteleri.", "Grade 5, 6 and 7 units of Türkiye’s curriculum.")),
-             ("formulas/", ("Formüller", "Formulas"), ("Bütün formüller tek sayfada, yazdırmaya hazır.", "Every formula on one page, ready to print.")),
-             ("glossary/", ("Sözlük", "Glossary"), ("Kavramların kısa ve sade açıklamaları.", "Short, plain explanations of the terms.")),
-             ("periodic-table/", ("Periyodik tablo", "Periodic table"), ("118 element, Türkçe ve İngilizce.", "All 118 elements in Turkish and English.")),
-             ("quiz/", ("Karışık test", "Mixed quiz"), (f"{nq} soruluk havuzdan 10 soru.", f"10 questions from a pool of {nq}."))]
-    groups = "".join(f'<section class="grp" data-sub="{m["sub"]}"><div class="side"><small>{b(SUB[m["sub"]])}</small><h3>{b(m["t"])}</h3><p>{b(m["d"])}</p>{ticks(m)}<a href="modules/{m["id"]}/">{b(("Modülü aç", "Open module"))}</a></div><div class="grid">{"".join(card(s, "", True) for s in m["sims"])}</div></section>' for m in mods)
-    spots = "".join(f'<a class="spot" href="{i}/" data-to="{i}">{b(n)}</a>' for i, n in [
-        ("projectile", ("Eğik atış", "Projectiles")), ("orbits", ("Yörüngeler", "Orbits")), ("pendulum", ("Sarkaç", "Pendulum")),
-        ("reaction-rate", ("Tepkimeler", "Reactions")), ("induction", ("Elektrik üretimi", "Making electricity")), ("unit-circle", ("Sinüs dalgası", "Sine wave")), ("ecosystem", ("Av ve avcı", "Predator and prey"))])
-    days = "".join(f'<a class="today" href="{s["id"]}/" data-title-tr="{e(s["t"][0])}" data-title-en="{e(s["t"][1])}"><img data-src="img/{s["id"]}.jpg" alt=""><div><b>{b(("Günün deneyi", "Experiment of the day"))}</b><h2>{b(s["t"])}</h2><p>{b(s["e"][0])}</p><span class="btn">{b(("Dene", "Try it"))}</span></div></a>' for s in sims)
+    by = {s["id"]: s for s in sims}
+    shown = sorted(sims, key=lambda s: [*SUB].index(s["sub"]))
+    ways = "".join(f'<li data-sub="{m["sub"]}"><h3><a href="modules/{m["id"]}/">{b(m["t"])}</a></h3><ol>' + "".join(f'<li><a href="{s["id"]}/"><i data-id="{s["id"]}"></i>{b(s["t"])}</a></li>' for s in m["sims"]) + "</ol></li>" for m in mods)
+    grades = "".join(f'<a href="grades/{x}/">{b((f"{x}. sınıf", f"Grade {x}"))}</a>' for x in sorted({u["grade"] for u in units}))
+    order = [by[i] for i in FEATURED] + [s for s in shown if s["id"] not in FEATURED]
+    cards = "".join(card(s, "", True) for s in order)
+    count = {k: sum(s["sub"] == k for s in sims) for k in SUB}
+    menu = "".join(f'<button type="button" class="sub" data-sub="{k}" aria-pressed="false"><span>{b(SUB[k])}</span><canvas aria-hidden="true"></canvas></button>' for k, _ in SKY)
+    heads = "".join(f'<div class="title" data-sub="{k}"><h2>{b(SUB[k])}</h2><p>{b(fact)}</p></div>' for k, fact in SKY)
+    alls = "".join(f'<span data-sub="{k}">{b((f"{count[k]} simülasyonun hepsini göster", f"Show all {count[k]} simulations"))}</span>' for k in SUB)
+    days = "".join(f'<div class="today"><div class="live"><img data-src="img/{s["id"]}.jpg" alt=""><iframe data-src="{s["id"]}/?embed" title="{e(s["t"][0])} / {e(s["t"][1])}"></iframe></div><div class="side"><h3>{b(s["t"])}</h3><p>{b(s["e"][0])}</p>{question(s["q"][0])}<p class="score" hidden></p><a class="btn" href="{s["id"]}/">{b(("Dersi aç", "Open the lesson"))}</a></div></div>' for s in sims)
     page("", ("Etkileşimli bilim simülasyonları", "Interactive science simulations"),
          (f"Fizik, kimya, biyoloji, dünya bilimleri ve matematik için {len(sims)} ücretsiz etkileşimli simülasyon, konu anlatımı ve test.", ""),
-         f"""<main id="main"><div class="hero"><canvas id="hero" role="img" aria-label="Bilim manzarası / Science landscape"></canvas><div class="wrap"><h1>{b(("Bilimi deneyerek öğren", "Learn science by trying it"))}</h1>
-<p>{b((f"{len(sims)} canlı simülasyon, kısa dersler ve testler. Ücretsiz, üyelik yok. Gökyüzüne dokun, topu ateşle.", f"{len(sims)} live simulations with short lessons and quizzes. Free, no account. Tap the sky to fire the cannon."))}</p>
-<form class="ask" id="ask" action="#sims"><input id="q0" type="search" data-ph-tr="Ne öğrenmek istiyorsun?" data-ph-en="What do you want to learn?"><button class="btn">{b(("Bul", "Find"))}</button></form></div>{spots}</div>
-<div class="wrap band" id="day" hidden></div><template id="days">{days}</template>
-<div class="wrap band" id="sims" style="padding-top:0"><p class="go" id="resume" hidden>{b(("Kaldığın yer:", "Where you left off:"))} <a></a></p><h2>{b(("Bütün simülasyonlar", "All simulations"))}</h2><p>{b((f"{len(mods)} modüle ayrıldı. Bir modülü sırayla bitirebilir ya da istediğin simülasyonu seçebilirsin.", f"Arranged in {len(mods)} modules. Work through a module in order or pick any simulation."))}</p><nav class="tabs" aria-label="Sınıflar / Grades">{"".join(f'<a href="grades/{x}/">{b((f"{x}. sınıf", f"Grade {x}"))}</a>' for x in "567")}</nav>
-<div class="find"><input id="q" type="search" data-ph-tr="Ara: hız, asit, hücre…" data-ph-en="Search: velocity, acid, cell…"><div class="chips"><button type="button" aria-pressed="true">{b(("Tümü", "All"))}</button>{subs}</div><div class="chips">{lvs}</div></div>
-{groups}<p class="none" id="none" hidden>{b(("Sonuç yok. Başka bir kelime dene ya da filtreleri kaldır.", "Nothing found. Try another word or clear the filters."))}</p></div>
-<div class="wrap band"><h2>{b(("Başvuru sayfaları", "Reference"))}</h2><div class="tools">{"".join(f'<a href="{h}"><h3>{b(t)}</h3><p>{b(d)}</p></a>' for h, t, d in tools)}</div></div>
-<div class="makers"><div class="wrap band"><div><strong>Mert Yeşil</strong><strong>Miraz Bakış</strong></div><p>{b(("Bu siteyi, bilimi yalnızca okumak yerine kurcalayarak öğrenmek isteyen herkes için hazırladık.", "We made this site for everyone who would rather tinker with science than only read about it."))}</p></div></div></main>""",
-         '<script src="engine/draw.js"></script>\n<script src="hero.js"></script>\n')
+         f"""<main id="main"><div class="space"><canvas id="hero" aria-hidden="true"></canvas>
+<div class="intro"><h1>{b(("Bilimi deneyerek öğren", "Learn science by trying it"))}</h1><p>{b((f"{len(sims)} ücretsiz simülasyon. Bir gezegen seç ve başla.", f"{len(sims)} free simulations. Pick a planet to begin."))}</p>
+<form class="ask" id="ask"><input id="q" type="search" data-ph-tr="Ara: hız, asit, hücre…" data-ph-en="Search: velocity, acid, cell…"></form></div>
+<div class="arc" id="arc" role="group" aria-label="Dersler / Subjects">{menu}</div>
+<div class="wrap pick" id="sims"><div class="top2">{heads}<div class="title" id="found" hidden><h2>{b(("Arama sonuçları", "Search results"))}</h2><p><span id="hits"></span> {b(("simülasyon", "simulations"))}</p></div><div class="chips">{lvs}</div></div>
+<div class="grid" id="cards">{cards}</div><p class="none" id="none" hidden>{b(("Sonuç yok. Başka bir kelime dene ya da düzeyi değiştir.", "Nothing found. Try another word or change the level."))}</p>
+<p class="more"><button class="btn glass" id="all" type="button" hidden>{alls}</button></p>
+<div id="ways"><h3>{b(("Modüller: sırayla öğren", "Modules: learn step by step"))}</h3><ul class="paths">{ways}</ul><h3 class="byclass">{b(("Sınıfına göre", "By grade"))}</h3><nav class="tabs" aria-label="Sınıflar / Grades">{grades}</nav></div></div></div>
+<div class="night" id="day" hidden><div class="wrap band"><h2>{b(("Günün deneyi", "Experiment of the day"))}</h2></div></div><template id="days">{days}</template></main>""",
+         '<script src="engine/draw.js"></script>\n<script src="planets.js"></script>\n<script src="hero.js"></script>\n', ' class="dark"')
+    p = OUT / "index.html"
+    p.write_text(p.read_text("utf-8").replace('content="#ffffff"', 'content="#070a1c"'), "utf-8")
     page("modules/", ("Öğrenme modülleri", "Learning modules"), (f"{len(sims)} simülasyon {len(mods)} modülde: hedefler, sıralı simülasyonlar, formüller ve modül testi.", ""),
          f"""<main id="main"><div class="wrap band"><h1>{b(("Modüller", "Modules"))}</h1><p>{b(("Her modül bir konuyu baştan sona işler: simülasyonları sırayla dene, formüllere bak, sonunda testi çöz.", "Each module covers one topic from start to finish: try the simulations in order, look at the formulas, then take the quiz."))}</p>
 <p class="progress" data-progress="{" ".join(s["id"] for s in sims)}"></p>

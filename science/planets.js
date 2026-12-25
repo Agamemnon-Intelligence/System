@@ -1,0 +1,17 @@
+'use strict';
+/* Wraps the planet surfaces in science/planets/ around lit, turning spheres. The surfaces are painted by tools/paint_planets.js. */
+const Globe = (() => {
+  const NAME = {1: 'venus', 2: 'earth', 3: 'mars', 4: 'jupiter', 7: 'neptune'}, maps = {}, flat = {};
+  // the surface once it has arrived, until then null; "surface" is fired on arrival
+  const load = (i, large) => { const k = NAME[i] + (large ? '' : '-small'); if (!(k in maps)) { maps[k] = null; const im = new Image(); im.onload = () => { const c = document.createElement('canvas'), w = c.width = im.naturalWidth, h = c.height = im.naturalHeight, x = c.getContext('2d', {willReadFrequently: true}); x.drawImage(im, 0, 0); maps[k] = {w, h, d: x.getImageData(0, 0, w, h).data}; document.dispatchEvent(new Event('surface')); }; im.src = `planets/${k}.jpg`; } return maps[k]; };
+  const plain = (i, hex) => flat[i] || (flat[i] = {w: 1, h: 1, d: [1, 3, 5].map(k => parseInt(hex.slice(k, k + 2), 16))});
+  const ROLL = [0, .05, .41, .44, .05, .35, 1.7, .49], AIR = [0, .3, 1, .25, .2, .15, .5, .7], SKY = [[0, 0, 0], [255, 220, 150], [110, 180, 255], [255, 160, 110], [255, 225, 190], [255, 235, 190], [190, 250, 255], [120, 170, 255]];
+  /* a sphere n pixels wide (only the top `part` of it, tipped back by `tip`); paint() lights it from (x, y, z) and turns it by `turn` (1 = once round) */
+  const make = (i, n, part = 1, tip = 0) => {
+    const cv = document.createElement('canvas'); const rows = Math.ceil(n * part), ct = Math.cos(tip), st = Math.sin(tip); cv.width = n; cv.height = rows; const c = cv.getContext('2d'), im = c.createImageData(n, rows), px = im.data, R = n / 2, A = [], cs = Math.cos(ROLL[i]), sn = Math.sin(ROLL[i]);
+    for (let y = 0; y < rows; y++) for (let x = 0; x < n; x++) { const a = (x + .5 - R) / (R - .5), b = (y + .5 - R) / (R - .5), e = Math.hypot(a, b); if (e > 1 + 1 / R) continue; const q = e > 1 ? 1 / e : 1, X = a * q, Y = b * q, Z = Math.sqrt(Math.max(0, 1 - X * X - Y * Y)), tx = X * cs + Y * sn, up = X * sn - Y * cs, ty = Z * st - up * ct, tz = Z * ct + up * st; A.push((y * n + x) * 4, X, Y, Z, Math.atan2(tx, tz) / (Math.PI * 2) + 1.5, Math.acos(Math.max(-1, Math.min(1, -ty))) / Math.PI, Math.max(0, Math.min(1, (1 - e) * R + .5)) * 255); }
+    const L = new Float32Array(A), gain = [1, .84, 1, .95, .82, 1, 1, 1][i], air = AIR[i], sky = SKY[i];
+    return {cv, i, n, rows, paint(m, turn, x, y, z, soft) { const l = Math.hypot(x, y, z); x /= l; y /= l; z /= l; turn -= Math.floor(turn); for (let k = 0; k < L.length; k += 7) { const o = L[k], N = L[k + 3], s = L[k + 1] * x + L[k + 2] * y + N * z, v = (s > -.12 ? Math.min(1.08, (s + .12) * 1.15) + .05 : .05) * gain, u = L[k + 4] + 1 - turn, f = 1 - N, g = air * f * f * f * v; if (soft) { const X = (u - Math.floor(u)) * m.w, Y = Math.min(m.h - 1.001, L[k + 5] * m.h), xi = X | 0, yi = Y | 0, a = X - xi, b = Y - yi, p = (yi * m.w + xi) * 4, q = (yi * m.w + (xi + 1) % m.w) * 4, w = m.w * 4; for (let j = 0; j < 3; j++) px[o + j] = ((m.d[p + j] * (1 - a) + m.d[q + j] * a) * (1 - b) + (m.d[p + w + j] * (1 - a) + m.d[q + w + j] * a) * b) * v + sky[j] * g; px[o + 3] = L[k + 6]; continue; } const t = (Math.min(m.h - 1, L[k + 5] * m.h | 0) * m.w + ((u - Math.floor(u)) * m.w | 0)) * 4; px[o] = m.d[t] * v + sky[0] * g; px[o + 1] = m.d[t + 1] * v + sky[1] * g; px[o + 2] = m.d[t + 2] * v + sky[2] * g; px[o + 3] = L[k + 6]; } c.putImageData(im, 0, 0); return cv; }};
+  };
+  return {load, plain, make};
+})();
